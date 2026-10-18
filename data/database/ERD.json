@@ -1,0 +1,577 @@
+{
+  "dataset_id": "erd_database_mcq_bd_it_prep",
+  "title": "Entity-Relationship Diagram (ERD) MCQs",
+  "topics": {
+    "erd_basics_symbols": "ERD Basic Components and Symbols",
+    "entity_types": "Strong and Weak Entities",
+    "attribute_types": "Attribute Types and Representations",
+    "relationships_cardinality": "Relationship Types, Cardinality and Participation",
+    "erd_to_relational_mapping": "ERD to Relational Schema Mapping"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "erd_basics_symbols",
+      "question": "In an ER diagram, entities are represented by which geometric symbol?",
+      "options": [
+        "Rectangle",
+        "Diamond",
+        "Ellipse",
+        "Line"
+      ],
+      "answer": 0,
+      "explanation": "In an ER diagram, entities (such as Student, Employee, or Course) are represented by rectangles.",
+      "difficulty": "easy",
+      "tags": [
+        "erd_symbols",
+        "entity",
+        "rectangle"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "erd_basics_symbols",
+      "question": "In an ER diagram, relationships between entities are represented by:",
+      "options": [
+        "Ellipse",
+        "Diamond",
+        "Rectangle",
+        "Line"
+      ],
+      "answer": 1,
+      "explanation": "Relationships showing how entities are connected in a database are represented using diamond symbols.",
+      "difficulty": "easy",
+      "tags": [
+        "erd_symbols",
+        "relationship",
+        "diamond"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "attribute_types",
+      "question": "Attributes of an entity in an ER diagram are represented by which symbol?",
+      "options": [
+        "Rectangle",
+        "Diamond",
+        "Ellipse",
+        "Line"
+      ],
+      "answer": 2,
+      "explanation": "Attributes, which define the properties or characteristics of an entity, are represented by ellipses (ovals).",
+      "difficulty": "easy",
+      "tags": [
+        "erd_symbols",
+        "attribute",
+        "ellipse"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "attribute_types",
+      "question": "What is the primary function of a primary key in a database table?",
+      "options": [
+        "Allow duplication of records for backup",
+        "Connect two relationship sets",
+        "Represent a weak entity",
+        "Uniquely identify an entity instance"
+      ],
+      "answer": 3,
+      "explanation": "A primary key consists of an attribute or set of attributes that uniquely identifies each record/instance in an entity set.",
+      "difficulty": "easy",
+      "tags": [
+        "primary_key",
+        "entity_instance",
+        "uniqueness"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "attribute_types",
+      "question": "Which of the following best describes a composite attribute?",
+      "options": [
+        "An attribute made up of multiple sub-attributes",
+        "An attribute derived from other existing attributes",
+        "An attribute that can take multiple values",
+        "A foreign key referencing another table"
+      ],
+      "answer": 0,
+      "explanation": "A composite attribute can be divided into smaller sub-parts (e.g., Name divided into First_Name and Last_Name, or Address into Street, City, Zip).",
+      "difficulty": "easy",
+      "tags": [
+        "composite_attribute",
+        "sub_attributes"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "attribute_types",
+      "question": "Which of the following is an example of a multivalued attribute?",
+      "options": [
+        "Date_of_Birth",
+        "Phone_Number",
+        "Gender",
+        "Name"
+      ],
+      "answer": 1,
+      "explanation": "Phone_Number is a multivalued attribute because a single person or entity can possess more than one phone number.",
+      "difficulty": "easy",
+      "tags": [
+        "multivalued_attribute",
+        "phone_number"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "attribute_types",
+      "question": "How is a derived attribute represented in an ER diagram?",
+      "options": [
+        "Dashed rectangle",
+        "Double ellipse",
+        "Dotted ellipse",
+        "Double diamond"
+      ],
+      "answer": 2,
+      "explanation": "A derived attribute (such as Age calculated from Date_of_Birth) is represented by a dotted/dashed ellipse.",
+      "difficulty": "easy",
+      "tags": [
+        "derived_attribute",
+        "dotted_ellipse"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "entity_types",
+      "question": "A weak entity set depends on which of the following for its identification and existence?",
+      "options": [
+        "A derived attribute",
+        "A composite attribute",
+        "A relationship type",
+        "A strong entity"
+      ],
+      "answer": 3,
+      "explanation": "A weak entity set does not have a primary key of its own and depends on a strong (identifying) entity set.",
+      "difficulty": "easy",
+      "tags": [
+        "weak_entity",
+        "strong_entity",
+        "dependency"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "relationships_cardinality",
+      "question": "In an ERD, what is the cardinality of the relationship between STUDENT and COURSE where a student can enroll in many courses and each course can have many students?",
+      "options": [
+        "M:N",
+        "1:1",
+        "1:N",
+        "N:1"
+      ],
+      "answer": 0,
+      "explanation": "When multiple instances of Student relate to multiple instances of Course, the relationship is Many-to-Many (M:N).",
+      "difficulty": "easy",
+      "tags": [
+        "cardinality",
+        "many_to_many",
+        "relationship_ratio"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "relationships_cardinality",
+      "question": "In an ER diagram, total participation of an entity in a relationship is represented by:",
+      "options": [
+        "Single line",
+        "Double line",
+        "Dashed line",
+        "Thick line"
+      ],
+      "answer": 1,
+      "explanation": "Total participation (where every entity instance must participate in the relationship) is represented by a double line.",
+      "difficulty": "easy",
+      "tags": [
+        "participation_constraint",
+        "total_participation",
+        "double_line"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "relationships_cardinality",
+      "question": "Which of the following real-world scenarios represents partial participation?",
+      "options": [
+        "Every employee must belong to a department",
+        "Each student must be admitted to some course",
+        "Some teachers guide projects, while others do not",
+        "Every car registered must have an owner"
+      ],
+      "answer": 2,
+      "explanation": "Partial participation occurs when only some entities in the set participate in the relationship (e.g., only some teachers supervise projects).",
+      "difficulty": "medium",
+      "tags": [
+        "partial_participation",
+        "optional_relationship"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "relationships_cardinality",
+      "question": "What does a 1:N (One-to-Many) relationship cardinality signify?",
+      "options": [
+        "One entity instance relates to at most one instance in another entity",
+        "Many instances of one entity relate to one instance of another entity",
+        "Many entity instances relate to many instances in another entity",
+        "One instance of one entity relates to many instances of another entity"
+      ],
+      "answer": 3,
+      "explanation": "A 1:N relationship means one instance in entity set A can relate to multiple instances in entity set B, but each instance in B relates to only one in A.",
+      "difficulty": "easy",
+      "tags": [
+        "one_to_many",
+        "cardinality_ratio"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "erd_to_relational_mapping",
+      "question": "When converting a 1:N binary relationship into relational tables, where should the foreign key be placed?",
+      "options": [
+        "In the 'many' side table",
+        "In the 'one' side table",
+        "In both tables simultaneously",
+        "In a newly created separate table"
+      ],
+      "answer": 0,
+      "explanation": "In a 1:N relationship mapping, the primary key of the 'one' side entity is placed as a foreign key inside the table representing the 'many' side.",
+      "difficulty": "medium",
+      "tags": [
+        "relational_mapping",
+        "foreign_key",
+        "one_to_many"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "erd_to_relational_mapping",
+      "question": "How is a Many-to-Many (M:N) relationship implemented in a relational database model?",
+      "options": [
+        "By merging both entities into a single table",
+        "By creating a separate junction (bridge) table containing foreign keys from both entities",
+        "By adding two foreign keys inside one of the entity tables",
+        "By adding one foreign key in both entity tables"
+      ],
+      "answer": 1,
+      "explanation": "A M:N relationship requires a separate relationship/junction table containing the primary keys of both participating entities as foreign keys.",
+      "difficulty": "medium",
+      "tags": [
+        "many_to_many",
+        "junction_table",
+        "relational_mapping"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "entity_types",
+      "question": "A weak entity set is represented in an ER diagram by which symbol?",
+      "options": [
+        "Double ellipse",
+        "Double diamond",
+        "Double rectangle",
+        "Dashed rectangle"
+      ],
+      "answer": 2,
+      "explanation": "A weak entity set is represented visually in an ERD by a double rectangle.",
+      "difficulty": "easy",
+      "tags": [
+        "weak_entity",
+        "double_rectangle",
+        "erd_symbols"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "attribute_types",
+      "question": "What does a composite key mean in an ER diagram / database design?",
+      "options": [
+        "A pair of foreign keys referencing different databases",
+        "A derived attribute calculated from other fields",
+        "A multivalued attribute requiring a separate table",
+        "A primary key formed by combining two or more attributes"
+      ],
+      "answer": 3,
+      "explanation": "A composite key is a primary key that consists of two or more attributes combined together to uniquely identify a tuple.",
+      "difficulty": "easy",
+      "tags": [
+        "composite_key",
+        "primary_key",
+        "attribute"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "relationships_cardinality",
+      "question": "In database modeling, what does the cardinality constraint specify?",
+      "options": [
+        "The number of instances of one entity related to instances of another entity",
+        "The total number of entities stored in a database table",
+        "The total number of attributes defined within an entity set",
+        "Whether participation in a relationship is mandatory or optional"
+      ],
+      "answer": 0,
+      "explanation": "Cardinality specifies the maximum number of entity instances in one set that can be associated with an instance in another set (e.g., 1:1, 1:N, M:N).",
+      "difficulty": "easy",
+      "tags": [
+        "cardinality_constraint",
+        "relationship_ratio"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "erd_to_relational_mapping",
+      "question": "In a 1:1 binary relationship between two tables, where can the foreign key be placed when mapping to relational schema?",
+      "options": [
+        "Must be placed in both tables simultaneously",
+        "In any one of the two related tables",
+        "Only in the child/weak entity table",
+        "A foreign key cannot be used for 1:1 relationships"
+      ],
+      "answer": 1,
+      "explanation": "For a 1:1 relationship, the primary key of either entity set can be placed as a foreign key in the other table.",
+      "difficulty": "medium",
+      "tags": [
+        "relational_mapping",
+        "one_to_one",
+        "foreign_key"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "erd_to_relational_mapping",
+      "question": "When converting an ERD with a multivalued attribute into relational tables, how is the multivalued attribute handled?",
+      "options": [
+        "It is ignored and excluded from the schema",
+        "It is stored as a single comma-separated text string",
+        "It is decomposed into a separate table containing the primary key and the attribute",
+        "It is merged directly with another attribute in the main table"
+      ],
+      "answer": 2,
+      "explanation": "A multivalued attribute requires a distinct table containing the primary key of the parent entity along with the multivalued attribute.",
+      "difficulty": "medium",
+      "tags": [
+        "multivalued_attribute",
+        "table_decomposition",
+        "relational_mapping"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "erd_to_relational_mapping",
+      "question": "In converting an ERD to relational tables, how are derived attributes handled?",
+      "options": [
+        "They are always stored as permanent columns in the database table",
+        "They are stored as multivalued fields in a separate table",
+        "They are treated as weak entities",
+        "They are not stored in physical tables, but computed when needed"
+      ],
+      "answer": 3,
+      "explanation": "Derived attributes (e.g., Age) are generally omitted from physical relational tables to prevent redundancy and are calculated dynamically when queried.",
+      "difficulty": "medium",
+      "tags": [
+        "derived_attribute",
+        "relational_mapping",
+        "dynamic_calculation"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "entity_types",
+      "question": "Which of the following statements about a weak entity is TRUE?",
+      "options": [
+        "It always depends on a strong entity for identification and existence",
+        "It possesses its own independent primary key",
+        "It can exist independently without any parent entity",
+        "It cannot have any attributes attached to it"
+      ],
+      "answer": 0,
+      "explanation": "A weak entity set lacks a complete primary key and relies on its identifying relationship with a strong entity set for identification.",
+      "difficulty": "easy",
+      "tags": [
+        "weak_entity",
+        "strong_entity",
+        "identification"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "erd_basics_symbols",
+      "question": "In an ER diagram, how is a weak or identifying relationship represented visually?",
+      "options": [
+        "Single ellipse",
+        "Double diamond",
+        "Dashed rectangle",
+        "Double line"
+      ],
+      "answer": 1,
+      "explanation": "An identifying (weak) relationship that connects a weak entity set to its strong owner entity set is represented by a double diamond symbol.",
+      "difficulty": "easy",
+      "tags": [
+        "identifying_relationship",
+        "double_diamond",
+        "erd_symbols"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "attribute_types",
+      "question": "How is a partial key (discriminator) of a weak entity set represented in an ER diagram?",
+      "options": [
+        "Solid line underline",
+        "Dotted ellipse",
+        "Dashed line underline inside an ellipse",
+        "Double ellipse"
+      ],
+      "answer": 2,
+      "explanation": "The partial key (discriminator) of a weak entity set is represented by an ellipse with a dashed underline beneath the attribute name.",
+      "difficulty": "medium",
+      "tags": [
+        "partial_key",
+        "discriminator",
+        "dashed_underline"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "attribute_types",
+      "question": "How is a multivalued attribute represented in an ER diagram?",
+      "options": [
+        "Single ellipse",
+        "Dotted ellipse",
+        "Rectangle",
+        "Double ellipse"
+      ],
+      "answer": 3,
+      "explanation": "A multivalued attribute (which can hold multiple values for a single entity instance) is visually represented by a double ellipse.",
+      "difficulty": "easy",
+      "tags": [
+        "multivalued_attribute",
+        "double_ellipse",
+        "erd_symbols"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "erd_to_relational_mapping",
+      "question": "How many tables are required in the relational model for a strong entity set that contains composite attributes?",
+      "options": [
+        "One table",
+        "Two tables",
+        "Three tables",
+        "One table per sub-attribute"
+      ],
+      "answer": 0,
+      "explanation": "A strong entity set with composite attributes requires only one table, where the simple sub-attributes of the composite attribute become individual columns.",
+      "difficulty": "medium",
+      "tags": [
+        "composite_attributes",
+        "relational_mapping",
+        "single_table"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "erd_to_relational_mapping",
+      "question": "For a strong entity set containing simple attributes and one multivalued attribute, how many total tables are required in the relational model?",
+      "options": [
+        "One table",
+        "Two tables",
+        "Three tables",
+        "Four tables"
+      ],
+      "answer": 1,
+      "explanation": "A strong entity with a multivalued attribute requires two tables: one main table for simple attributes and a second table for the multivalued attribute plus the primary key.",
+      "difficulty": "medium",
+      "tags": [
+        "multivalued_attribute",
+        "table_count",
+        "relational_mapping"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "erd_to_relational_mapping",
+      "question": "How many tables are required to map a binary relationship set with cardinality ratio M:N into a relational model?",
+      "options": [
+        "One table",
+        "Two tables",
+        "Three tables",
+        "Four tables"
+      ],
+      "answer": 2,
+      "explanation": "Mapping a binary M:N relationship requires three tables: Table A, Table B, and Relationship Table R(a1, b1).",
+      "difficulty": "easy",
+      "tags": [
+        "many_to_many",
+        "table_count",
+        "relational_mapping"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "erd_to_relational_mapping",
+      "question": "When mapping a binary 1:N relationship with total participation on the 'N' side, what constraint is enforced on the foreign key?",
+      "options": [
+        "UNIQUE constraint",
+        "CHECK constraint",
+        "DEFAULT constraint",
+        "NOT NULL constraint"
+      ],
+      "answer": 3,
+      "explanation": "Due to total participation on the 'N' side entity, every instance must be linked to a '1' side instance, imposing a NOT NULL constraint on the foreign key.",
+      "difficulty": "hard",
+      "tags": [
+        "total_participation",
+        "foreign_key",
+        "not_null"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "erd_to_relational_mapping",
+      "question": "In a 1:1 binary relationship with total participation from BOTH participating entity sets, how many relational tables are required?",
+      "options": [
+        "One table",
+        "Two tables",
+        "Three tables",
+        "Four tables"
+      ],
+      "answer": 0,
+      "explanation": "When a 1:1 relationship has total participation on both sides, both entity sets and the relationship can be merged into a single relational table ARB(a1, a2, b1, b2).",
+      "difficulty": "hard",
+      "tags": [
+        "one_to_one",
+        "total_participation",
+        "single_table_merge"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "erd_to_relational_mapping",
+      "question": "How is a weak entity set mapped into a relational schema along with its identifying relationship?",
+      "options": [
+        "It requires three separate tables",
+        "It requires two tables: strong entity table and a combined weak entity + relationship table",
+        "It is merged into a single table with the strong entity",
+        "It cannot be converted into relational tables"
+      ],
+      "answer": 1,
+      "explanation": "Mapping a weak entity set requires two tables: Table A for the strong entity, and Table BR(a1, b1, b2) combining the weak entity attributes and the primary key of the strong entity as a foreign key.",
+      "difficulty": "hard",
+      "tags": [
+        "weak_entity_mapping",
+        "relational_schema",
+        "identifying_relationship"
+      ]
+    }
+  ]
+}

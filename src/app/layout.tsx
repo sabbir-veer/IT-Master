@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import FloatingScrollButton from '@/components/FloatingScrollButton';
 
 export const metadata: Metadata = {
   title: 'Bangladesh Government IT Job Prep | Smart Quiz & Analytics',
@@ -28,6 +29,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <FloatingScrollButton />
       </body>
     </html>
   );
