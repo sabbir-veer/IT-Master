@@ -24,6 +24,7 @@ const KNOWN_SUBJECT_TITLES: Record<string, string> = {
   algorithms: 'Data Structures & Algorithms',
   web: 'Web Development & Technologies',
   bangladesh_affairs: 'General Knowledge & IT GK',
+  'bb-ad-ict': 'Bangladesh Bank AD (IT)',
 };
 
 function formatSubjectTitle(folderName: string): string {

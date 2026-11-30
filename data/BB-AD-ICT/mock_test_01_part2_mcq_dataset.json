@@ -1,0 +1,980 @@
+{
+  "dataset_id": "bangladesh_bank_ad_ict_mock_test_01_part2",
+  "title": "Complexity IT Job Care | Bangladesh Bank AD ICT Special Batch - Mock Test 01 (Q051 - Q100)",
+  "topics": {
+    "operating_systems": "Operating Systems & Process Management",
+    "linux_commands": "Linux CLI Commands & Administration",
+    "memory_management": "Memory Management, Paging, Segmentation & Cache",
+    "cyber_security_cryptography": "Cyber Security, Attacks & Cryptography",
+    "cloud_computing": "Cloud Computing Models & Virtualization",
+    "ai_machine_learning": "AI, Machine Learning & Generative AI",
+    "data_center_infrastructure": "Data Center Facilities & Infrastructure",
+    "quantitative_aptitude": "Quantitative Aptitude & Mathematics"
+  },
+  "questions": [
+    {
+      "id": "Q051",
+      "topic": "operating_systems",
+      "question": "Turnaround time is:",
+      "options": [
+        "Completion time \u2212 arrival time",
+        "Arrival \u2212 burst",
+        "Waiting \u2212 burst",
+        "Response \u2212 completion"
+      ],
+      "answer": 0,
+      "explanation": "Turnaround time is the total time elapsed from the moment a process arrives in the ready queue to its completion (Completion Time \u2212 Arrival Time).",
+      "difficulty": "easy",
+      "tags": [
+        "operating_systems",
+        "cpu_scheduling",
+        "turnaround_time",
+        "formula"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "operating_systems",
+      "question": "Which is NOT a necessary condition for deadlock?",
+      "options": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "Preemption allowed",
+        "Circular wait"
+      ],
+      "answer": 2,
+      "explanation": "The four Coffman conditions required for deadlock are: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. 'Preemption allowed' actually prevents deadlock.",
+      "difficulty": "easy",
+      "tags": [
+        "operating_systems",
+        "deadlock",
+        "coffman_conditions",
+        "preemption"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "operating_systems",
+      "question": "Banker\u2019s algorithm is used for:",
+      "options": [
+        "Deadlock avoidance",
+        "Deadlock detection only",
+        "CPU scheduling",
+        "Disk formatting"
+      ],
+      "answer": 0,
+      "explanation": "Dijkstra's Banker's algorithm is a resource allocation and deadlock avoidance algorithm that tests for safety by simulating the allocation of predetermined maximum possible amounts of resources.",
+      "difficulty": "easy",
+      "tags": [
+        "operating_systems",
+        "deadlock",
+        "bankers_algorithm",
+        "deadlock_avoidance"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "operating_systems",
+      "question": "A semaphore is commonly used for:",
+      "options": [
+        "Synchronization",
+        "Compilation",
+        "IP routing",
+        "File compression"
+      ],
+      "answer": 0,
+      "explanation": "A semaphore is a synchronization variable/primitive used to control access to a shared common resource by multiple concurrent processes in a multithreaded system.",
+      "difficulty": "easy",
+      "tags": [
+        "operating_systems",
+        "concurrency",
+        "semaphore",
+        "synchronization"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "linux_commands",
+      "question": "Which Linux command displays the current directory?",
+      "options": [
+        "pwd",
+        "cd",
+        "ls",
+        "mkdir"
+      ],
+      "answer": 0,
+      "explanation": "`pwd` (print working directory) writes the full absolute pathname of the current working directory to standard output.",
+      "difficulty": "easy",
+      "tags": [
+        "linux_commands",
+        "pwd",
+        "current_directory"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "linux_commands",
+      "question": "Which command lists directory contents?",
+      "options": [
+        "cat",
+        "ls",
+        "rm",
+        "grep"
+      ],
+      "answer": 1,
+      "explanation": "The `ls` command lists the files and directories contained within the target directory.",
+      "difficulty": "easy",
+      "tags": [
+        "linux_commands",
+        "ls",
+        "file_management"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "linux_commands",
+      "question": "Which command removes an empty directory?",
+      "options": [
+        "rmdir",
+        "touch",
+        "pwd",
+        "cp"
+      ],
+      "answer": 0,
+      "explanation": "`rmdir` removes empty directories from the filesystem, whereas `rm -r` is required for non-empty directories.",
+      "difficulty": "easy",
+      "tags": [
+        "linux_commands",
+        "rmdir",
+        "directory_removal"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "linux_commands",
+      "question": "Which command searches text patterns in files?",
+      "options": [
+        "grep",
+        "mkdir",
+        "mv",
+        "who"
+      ],
+      "answer": 0,
+      "explanation": "`grep` (global regular expression print) searches text files or piped output for lines matching a specified regular expression pattern.",
+      "difficulty": "easy",
+      "tags": [
+        "linux_commands",
+        "grep",
+        "pattern_search"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "linux_commands",
+      "question": "Which command changes file permissions?",
+      "options": [
+        "chmod",
+        "chown only",
+        "ps",
+        "uname"
+      ],
+      "answer": 0,
+      "explanation": "`chmod` (change mode) changes file and directory access permissions (read, write, execute) for user, group, and others.",
+      "difficulty": "easy",
+      "tags": [
+        "linux_commands",
+        "chmod",
+        "file_permissions"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "memory_management",
+      "question": "Paging divides logical memory into fixed-size:",
+      "options": [
+        "Segments",
+        "Pages",
+        "Tracks",
+        "Clusters"
+      ],
+      "answer": 1,
+      "explanation": "In memory paging schemes, the process's logical address space is divided into fixed-size contiguous blocks called pages.",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "paging",
+        "logical_memory",
+        "pages"
+      ]
+    },
+    {
+      "id": "Q061",
+      "topic": "memory_management",
+      "question": "Physical memory is divided into paging units called:",
+      "options": [
+        "Pages",
+        "Frames",
+        "Segments",
+        "Blocks only"
+      ],
+      "answer": 1,
+      "explanation": "Physical memory (RAM) is partitioned into fixed-size blocks of the same size as pages, called frames (page frames).",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "paging",
+        "physical_memory",
+        "frames"
+      ]
+    },
+    {
+      "id": "Q062",
+      "topic": "memory_management",
+      "question": "A page table maps:",
+      "options": [
+        "Pages to frames",
+        "Files to folders",
+        "Ports to protocols",
+        "Processes to users"
+      ],
+      "answer": 0,
+      "explanation": "The page table is maintained by the operating system for each process to map logical page numbers to physical frame numbers in RAM.",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "page_table",
+        "address_translation"
+      ]
+    },
+    {
+      "id": "Q063",
+      "topic": "memory_management",
+      "question": "Segmentation divides memory based on:",
+      "options": [
+        "Fixed-size blocks",
+        "Logical variable-sized units",
+        "Disk sectors only",
+        "Cache lines"
+      ],
+      "answer": 1,
+      "explanation": "Segmentation is a memory-management scheme that divides user program memory into variable-sized logical units (segments like main program, stack, heap, functions) reflecting the programmer's view.",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "segmentation",
+        "variable_sized"
+      ]
+    },
+    {
+      "id": "Q064",
+      "topic": "memory_management",
+      "question": "A TLB is a cache of:",
+      "options": [
+        "Disk blocks",
+        "Page-table entries",
+        "CPU instructions only",
+        "File names"
+      ],
+      "answer": 1,
+      "explanation": "A Translation Lookaside Buffer (TLB) is a high-speed hardware associative cache that stores recently accessed virtual-to-physical page-table translations.",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "tlb",
+        "cache",
+        "page_table_entries"
+      ]
+    },
+    {
+      "id": "Q065",
+      "topic": "memory_management",
+      "question": "A TLB hit means:",
+      "options": [
+        "Translation found in TLB",
+        "Page fault always",
+        "Disk is accessed",
+        "Cache is disabled"
+      ],
+      "answer": 0,
+      "explanation": "A TLB hit occurs when the requested virtual page number is found in the TLB cache, allowing immediate physical frame resolution without accessing the in-memory page table.",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "tlb_hit",
+        "translation"
+      ]
+    },
+    {
+      "id": "Q066",
+      "topic": "memory_management",
+      "question": "Which cache mapping allows a memory block to go to exactly one cache line?",
+      "options": [
+        "Fully associative",
+        "Direct mapping",
+        "Set associative",
+        "Random mapping"
+      ],
+      "answer": 1,
+      "explanation": "In direct-mapped cache, each block of main memory maps to exactly one specific line in the cache determined by index = (block address) mod (number of lines).",
+      "difficulty": "easy",
+      "tags": [
+        "cache_memory",
+        "direct_mapping",
+        "computer_architecture"
+      ]
+    },
+    {
+      "id": "Q067",
+      "topic": "memory_management",
+      "question": "Which replacement policy removes the least recently used item?",
+      "options": [
+        "FIFO",
+        "LRU",
+        "Optimal only",
+        "MRU"
+      ],
+      "answer": 1,
+      "explanation": "Least Recently Used (LRU) page/cache replacement replaces the block that has not been referenced for the longest period of time.",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "cache_replacement",
+        "lru"
+      ]
+    },
+    {
+      "id": "Q068",
+      "topic": "memory_management",
+      "question": "Cache memory is typically built using:",
+      "options": [
+        "SRAM",
+        "Magnetic tape",
+        "Optical disk",
+        "Flash only"
+      ],
+      "answer": 0,
+      "explanation": "Static Random-Access Memory (SRAM) is used for CPU caches (L1, L2, L3) because it is significantly faster than DRAM and does not require periodic refreshing.",
+      "difficulty": "easy",
+      "tags": [
+        "computer_architecture",
+        "cache_memory",
+        "sram"
+      ]
+    },
+    {
+      "id": "Q069",
+      "topic": "memory_management",
+      "question": "A page fault occurs when:",
+      "options": [
+        "Requested page is not currently in main memory",
+        "TLB hit occurs",
+        "CPU cache hits",
+        "Page table is empty always"
+      ],
+      "answer": 0,
+      "explanation": "A page fault is an interrupt/trap raised by the memory management unit (MMU) when a program accesses a virtual memory page that is not currently loaded into physical RAM.",
+      "difficulty": "easy",
+      "tags": [
+        "memory_management",
+        "page_fault",
+        "virtual_memory"
+      ]
+    },
+    {
+      "id": "Q070",
+      "topic": "cyber_security_cryptography",
+      "question": "Phishing is an attack that commonly uses:",
+      "options": [
+        "Deceptive messages to trick victims",
+        "Routing tables",
+        "Disk defragmentation",
+        "Legitimate certificates only"
+      ],
+      "answer": 0,
+      "explanation": "Phishing is a social engineering attack that uses fraudulent, deceptive communications (like emails or fake websites) to manipulate victims into revealing sensitive credentials.",
+      "difficulty": "easy",
+      "tags": [
+        "cyber_security",
+        "social_engineering",
+        "phishing"
+      ]
+    },
+    {
+      "id": "Q071",
+      "topic": "cyber_security_cryptography",
+      "question": "SQL injection targets:",
+      "options": [
+        "SQL queries through unsafe input",
+        "Wi-Fi signals only",
+        "CPU cache",
+        "DNS records only"
+      ],
+      "answer": 0,
+      "explanation": "SQL Injection (SQLi) occurs when malicious SQL statements are inserted into entry fields through unsanitized user inputs, altering back-end database execution.",
+      "difficulty": "easy",
+      "tags": [
+        "cyber_security",
+        "web_security",
+        "sql_injection"
+      ]
+    },
+    {
+      "id": "Q072",
+      "topic": "cyber_security_cryptography",
+      "question": "XSS primarily injects malicious script into:",
+      "options": [
+        "Web pages viewed by users",
+        "Router firmware only",
+        "Database backup",
+        "Operating system kernel"
+      ],
+      "answer": 0,
+      "explanation": "Cross-Site Scripting (XSS) attacks inject malicious client-side scripts into trusted web pages viewed by other users, allowing session hijacking or credential theft.",
+      "difficulty": "easy",
+      "tags": [
+        "cyber_security",
+        "web_security",
+        "xss"
+      ]
+    },
+    {
+      "id": "Q073",
+      "topic": "cyber_security_cryptography",
+      "question": "A DoS attack aims to:",
+      "options": [
+        "Make a service unavailable",
+        "Improve availability",
+        "Encrypt data safely",
+        "Authenticate users"
+      ],
+      "answer": 0,
+      "explanation": "A Denial-of-Service (DoS) attack aims to disrupt legitimate user access by exhausting targeted server resources, bandwidth, or computational queues.",
+      "difficulty": "easy",
+      "tags": [
+        "cyber_security",
+        "dos_attack",
+        "availability"
+      ]
+    },
+    {
+      "id": "Q074",
+      "topic": "cyber_security_cryptography",
+      "question": "AES is a:",
+      "options": [
+        "Symmetric block cipher",
+        "Asymmetric cipher",
+        "Hash function",
+        "Digital signature algorithm"
+      ],
+      "answer": 0,
+      "explanation": "The Advanced Encryption Standard (AES) is a symmetric block cipher approved by NIST that encrypts fixed-size blocks using 128, 192, or 256-bit symmetric keys.",
+      "difficulty": "easy",
+      "tags": [
+        "cryptography",
+        "aes",
+        "symmetric_cipher",
+        "block_cipher"
+      ]
+    },
+    {
+      "id": "Q075",
+      "topic": "cyber_security_cryptography",
+      "question": "AES standard block size is:",
+      "options": [
+        "64 bits",
+        "128 bits",
+        "192 bits",
+        "256 bits"
+      ],
+      "answer": 1,
+      "explanation": "Under the AES standard specification, the block size is strictly fixed at 128 bits, regardless of whether the key length is 128, 192, or 256 bits.",
+      "difficulty": "easy",
+      "tags": [
+        "cryptography",
+        "aes",
+        "block_size",
+        "128_bits"
+      ]
+    },
+    {
+      "id": "Q076",
+      "topic": "cyber_security_cryptography",
+      "question": "DES has an effective key length of:",
+      "options": [
+        "56 bits",
+        "64 bits",
+        "128 bits",
+        "256 bits"
+      ],
+      "answer": 0,
+      "explanation": "Although a DES key contains 64 bits total, 8 bits are reserved for parity checking, leaving an effective cryptographic key length of 56 bits.",
+      "difficulty": "easy",
+      "tags": [
+        "cryptography",
+        "des",
+        "key_length",
+        "56_bits"
+      ]
+    },
+    {
+      "id": "Q077",
+      "topic": "cyber_security_cryptography",
+      "question": "RSA is based primarily on the difficulty of:",
+      "options": [
+        "Integer factorization",
+        "Sorting",
+        "Graph traversal",
+        "Subnetting"
+      ],
+      "answer": 0,
+      "explanation": "The security of the RSA asymmetric public-key cryptosystem relies on the computational difficulty of factoring the product of two large prime numbers.",
+      "difficulty": "easy",
+      "tags": [
+        "cryptography",
+        "rsa",
+        "integer_factorization",
+        "asymmetric"
+      ]
+    },
+    {
+      "id": "Q078",
+      "topic": "cyber_security_cryptography",
+      "question": "A cryptographic hash is designed to be:",
+      "options": [
+        "One-way",
+        "Reversible with a key",
+        "A block cipher",
+        "A network protocol"
+      ],
+      "answer": 0,
+      "explanation": "A cryptographic hash function is a one-way mathematical algorithm that is computationally infeasible to invert (pre-image resistance).",
+      "difficulty": "easy",
+      "tags": [
+        "cryptography",
+        "hash_function",
+        "one_way"
+      ]
+    },
+    {
+      "id": "Q079",
+      "topic": "cyber_security_cryptography",
+      "question": "A digital signature primarily provides authenticity and:",
+      "options": [
+        "Integrity",
+        "Compression",
+        "Anonymity only",
+        "Routing"
+      ],
+      "answer": 0,
+      "explanation": "Digital signatures provide message authenticity, integrity (detecting any alteration), and non-repudiation.",
+      "difficulty": "easy",
+      "tags": [
+        "cryptography",
+        "digital_signature",
+        "integrity",
+        "authenticity"
+      ]
+    },
+    {
+      "id": "Q080",
+      "topic": "cloud_computing",
+      "question": "IaaS provides customers primarily with:",
+      "options": [
+        "Virtualized compute, storage, and networking",
+        "Finished email only",
+        "A programming language",
+        "Physical office space"
+      ],
+      "answer": 0,
+      "explanation": "Infrastructure as a Service (IaaS) supplies fundamental computing resources including virtual servers, network connections, bandwidth, and storage pools.",
+      "difficulty": "easy",
+      "tags": [
+        "cloud_computing",
+        "iaas",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "Q081",
+      "topic": "cloud_computing",
+      "question": "Which cloud model provides a managed application platform for developers?",
+      "options": [
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "DaaS"
+      ],
+      "answer": 1,
+      "explanation": "Platform as a Service (PaaS) provides runtime environments, database engines, and development tools without requiring infrastructure management.",
+      "difficulty": "easy",
+      "tags": [
+        "cloud_computing",
+        "paas",
+        "platform"
+      ]
+    },
+    {
+      "id": "Q082",
+      "topic": "cloud_computing",
+      "question": "A cloud deployment model dedicated to one organization is:",
+      "options": [
+        "Public cloud",
+        "Private cloud",
+        "Community only",
+        "Open cloud"
+      ],
+      "answer": 1,
+      "explanation": "A private cloud provisioned for exclusive use by a single organization comprising multiple consumers (business units).",
+      "difficulty": "easy",
+      "tags": [
+        "cloud_computing",
+        "private_cloud",
+        "deployment_models"
+      ]
+    },
+    {
+      "id": "Q083",
+      "topic": "cloud_computing",
+      "question": "Elasticity in cloud computing means:",
+      "options": [
+        "Resources can scale with demand",
+        "Data cannot be backed up",
+        "Only fixed capacity exists",
+        "No virtualization"
+      ],
+      "answer": 0,
+      "explanation": "Cloud elasticity refers to the ability to dynamically provision and de-provision computing resources automatically in real time to match fluctuating workload demands.",
+      "difficulty": "easy",
+      "tags": [
+        "cloud_computing",
+        "elasticity",
+        "scalability"
+      ]
+    },
+    {
+      "id": "Q084",
+      "topic": "ai_machine_learning",
+      "question": "Supervised learning uses:",
+      "options": [
+        "Labeled training data",
+        "Only random actions",
+        "No data",
+        "Only rewards"
+      ],
+      "answer": 0,
+      "explanation": "Supervised learning algorithms are trained on input-output pairs consisting of input data alongside ground-truth labeled target values.",
+      "difficulty": "easy",
+      "tags": [
+        "machine_learning",
+        "supervised_learning",
+        "labeled_data"
+      ]
+    },
+    {
+      "id": "Q085",
+      "topic": "ai_machine_learning",
+      "question": "Predicting a house price is typically a:",
+      "options": [
+        "Classification task",
+        "Regression task",
+        "Clustering task",
+        "Sorting task"
+      ],
+      "answer": 1,
+      "explanation": "Because house price is a continuous numerical quantity, modeling and predicting it falls under Regression.",
+      "difficulty": "easy",
+      "tags": [
+        "machine_learning",
+        "regression",
+        "continuous_prediction"
+      ]
+    },
+    {
+      "id": "Q086",
+      "topic": "ai_machine_learning",
+      "question": "Grouping customers without predefined labels is:",
+      "options": [
+        "Supervised learning",
+        "Unsupervised learning",
+        "Reinforcement learning",
+        "Rule-based encryption"
+      ],
+      "answer": 1,
+      "explanation": "Clustering data into groups based on inherent patterns without prior ground-truth labels is an unsupervised learning technique.",
+      "difficulty": "easy",
+      "tags": [
+        "machine_learning",
+        "unsupervised_learning",
+        "clustering"
+      ]
+    },
+    {
+      "id": "Q087",
+      "topic": "ai_machine_learning",
+      "question": "RAG in generative AI combines generation with:",
+      "options": [
+        "Retrieval of external information",
+        "Only image compression",
+        "CPU scheduling",
+        "Network routing"
+      ],
+      "answer": 0,
+      "explanation": "Retrieval-Augmented Generation (RAG) optimizes large language model output by referencing an authoritative external knowledge base before generating responses.",
+      "difficulty": "easy",
+      "tags": [
+        "generative_ai",
+        "rag",
+        "retrieval_augmented_generation"
+      ]
+    },
+    {
+      "id": "Q088",
+      "topic": "data_center_infrastructure",
+      "question": "UPS in a data center primarily provides:",
+      "options": [
+        "Backup power during interruption",
+        "DNS resolution",
+        "Cooling only",
+        "Data encryption"
+      ],
+      "answer": 0,
+      "explanation": "An Uninterruptible Power Supply (UPS) provides instantaneous battery-backed power during primary utility power outages to maintain continuous operations.",
+      "difficulty": "easy",
+      "tags": [
+        "data_center",
+        "ups",
+        "backup_power"
+      ]
+    },
+    {
+      "id": "Q089",
+      "topic": "data_center_infrastructure",
+      "question": "PUE is calculated as:",
+      "options": [
+        "Total facility energy / IT equipment energy",
+        "IT energy / total energy",
+        "Cooling energy / server count",
+        "Bandwidth / power"
+      ],
+      "answer": 0,
+      "explanation": "Power Usage Effectiveness (PUE) is the standard metric defined as: PUE = (Total Facility Energy) / (IT Equipment Energy). An ideal score is 1.0.",
+      "difficulty": "easy",
+      "tags": [
+        "data_center",
+        "pue",
+        "energy_efficiency",
+        "formula"
+      ]
+    },
+    {
+      "id": "Q090",
+      "topic": "data_center_infrastructure",
+      "question": "Hot aisle/cold aisle arrangement helps improve:",
+      "options": [
+        "Cooling airflow efficiency",
+        "Database normalization",
+        "IP addressing",
+        "Encryption"
+      ],
+      "answer": 0,
+      "explanation": "Separating server racks into facing cold air intakes (cold aisles) and exhausting warm air backs (hot aisles) optimizes cooling airflow and reduces energy consumption.",
+      "difficulty": "easy",
+      "tags": [
+        "data_center",
+        "cooling",
+        "hot_cold_aisle",
+        "airflow"
+      ]
+    },
+    {
+      "id": "Q091",
+      "topic": "quantitative_aptitude",
+      "question": "25% of 480 is:",
+      "options": [
+        "100",
+        "110",
+        "120",
+        "125"
+      ],
+      "answer": 2,
+      "explanation": "25% of 480 = (25 / 100) * 480 = 480 / 4 = 120.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "percentages",
+        "arithmetic"
+      ]
+    },
+    {
+      "id": "Q092",
+      "topic": "quantitative_aptitude",
+      "question": "If A:B = 3:5 and total is 64, B equals:",
+      "options": [
+        "24",
+        "32",
+        "40",
+        "48"
+      ],
+      "answer": 2,
+      "explanation": "Total ratio units = 3 + 5 = 8. B's share = (5 / 8) * 64 = 5 * 8 = 40.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "ratio_and_proportion",
+        "arithmetic"
+      ]
+    },
+    {
+      "id": "Q093",
+      "topic": "quantitative_aptitude",
+      "question": "An item bought for Tk. 800 and sold for Tk. 920 gives profit percentage:",
+      "options": [
+        "10%",
+        "12.5%",
+        "15%",
+        "20%"
+      ],
+      "answer": 2,
+      "explanation": "Profit = 920 \u2212 800 = Tk. 120. Profit percentage = (Profit / Cost Price) * 100% = (120 / 800) * 100% = 15%.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "profit_and_loss",
+        "percentages"
+      ]
+    },
+    {
+      "id": "Q094",
+      "topic": "quantitative_aptitude",
+      "question": "A train 120 m long crosses a pole in 6 seconds. Its speed is:",
+      "options": [
+        "60 km/h",
+        "72 km/h",
+        "80 km/h",
+        "90 km/h"
+      ],
+      "answer": 1,
+      "explanation": "Speed in m/s = 120 m / 6 s = 20 m/s. Converting to km/h: 20 * (18 / 5) = 4 * 18 = 72 km/h.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "time_speed_distance",
+        "trains"
+      ]
+    },
+    {
+      "id": "Q095",
+      "topic": "quantitative_aptitude",
+      "question": "A boat travels 24 km downstream in 2 hours. Downstream speed is:",
+      "options": [
+        "10 km/h",
+        "12 km/h",
+        "14 km/h",
+        "16 km/h"
+      ],
+      "answer": 1,
+      "explanation": "Downstream speed = Distance / Time = 24 km / 2 hours = 12 km/h.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "boats_and_streams",
+        "speed"
+      ]
+    },
+    {
+      "id": "Q096",
+      "topic": "quantitative_aptitude",
+      "question": "Simple interest on Tk. 5,000 at 8% per year for 2 years is:",
+      "options": [
+        "Tk. 600",
+        "Tk. 700",
+        "Tk. 800",
+        "Tk. 900"
+      ],
+      "answer": 2,
+      "explanation": "Simple Interest (SI) = (P * R * T) / 100 = (5000 * 8 * 2) / 100 = 50 * 16 = Tk. 800.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "simple_interest",
+        "commercial_math"
+      ]
+    },
+    {
+      "id": "Q097",
+      "topic": "quantitative_aptitude",
+      "question": "A 20 L mixture has milk and water in ratio 3:1. Water is:",
+      "options": [
+        "4 L",
+        "5 L",
+        "10 L",
+        "15 L"
+      ],
+      "answer": 1,
+      "explanation": "Total parts = 3 + 1 = 4. Quantity of water = (1 / 4) * 20 L = 5 L.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "mixtures_alligations",
+        "ratios"
+      ]
+    },
+    {
+      "id": "Q098",
+      "topic": "quantitative_aptitude",
+      "question": "A fair die is rolled once. Probability of an even number is:",
+      "options": [
+        "1/6",
+        "1/3",
+        "1/2",
+        "2/3"
+      ],
+      "answer": 2,
+      "explanation": "Sample space S = {1, 2, 3, 4, 5, 6} (6 outcomes). Even numbers = {2, 4, 6} (3 outcomes). P(Even) = 3 / 6 = 1/2.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "probability",
+        "dice"
+      ]
+    },
+    {
+      "id": "Q099",
+      "topic": "quantitative_aptitude",
+      "question": "A sum doubles in 5 years at simple interest. Annual rate is:",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "answer": 2,
+      "explanation": "If a sum doubles, Interest (SI) = Principal (P). Using SI = (P * R * T) / 100 gives P = (P * R * 5) / 100, which yields R = 100 / 5 = 20%.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "simple_interest",
+        "growth_rate"
+      ]
+    },
+    {
+      "id": "Q100",
+      "topic": "quantitative_aptitude",
+      "question": "A 150 m train crosses a 250 m bridge at 20 m/s. Time taken:",
+      "options": [
+        "10 s",
+        "15 s",
+        "20 s",
+        "25 s"
+      ],
+      "answer": 2,
+      "explanation": "Total distance = Length of train + Length of bridge = 150 m + 250 m = 400 m. Time taken = Distance / Speed = 400 m / 20 m/s = 20 s.",
+      "difficulty": "easy",
+      "tags": [
+        "math",
+        "time_speed_distance",
+        "trains"
+      ]
+    }
+  ]
+}

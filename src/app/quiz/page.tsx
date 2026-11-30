@@ -40,10 +40,16 @@ import {
 } from '@/types/quiz';
 import {
   generateQuiz,
+  generateBbAdMockExam,
   filterQuestions,
   calculateTotalTimeLimit,
   formatDurationLabel,
   shuffleArray,
+  BB_AD_PRESET_NAME,
+  BB_AD_QUESTION_COUNT,
+  BB_AD_SUBJECT_KEY,
+  BB_AD_TIME_LIMIT_SECONDS,
+  QuizGenerationResult,
 } from '@/lib/quiz-engine';
 import { calculateQuizScore } from '@/lib/scoring';
 import {
@@ -56,6 +62,8 @@ import {
   getBookmarks,
   isBookmarked,
   toggleBookmark,
+  getBbAdRotationState,
+  saveBbAdRotationState,
 } from '@/lib/storage';
 import ProgressBar from '@/components/ProgressBar';
 import QuestionCard from '@/components/QuestionCard';
@@ -104,6 +112,21 @@ function QuizPageContent() {
   // Reference for stable timer callback
   const submitHandlerRef = useRef<(isTimeout?: boolean) => void>(() => {});
 
+  const restoreActiveQuiz = (active: ActiveQuizState) => {
+    setGenerationError(null);
+    setCurrentQuestions(active.questions);
+    setCurrentConfig(active.config);
+    setUserAnswers(active.userAnswers);
+    setFlaggedQuestions(active.flaggedQuestions || {});
+    setConfidenceLevels(active.confidenceLevels || {});
+    setCurrentQuestionIndex(active.currentQuestionIndex || 0);
+    setElapsedSeconds(active.elapsedSeconds || 0);
+    setTotalTimeLimitSeconds(active.totalTimeLimitSeconds || 0);
+    setRemainingSeconds(active.remainingSeconds ?? active.totalTimeLimitSeconds ?? 0);
+    setQuizActive(true);
+    setSavedQuizState(null);
+  };
+
   // 1. Fetch datasets on mount
   useEffect(() => {
     async function loadDatasets() {
@@ -151,11 +174,23 @@ function QuizPageContent() {
           return;
         }
 
-        if (
-          qPreset === 'bb_ad_it' ||
-          qPreset === 'bpsc_speed' ||
-          qPreset === 'db_keys_mastery'
-        ) {
+        if (qPreset === 'bb_ad_it') {
+          const run = searchParams.get('run');
+          const active = getActiveQuiz();
+          if (
+            active &&
+            active.config?.presetName === BB_AD_PRESET_NAME &&
+            active.questions?.length > 0 &&
+            (!run || active.config.launchRunId === run)
+          ) {
+            restoreActiveQuiz(active);
+            return;
+          }
+          launchPreset('bb_ad_it', data.datasets, run);
+          return;
+        }
+
+        if (qPreset === 'bpsc_speed' || qPreset === 'db_keys_mastery') {
           launchPreset(qPreset, data.datasets);
           return;
         }
@@ -359,33 +394,43 @@ function QuizPageContent() {
   // Launch a Preset Test
   const launchPreset = (
     presetType: 'bb_ad_it' | 'bpsc_speed' | 'db_keys_mastery',
-    customDatasets?: Dataset[]
+    customDatasets?: Dataset[],
+    launchRunId?: string | null
   ) => {
     const datasets = customDatasets || datasetsData?.datasets;
     if (!datasets || datasets.length === 0) return;
 
     if (presetType === 'bb_ad_it') {
-      // Bangladesh Bank AD IT Mock: 20 Qs, All Subjects, 20 mins, Negative Marking ON
-      setSelectedSubject('all');
+      // Bangladesh Bank AD IT Mock: 20 Qs from data/BB-AD-ICT, every topic, 20 mins
+      setSelectedSubject(BB_AD_SUBJECT_KEY);
       setSelectedDatasetId('all');
       setSelectedTopics([]);
       setSelectedDifficulty('all');
-      setQuestionCount(20);
+      setQuestionCount(BB_AD_QUESTION_COUNT);
       setSelectedTimerMode('standard_exam');
       setNegativeMarking(true);
 
+      const paper = generateBbAdMockExam(datasets, getBbAdRotationState(), BB_AD_QUESTION_COUNT);
+      if (!paper.success || paper.questions.length === 0) {
+        setGenerationError(paper.error || 'Failed to generate the Bangladesh Bank AD (IT) mock exam');
+        return;
+      }
+      saveBbAdRotationState(paper.nextState);
+
       const config: QuizConfig = {
         datasetId: 'all',
-        subject: 'all',
+        subject: BB_AD_SUBJECT_KEY,
         selectedTopics: [],
         difficulty: 'all',
-        questionCount: 20,
+        questionCount: paper.questions.length,
         timerMode: 'standard_exam',
         negativeMarking: true,
         penaltyPerWrong: 0.25,
-        presetName: 'Bangladesh Bank AD (IT) Mock Exam',
+        presetName: BB_AD_PRESET_NAME,
+        launchRunId: launchRunId || undefined,
+        totalTimeLimitSeconds: BB_AD_TIME_LIMIT_SECONDS,
       };
-      executeQuizStart(config, datasets);
+      executeQuizStart(config, datasets, paper);
     } else if (presetType === 'bpsc_speed') {
       // BPSC Speed Drill: 15 Qs, Speed Drill (45s/Q), Negative Marking ON
       setSelectedSubject('all');
@@ -544,11 +589,15 @@ function QuizPageContent() {
   };
 
   // Generic Quiz Start Executor
-  const executeQuizStart = (config: QuizConfig, customDatasets?: Dataset[]) => {
+  const executeQuizStart = (
+    config: QuizConfig,
+    customDatasets?: Dataset[],
+    prebuilt?: QuizGenerationResult
+  ) => {
     const datasets = customDatasets || datasetsData?.datasets;
-    if (!datasets || datasets.length === 0) return;
+    if (!prebuilt && (!datasets || datasets.length === 0)) return;
 
-    const result = generateQuiz(datasets, config);
+    const result = prebuilt ?? generateQuiz(datasets || [], config);
     if (!result.success || result.questions.length === 0) {
       setGenerationError(result.error || 'Failed to generate quiz');
       return;
@@ -1067,7 +1116,7 @@ function QuizPageContent() {
           {/* Preset 1: BB AD IT */}
           <button
             type="button"
-            onClick={() => launchPreset('bb_ad_it')}
+            onClick={() => launchPreset('bb_ad_it', undefined, searchParams.get('run'))}
             className="group flex flex-col justify-between rounded-xl p-3.5 text-left border border-slate-800 bg-slate-900/90 hover:border-emerald-500/50 hover:bg-slate-850 transition-all"
           >
             <div>
@@ -1080,7 +1129,7 @@ function QuizPageContent() {
                 </span>
               </div>
               <p className="text-[11px] text-slate-400">
-                20 mins &bull; All Subjects &bull; -0.25 Negative Marking
+                20 mins &bull; Every BB AD topic &bull; New paper each launch &bull; -0.25
               </p>
             </div>
             <span className="mt-2 text-[10px] font-semibold text-emerald-400 flex items-center gap-1">

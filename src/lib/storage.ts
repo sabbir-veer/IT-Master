@@ -1,5 +1,6 @@
 import { ActiveQuizState, QuizResult } from '@/types/quiz';
 import { Question } from '@/types/dataset';
+import { BbAdRotationState } from '@/lib/quiz-engine';
 
 const STORAGE_KEYS = {
   ATTEMPTS: 'bd_it_quiz_attempts_v1',
@@ -7,6 +8,7 @@ const STORAGE_KEYS = {
   LAST_RESULT: 'bd_it_last_result_v1',
   MISTAKE_VAULT: 'bd_it_mistake_vault_v1',
   BOOKMARKS: 'bd_it_bookmarks_v1',
+  BB_AD_ROTATION: 'bd_it_bb_ad_rotation_v1',
 };
 
 function isBrowser(): boolean {
@@ -228,5 +230,35 @@ export function clearBookmarks(): void {
     window.localStorage.removeItem(STORAGE_KEYS.BOOKMARKS);
   } catch (error) {
     console.error('Failed to clear bookmarks:', error);
+  }
+}
+
+// ==========================================
+// BB AD (IT) PAPER ROTATION
+// ==========================================
+
+export function getBbAdRotationState(): BbAdRotationState | null {
+  if (!isBrowser()) return null;
+  try {
+    const data = window.localStorage.getItem(STORAGE_KEYS.BB_AD_ROTATION);
+    if (!data) return null;
+    const parsed = JSON.parse(data) as BbAdRotationState;
+    if (!parsed || typeof parsed !== 'object') return null;
+    return {
+      remaining: parsed.remaining && typeof parsed.remaining === 'object' ? parsed.remaining : {},
+      served: parsed.served && typeof parsed.served === 'object' ? parsed.served : {},
+    };
+  } catch (error) {
+    console.error('Failed to read BB AD rotation state:', error);
+    return null;
+  }
+}
+
+export function saveBbAdRotationState(state: BbAdRotationState): void {
+  if (!isBrowser()) return;
+  try {
+    window.localStorage.setItem(STORAGE_KEYS.BB_AD_ROTATION, JSON.stringify(state));
+  } catch (error) {
+    console.error('Failed to save BB AD rotation state:', error);
   }
 }

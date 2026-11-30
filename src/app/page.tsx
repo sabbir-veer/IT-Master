@@ -2,6 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import {
   Sparkles,
   BookOpen,
@@ -27,6 +28,7 @@ import { getAttempts, getLastResult, getMistakeVault, getBookmarks } from '@/lib
 import { calculateAnalytics } from '@/lib/analytics';
 
 export default function HomePage() {
+  const router = useRouter();
   const [datasetsData, setDatasetsData] = useState<DatasetScanResult | null>(null);
   const [analytics, setAnalytics] = useState<OverallAnalytics | null>(null);
   const [mistakeVaultCount, setMistakeVaultCount] = useState(0);
@@ -197,7 +199,7 @@ export default function HomePage() {
                 Bangladesh Bank AD (IT) Mock
               </h3>
               <p className="mt-1 text-xs text-slate-400 leading-relaxed">
-                Full syllabus cross-topic simulation. 20 Questions, 20-minute countdown exam timer, standard -0.25 penalty per incorrect answer.
+                A new 20-question paper from the Bangladesh Bank AD (IT) bank. Every topic is included, and questions stay out of later papers until that topic&apos;s pool has been used. 20-minute timer, -0.25 penalty.
               </p>
               <div className="mt-4 flex flex-wrap gap-2 text-[11px] text-slate-400">
                 <span className="rounded bg-slate-950 px-2 py-0.5 border border-slate-800">
@@ -213,12 +215,13 @@ export default function HomePage() {
             </div>
 
             <div className="mt-6 pt-4 border-t border-slate-800/80">
-              <Link
-                href="/quiz?preset=bb_ad_it"
+              <button
+                type="button"
+                onClick={() => router.push(`/quiz?preset=bb_ad_it&run=${Date.now()}`)}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-emerald-500 py-2.5 text-xs font-bold text-slate-950 transition-all hover:bg-emerald-400 hover:scale-[1.01]"
               >
                 <Zap className="h-3.5 w-3.5" /> Launch BB AD Mock Exam
-              </Link>
+              </button>
             </div>
           </div>
 

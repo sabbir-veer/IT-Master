@@ -1,11 +1,17 @@
 import { describe, it, expect } from 'vitest';
 import {
   generateQuiz,
+  generateBbAdMockExam,
+  allocateTopicQuotas,
+  questionKey,
   shuffleArray,
   filterQuestions,
   calculateTotalTimeLimit,
   formatDurationLabel,
+  BB_AD_QUESTION_COUNT,
+  BB_AD_TIME_LIMIT_SECONDS,
 } from '@/lib/quiz-engine';
+import { scanDatasets } from '@/lib/dataset-scanner';
 import { Dataset, Question } from '@/types/dataset';
 
 const mockQuestions: Question[] = [
@@ -168,5 +174,116 @@ describe('Quiz Engine', () => {
     const totalTime = calculateTotalTimeLimit(mockQuestions, 'untimed');
     expect(totalTime).toBe(0);
     expect(formatDurationLabel(totalTime)).toBe('Untimed');
+  });
+});
+
+function makeQuestion(datasetId: string, id: string, topic: string): Question {
+  return {
+    id,
+    topic,
+    question: `${topic} ${id}`,
+    options: ['A', 'B', 'C', 'D'],
+    answer: 0,
+    difficulty: 'easy',
+    dataset_id: datasetId,
+  };
+}
+
+describe('Bangladesh Bank AD mock papers', () => {
+  it('gives every topic a seat before giving extras to larger banks', () => {
+    const quotas = allocateTopicQuotas(
+      {
+        computer_networks: 15,
+        digital_logic: 12,
+        dbms: 10,
+        data_structures_algorithms: 10,
+        memory_management: 10,
+        cyber_security_cryptography: 10,
+        quantitative_aptitude: 10,
+        operating_systems: 7,
+        linux_commands: 5,
+        cloud_computing: 4,
+        ai_machine_learning: 4,
+        data_center_infrastructure: 3,
+      },
+      20
+    );
+
+    expect(Object.values(quotas).reduce((sum, count) => sum + count, 0)).toBe(20);
+    expect(Object.keys(quotas)).toHaveLength(12);
+    expect(Object.values(quotas).every((count) => count >= 1)).toBe(true);
+    expect(quotas.data_center_infrastructure).toBe(1);
+    expect(quotas.linux_commands).toBe(1);
+    expect(quotas.computer_networks).toBe(2);
+  });
+
+  it('keeps later papers off questions already served until a topic pool cycles', () => {
+    const questions = [
+      ...['A1', 'A2', 'A3', 'A4'].map((id) => makeQuestion('bb', id, 'networks')),
+      ...['B1', 'B2', 'B3'].map((id) => makeQuestion('bb', id, 'os')),
+      ...['C1', 'C2'].map((id) => makeQuestion('bb', id, 'logic')),
+    ];
+    const dataset: Dataset = {
+      dataset_id: 'bangladesh_bank_ad_ict_fixture',
+      title: 'BB AD fixture',
+      subject: 'BB-AD-ICT',
+      topics: { networks: 'Networks', os: 'OS', logic: 'Logic' },
+      questions,
+    };
+
+    const first = generateBbAdMockExam([dataset], null, 5);
+    const second = generateBbAdMockExam([dataset], first.nextState, 5);
+
+    expect(first.questions).toHaveLength(5);
+    expect(second.questions).toHaveLength(5);
+    expect(new Set(first.questions.map((q) => q.topic)).size).toBe(3);
+    expect(new Set(second.questions.map((q) => q.topic)).size).toBe(3);
+
+    const firstKeys = new Set(first.questions.map(questionKey));
+    const secondKeys = second.questions.map(questionKey);
+    const overlap = secondKeys.filter((key) => firstKeys.has(key));
+    // logic has only 2 questions and a quota of 1, so two papers stay disjoint.
+    // os has 3 questions and a quota of 2, so the second paper must reuse one.
+    expect(overlap).toHaveLength(1);
+    expect(overlap[0]).toMatch(/::B[123]$/);
+    expect(first.totalTimeLimitSeconds).toBe(BB_AD_TIME_LIMIT_SECONDS);
+  });
+
+  it('builds 20-question BB AD papers that cover every topic and rotate the real bank', async () => {
+    const scanned = await scanDatasets();
+    const topics = new Set<string>();
+    for (const dataset of scanned.datasets) {
+      if (!dataset.dataset_id.startsWith('bangladesh_bank_ad_ict')) continue;
+      for (const question of dataset.questions) topics.add(question.topic);
+    }
+    expect(topics.size).toBe(12);
+
+    let state = null;
+    const papers = [];
+    for (let i = 0; i < 3; i += 1) {
+      const paper = generateBbAdMockExam(scanned.datasets, state, BB_AD_QUESTION_COUNT);
+      expect(paper.success).toBe(true);
+      expect(paper.questions).toHaveLength(BB_AD_QUESTION_COUNT);
+      expect(paper.totalTimeLimitSeconds).toBe(BB_AD_TIME_LIMIT_SECONDS);
+      expect(new Set(paper.questions.map(questionKey)).size).toBe(BB_AD_QUESTION_COUNT);
+      expect(new Set(paper.questions.map((q) => q.topic))).toEqual(topics);
+      papers.push(paper);
+      state = paper.nextState;
+    }
+
+    const seen = new Set<string>();
+    for (const paper of papers) {
+      for (const question of paper.questions) {
+        const key = questionKey(question);
+        expect(seen.has(key)).toBe(false);
+        seen.add(key);
+      }
+    }
+
+    const fourth = generateBbAdMockExam(scanned.datasets, state, BB_AD_QUESTION_COUNT);
+    const repeated = fourth.questions.filter((question) => seen.has(questionKey(question)));
+    expect(new Set(repeated.map((question) => question.topic))).toEqual(
+      new Set(['data_center_infrastructure', 'operating_systems'])
+    );
   });
 });

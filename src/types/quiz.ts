@@ -19,6 +19,8 @@ export interface QuizConfig {
   negativeMarking?: boolean; // enable -0.25 penalty per incorrect answer
   penaltyPerWrong?: number; // default 0.25
   presetName?: string;
+  /** Distinguishes a fresh BB AD launch from a refresh of the same paper. */
+  launchRunId?: string;
   isMistakeDrill?: boolean;
   isBookmarkDrill?: boolean;
 }
