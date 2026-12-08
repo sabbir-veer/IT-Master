@@ -1,0 +1,568 @@
+{
+  "dataset_id": "bcc_ap_2023",
+  "title": "Bangladesh Computer Council (BCC) Assistant Programmer Exam - 2023 (BIBM)",
+  "topics": {
+    "programming_oop": "Programming, OOP & Exception Handling",
+    "data_structures_algorithms": "Data Structures & Algorithms",
+    "dbms": "Database Management Systems",
+    "networking_web": "Computer Networks & Web Technologies",
+    "cyber_security_blockchain": "Cyber Security & Blockchain",
+    "ai_cloud": "AI, Neural Networks & Cloud Computing"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "programming_oop",
+      "question": "The statements that allows you to define a block of code to be tested for exceptions while it is being executed is called ____.",
+      "options": [
+        "Try-catch",
+        "If-else",
+        "Switch-case",
+        "Do-while"
+      ],
+      "answer": 0,
+      "explanation": "A try-catch block defines a block of code to be tested for exceptions (try) and a block to handle any exceptions that occur (catch).",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "programming",
+        "exception_handling",
+        "try_catch"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "networking_web",
+      "question": "IPv6 is how many bits?",
+      "options": [
+        "32 bits",
+        "128 bits",
+        "64 bits",
+        "256 bits"
+      ],
+      "answer": 1,
+      "explanation": "IPv6 addresses are 128 bits long, written as eight groups of four hexadecimal digits.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "networking",
+        "ipv6",
+        "addressing"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "programming_oop",
+      "question": "What are the inbuilt classes?",
+      "options": [
+        "Classes created only at runtime by the user",
+        "Abstract classes without any methods",
+        "Predefined classes that are already provided in a programming language",
+        "Classes that cannot be instantiated"
+      ],
+      "answer": 2,
+      "explanation": "Inbuilt (built-in) classes are predefined classes that are already provided in a programming language's standard library.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "oop",
+        "inbuilt_classes",
+        "programming"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "networking_web",
+      "question": "An optical fiber has a single solid dielectric cylinder known as the core, which is surrounded by a solid dielectric ____.",
+      "options": [
+        "buffer",
+        "jacket",
+        "shield",
+        "cladding"
+      ],
+      "answer": 3,
+      "explanation": "In an optical fiber, the inner core is surrounded by a solid dielectric layer called the cladding, which has a lower refractive index to keep light inside the core via total internal reflection.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "networking",
+        "optical_fiber",
+        "cladding"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "ai_cloud",
+      "question": "What does the axon of neural network do?",
+      "options": [
+        "Axon transmits the electrical/nerve signal away from the neuron cell body",
+        "Axon stores weights permanently in ROM",
+        "Axon receives signals from outside the network only",
+        "Axon converts digital signals to optical fiber"
+      ],
+      "answer": 0,
+      "explanation": "Inspired by biological neurons, an axon transmits the electrical/nerve signal away from the neuron cell body toward other neurons.",
+      "difficulty": "medium",
+      "tags": [
+        "BCC_AP_2023",
+        "ai",
+        "neural_network",
+        "axon"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "networking_web",
+      "question": "In which layer does IPSec work?",
+      "options": [
+        "Application Layer",
+        "Network Layer",
+        "Transport Layer",
+        "Data Link Layer"
+      ],
+      "answer": 1,
+      "explanation": "IPSec (Internet Protocol Security) operates at the Network Layer (Layer 3) to authenticate and encrypt IP packets.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "networking",
+        "ipsec",
+        "network_layer"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "programming_oop",
+      "question": "What can be used to terminate for(; ;)?",
+      "options": [
+        "Continue statement",
+        "Goto label only",
+        "Break statement",
+        "Null statement"
+      ],
+      "answer": 2,
+      "explanation": "An infinite loop such as for(; ;) can be terminated immediately using a break statement.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "programming",
+        "loops",
+        "break_statement"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "programming_oop",
+      "question": "A feature of object-oriented programming languages that allows a specific routine to use variables of different types at different times is called ____ in OOP.",
+      "options": [
+        "Encapsulation",
+        "Abstraction",
+        "Inheritance",
+        "Polymorphism"
+      ],
+      "answer": 3,
+      "explanation": "Polymorphism allows routines, methods, or operators to operate on variables/objects of different types at different times.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "oop",
+        "polymorphism"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "programming_oop",
+      "question": "Which variable violates the principle of encapsulation?",
+      "options": [
+        "Global variable",
+        "Local variable",
+        "Private variable",
+        "Protected variable"
+      ],
+      "answer": 0,
+      "explanation": "Global variables can be accessed and modified from anywhere in a program, bypassing object boundaries and violating encapsulation.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "oop",
+        "encapsulation",
+        "global_variable"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "dbms",
+      "question": "What is the degree of a relation?",
+      "options": [
+        "The number of rows (tuples) in the given table",
+        "The number of attributes (columns) in the given table",
+        "The number of foreign keys in the database",
+        "The number of tables in the schema"
+      ],
+      "answer": 1,
+      "explanation": "In a relational database, the degree of a relation (table) is the total number of attributes (columns) in that table.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "dbms",
+        "relation_degree",
+        "attributes"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "networking_web",
+      "question": "What is the popular way of linking many documents?",
+      "options": [
+        "Firewalls",
+        "Subnets",
+        "Hyperlinks (URLs)",
+        "Packets"
+      ],
+      "answer": 2,
+      "explanation": "Hyperlinks (URLs) are the standard mechanism for connecting and navigating across web documents.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "web",
+        "hyperlinks",
+        "urls"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "cyber_security_blockchain",
+      "question": "Software that is downloaded from the internet and installed, which is malicious, is called:",
+      "options": [
+        "Freeware",
+        "Firmware",
+        "Middleware",
+        "Malware (or Malicious Software)"
+      ],
+      "answer": 3,
+      "explanation": "Malware (malicious software) refers to intrusive or harmful software downloaded and installed to damage, disrupt, or gain unauthorized access to systems.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "cyber_security",
+        "malware"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "programming_oop",
+      "question": "Which types of members can't be accessed in derived classes of a base class?",
+      "options": [
+        "Private Member",
+        "Public Member",
+        "Protected Member",
+        "Static Public Member"
+      ],
+      "answer": 0,
+      "explanation": "Private members of a base class are accessible only within that base class itself and cannot be directly accessed in derived classes.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "oop",
+        "inheritance",
+        "private_member"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "data_structures_algorithms",
+      "question": "What is the prefix conversion of the expression A + (B - C) * D?",
+      "options": [
+        "+*A-BCD",
+        "+A*-BCD",
+        "ABC-*D+",
+        "*+A-BCD"
+      ],
+      "answer": 1,
+      "explanation": "Converting A + (B - C) * D to prefix: (B - C) -> -BC, then (-BC) * D -> *-BCD, then A + (*-BCD) -> +A*-BCD.",
+      "difficulty": "medium",
+      "tags": [
+        "BCC_AP_2023",
+        "data_structures",
+        "prefix_expression",
+        "expression_conversion"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "data_structures_algorithms",
+      "question": "What is the minimum number of nodes for a binary tree of height h?",
+      "options": [
+        "2^h",
+        "2^(h+1) - 1",
+        "h + 1",
+        "2h"
+      ],
+      "answer": 2,
+      "explanation": "For a binary tree of height h (counting edges from root to deepest leaf), the minimum number of nodes is h + 1 (a skewed tree).",
+      "difficulty": "medium",
+      "tags": [
+        "BCC_AP_2023",
+        "data_structures",
+        "binary_tree",
+        "minimum_nodes"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "programming_oop",
+      "question": "What is the syntax for calling a static method in a class?",
+      "options": [
+        "object_name -> method_name",
+        "method_name.class_name",
+        "static.method_name",
+        "class_name.method_name"
+      ],
+      "answer": 3,
+      "explanation": "Static methods belong to the class rather than an instance, so they are called using the class name followed by the method name (ClassName.methodName).",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "oop",
+        "static_method",
+        "syntax"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "dbms",
+      "question": "Which normalizations use functional dependency?",
+      "options": [
+        "Second Normal Form (2NF), Third Normal Form (3NF) and BCNF (Boyce-Codd Normal Form)",
+        "1NF only",
+        "4NF and 5NF only",
+        "None of the normal forms"
+      ],
+      "answer": 0,
+      "explanation": "2NF, 3NF, and BCNF are defined directly in terms of functional dependencies (partial, transitive, and determinant-superkey dependencies).",
+      "difficulty": "medium",
+      "tags": [
+        "BCC_AP_2023",
+        "dbms",
+        "normalization",
+        "functional_dependency"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "programming_oop",
+      "question": "When a function calls itself directly or indirectly, it is called:",
+      "options": [
+        "Iteration",
+        "Recursion",
+        "Encapsulation",
+        "Overloading"
+      ],
+      "answer": 1,
+      "explanation": "Recursion is the programming technique where a function calls itself directly or indirectly.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "programming",
+        "recursion"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "ai_cloud",
+      "question": "Machine learning is a feature of cloud computing? True or False.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "Per the exam key, this statement is True (major cloud platforms provide integrated machine learning services and capabilities).",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "cloud_computing",
+        "machine_learning",
+        "true_false"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "dbms",
+      "question": "Which join is used to include non-matching records in the output?",
+      "options": [
+        "Inner join only",
+        "Equi join only",
+        "Left join, Right join or Full outer join",
+        "Natural join only"
+      ],
+      "answer": 2,
+      "explanation": "Outer joins—Left join, Right join, and Full outer join—retain non-matching records from one or both participating tables.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "dbms",
+        "sql_joins",
+        "outer_join"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "programming_oop",
+      "question": "What is the name of the technique in which a function uses multiple copies?",
+      "options": [
+        "Abstraction",
+        "Polymorphism",
+        "Compilation",
+        "Recursion"
+      ],
+      "answer": 3,
+      "explanation": "Recursion creates multiple activation frames (copies) of a function on the call stack as it invokes itself.",
+      "difficulty": "medium",
+      "tags": [
+        "BCC_AP_2023",
+        "programming",
+        "recursion",
+        "call_stack"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "cyber_security_blockchain",
+      "question": "In which way can blockchain data be modified?",
+      "options": [
+        "Cannot modify",
+        "Via SQL UPDATE statement",
+        "By any single peer node",
+        "Through standard HTTP PUT"
+      ],
+      "answer": 0,
+      "explanation": "Blockchain is an append-only immutable ledger; recorded data cannot be arbitrarily modified once validated and chained.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "blockchain",
+        "immutability"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "dbms",
+      "question": "Which level of abstraction specifies the data and relationships between data?",
+      "options": [
+        "Physical Level",
+        "Logical Level (or Logical Schema)",
+        "View Level",
+        "Hardware Level"
+      ],
+      "answer": 1,
+      "explanation": "The Logical Level (Logical Schema) in database abstraction describes what data are stored and the relationships that exist among those data.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "dbms",
+        "data_abstraction",
+        "logical_level"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "cyber_security_blockchain",
+      "question": "What is a distributed ledger on a peer-to-peer network called?",
+      "options": [
+        "Relational database",
+        "Cache memory",
+        "Blockchain",
+        "Firewall"
+      ],
+      "answer": 2,
+      "explanation": "A blockchain is a decentralized, distributed ledger maintained across nodes in a peer-to-peer network.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "blockchain",
+        "distributed_ledger",
+        "p2p"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "cyber_security_blockchain",
+      "question": "What are hackers called who find bugs and vulnerabilities?",
+      "options": [
+        "Black hat hackers",
+        "Script kiddies",
+        "Cracker",
+        "White hat hacker or Ethical Hacker"
+      ],
+      "answer": 3,
+      "explanation": "White hat hackers (Ethical Hackers) are authorized security professionals who identify bugs and vulnerabilities to help secure systems.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "cyber_security",
+        "ethical_hacker",
+        "white_hat"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "data_structures_algorithms",
+      "question": "In which data structures/algorithms is recursion used?",
+      "options": [
+        "Trees (e.g. for traversal), Graphs (e.g. DFS), Divide and Conquer Algorithm, Heaps etc.",
+        "Static arrays only",
+        "CPU registers only",
+        "Optical fibers only"
+      ],
+      "answer": 0,
+      "explanation": "Recursion is widely used in tree traversals, graph DFS, heaps, and divide-and-conquer algorithms.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "data_structures",
+        "recursion",
+        "trees_graphs"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "dbms",
+      "question": "What is the 'D' in ACID property in database?",
+      "options": [
+        "Distribution",
+        "Durability",
+        "Dependency",
+        "Deadlock"
+      ],
+      "answer": 1,
+      "explanation": "In ACID (Atomicity, Consistency, Isolation, Durability), 'D' stands for Durability, guaranteeing that committed transactions persist even after system crashes.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "dbms",
+        "acid",
+        "durability"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "cyber_security_blockchain",
+      "question": "What is the function of a firewall?",
+      "options": [
+        "Assigning dynamic IP addresses to hosts",
+        "Compiling source code into machine code",
+        "Network monitoring, filtering, and controlling of incoming and outgoing traffic",
+        "Translating domain names to IP addresses"
+      ],
+      "answer": 2,
+      "explanation": "A firewall monitors, filters, and controls incoming and outgoing network traffic based on predetermined security rules.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "cyber_security",
+        "firewall",
+        "traffic_filtering"
+      ]
+    }
+  ]
+}

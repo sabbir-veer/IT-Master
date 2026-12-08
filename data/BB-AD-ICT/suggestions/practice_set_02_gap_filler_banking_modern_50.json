@@ -1,0 +1,1072 @@
+{
+  "dataset_id": "bb_ad_ict_practice_gap_filler_50",
+  "title": "Practice Set 02 | Critical Blind Spots: Banking IT, Security, Linux, SQL & 2026 Tech (50 Qs)",
+  "description": "50 brand-new high-probability questions (all tagged 'new_predicted_gap') plugging every blind spot uncovered across your 1,476-question dataset — zero overlap with S-Tier Master Set.",
+  "topics": {
+    "bangladesh_bank_it_systems": "Bangladesh Bank Payment Systems, CBS & Compliance",
+    "enterprise_security_soc": "Enterprise Cyber Security, PKI, OWASP & SOC",
+    "advanced_dbms_sql": "Advanced DBMS, Isolation, Indexing & SQL",
+    "os_linux_internals": "OS Synchronization, Memory & Linux Admin",
+    "modern_tech_2026": "2026 Modern Tech: Cloud, DevOps, AI/ML & APIs"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "Which clearing system operated by Bangladesh Bank automates interbank cheque clearing using cheque images and MICR data?",
+      "options": [
+        "BACPS (under BACH)",
+        "NPSB",
+        "SWIFT",
+        "BEFTN"
+      ],
+      "answer": 0,
+      "explanation": "BACPS (Bangladesh Automated Cheque Processing System) is part of BACH (Bangladesh Automated Clearing House) and clears paper cheques electronically via image & MICR data.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "bangladesh_bank",
+        "bacps",
+        "bach"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "What is 'Binimoy' launched under Bangladesh Bank's supervision?",
+      "options": [
+        "A national credit rating agency",
+        "An Interoperable Digital Transaction Platform (IDTP) connecting banks, MFS providers, and PSPs",
+        "A SWIFT replacement for cross-border USD settlement",
+        "A hardware security module for ATM PIN encryption"
+      ],
+      "answer": 1,
+      "explanation": "Binimoy is Bangladesh's Interoperable Digital Transaction Platform (IDTP) enabling seamless fund transfers between banks, MFS (bKash/Nagad/Rocket), and PSPs.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "bangladesh_bank",
+        "binimoy",
+        "idtp"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "Which international security standard specifically governs organizations that handle, process, or transmit payment card (debit/credit card) data?",
+      "options": [
+        "ISO 9001",
+        "PCI-DSS",
+        "HIPAA",
+        "ITIL v4"
+      ],
+      "answer": 1,
+      "explanation": "PCI-DSS (Payment Card Industry Data Security Standard) mandates strict controls for cardholder data security across banks, card issuers, and payment gateways.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "pci_dss",
+        "compliance",
+        "security"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "ISO/IEC 27001 is the globally recognized standard for establishing and maintaining a(n):",
+      "options": [
+        "Enterprise Resource Planning (ERP) system",
+        "Information Security Management System (ISMS)",
+        "Fiber-optic cabling standard",
+        "Relational database query language"
+      ],
+      "answer": 1,
+      "explanation": "ISO/IEC 27001 defines requirements for an Information Security Management System (ISMS) and is widely referenced in Bangladesh Bank ICT Security Guidelines.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "iso_27001",
+        "isms",
+        "compliance"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "In Core Banking Solutions (CBS), the 'Maker-Checker' principle is an internal control that requires:",
+      "options": [
+        "Two independent database servers running different operating systems",
+        "One authorized user to initiate/enter a transaction and a second distinct authorized user to verify/approve it before execution",
+        "Automatic encryption of every SQL query",
+        "Daily rebooting of all branch routers"
+      ],
+      "answer": 1,
+      "explanation": "Maker-Checker enforces dual control / segregation of duties to prevent unauthorized or fraudulent financial transactions and configuration changes.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "cbs",
+        "maker_checker",
+        "internal_control"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "What is the primary purpose of a Hardware Security Module (HSM) in banking payment networks (ATM/POS/PKI)?",
+      "options": [
+        "Increasing CPU clock speed of teller workstations",
+        "Tamper-resistant physical generation, storage, and cryptographic processing of sensitive keys (such as PIN and signing keys)",
+        "Compressing backup tape archives",
+        "Providing wireless Wi-Fi coverage inside bank branches"
+      ],
+      "answer": 1,
+      "explanation": "HSMs safeguard cryptographic keys inside FIPS 140-2/140-3 tamper-resistant hardware for ATM PIN verification, EMV card issuance, SWIFT signing, and CA root keys.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "hsm",
+        "cryptography"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "Which type of backup copies ALL files changed since the LAST FULL backup (and does NOT reset the archive bit), making restores faster than incremental backups?",
+      "options": [
+        "Incremental backup",
+        "Differential backup",
+        "Mirroring",
+        "Cold backup"
+      ],
+      "answer": 1,
+      "explanation": "Differential backup backs up everything changed since the last full backup (restore needs only Full + latest Differential). Incremental backs up changes since the last backup of any type (restore needs Full + all subsequent Incrementals).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "backup",
+        "differential_vs_incremental"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "In Uptime Institute Data Center Tier classifications, which Tier provides Fault-Tolerant (2N or 2N+1) completely independent power and cooling paths with ~99.995% availability?",
+      "options": [
+        "Tier I",
+        "Tier II",
+        "Tier III",
+        "Tier IV"
+      ],
+      "answer": 3,
+      "explanation": "Tier I (99.671%) = basic; Tier II (99.741%) = redundant components; Tier III (99.982%) = concurrently maintainable; Tier IV (99.995%) = fault-tolerant (used by critical central banking data centers).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "data_center",
+        "tier_4",
+        "availability",
+        "banking_it"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "In Bangladesh's retail digital payments, what is 'Bangla QR'?",
+      "options": [
+        "A national biometric passport verification scanner",
+        "Bangladesh Bank's standardized interoperable QR code specification for merchant payments across banks and MFS",
+        "A proprietary barcode used only on bank cheques",
+        "An antivirus engine for mobile banking apps"
+      ],
+      "answer": 1,
+      "explanation": "Bangla QR is Bangladesh Bank's EMVCo-compliant national QR standard allowing customers of any participating bank or MFS app to scan one merchant QR code.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "bangla_qr",
+        "bangladesh_bank"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "bangladesh_bank_it_systems",
+      "question": "In SWIFT international messaging, a BIC (Bank Identifier Code / SWIFT code) typically consists of how many characters?",
+      "options": [
+        "4 or 6 characters",
+        "8 or 11 characters",
+        "16 digits",
+        "32 hexadecimal characters"
+      ],
+      "answer": 1,
+      "explanation": "A SWIFT/BIC code is 8 characters (bank 4 + country 2 + location 2) or 11 characters (adding a 3-character branch code, e.g., BBHOBDDHXXX for Bangladesh Bank).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "swift",
+        "bic"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "enterprise_security_soc",
+      "question": "Which network authentication protocol uses symmetric-key cryptography and a trusted Key Distribution Center (KDC) issuing Ticket-Granting Tickets (TGTs)?",
+      "options": [
+        "RADIUS",
+        "Kerberos",
+        "BGP",
+        "SNMPv2"
+      ],
+      "answer": 1,
+      "explanation": "Kerberos (default TCP/UDP port 88, used in Active Directory) uses an Authentication Server (AS) and Ticket-Granting Server (TGS) inside a KDC to issue time-limited encrypted tickets.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "security",
+        "kerberos",
+        "authentication"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "enterprise_security_soc",
+      "question": "What is the primary function of a Web Application Firewall (WAF) compared to a traditional network firewall?",
+      "options": [
+        "Filtering Layer 7 HTTP/HTTPS traffic to block web attacks like SQLi, XSS, and CSRF",
+        "Assigning VLAN IDs on Layer 2 switches",
+        "Performing NAT between private and public IPv4 ranges",
+        "Encrypting hard disk partitions"
+      ],
+      "answer": 0,
+      "explanation": "A WAF inspects application-layer HTTP/HTTPS requests and responses to mitigate OWASP web vulnerabilities (SQL injection, XSS, RFI, bot abuse).",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "security",
+        "waf",
+        "owasp"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "enterprise_security_soc",
+      "question": "What does an HMAC (Hash-based Message Authentication Code) provide that a plain SHA-256 hash alone cannot provide?",
+      "options": [
+        "Data compression",
+        "Data integrity AND authenticity using a shared secret key",
+        "Asymmetric public-key encryption",
+        "Automatic IP address translation"
+      ],
+      "answer": 1,
+      "explanation": "Anyone can recompute a plain SHA-256 hash on tampered data, whereas HMAC combines a cryptographic hash with a secret key so only holders of the key can generate/verify the tag.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cryptography",
+        "hmac",
+        "integrity"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "enterprise_security_soc",
+      "question": "In Public Key Infrastructure (PKI), which standard defines the format of public-key digital certificates used in HTTPS/TLS?",
+      "options": [
+        "IEEE 802.11",
+        "X.509",
+        "RFC 1918",
+        "POSIX"
+      ],
+      "answer": 1,
+      "explanation": "ITU-T X.509 defines the standard format for digital certificates binding an entity's identity to its public key, signed by a Certificate Authority (CA).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cryptography",
+        "pki",
+        "x509"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "enterprise_security_soc",
+      "question": "Which OWASP vulnerability occurs when an attacker tricks a server-side web application into making unintended HTTP requests to internal metadata endpoints or private LAN services?",
+      "options": [
+        "Cross-Site Scripting (XSS)",
+        "Server-Side Request Forgery (SSRF)",
+        "Clickjacking",
+        "Buffer Underflow"
+      ],
+      "answer": 1,
+      "explanation": "SSRF abuses server functionality to fetch internal URLs (e.g., cloud metadata 169.254.169.254 or internal admin panels) unreachable from the public internet.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "security",
+        "owasp",
+        "ssrf"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "enterprise_security_soc",
+      "question": "Which security mechanism defends web applications against Cross-Site Request Forgery (CSRF) attacks?",
+      "options": [
+        "Disabling HTTPS",
+        "Using unpredictable anti-CSRF synchronizer tokens and SameSite cookie attributes",
+        "Storing passwords in Base64",
+        "Using MD5 for session IDs"
+      ],
+      "answer": 1,
+      "explanation": "Anti-CSRF tokens (verified server-side) combined with SameSite=Strict/Lax cookies prevent malicious third-party sites from forging authenticated state-changing requests.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "security",
+        "csrf",
+        "web_security"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "enterprise_security_soc",
+      "question": "In asymmetric cryptography, Elliptic Curve Cryptography (ECC) is increasingly favored over RSA for modern TLS and mobile systems primarily because:",
+      "options": [
+        "ECC is a symmetric cipher",
+        "ECC provides equivalent cryptographic strength using much smaller key sizes (e.g., 256-bit ECC ≈ 3072-bit RSA), improving speed and efficiency",
+        "ECC requires no mathematical assumptions",
+        "RSA cannot be used for digital signatures"
+      ],
+      "answer": 1,
+      "explanation": "ECC's shorter keys drastically reduce CPU, memory, and bandwidth overhead while delivering comparable security to much longer RSA keys.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cryptography",
+        "ecc",
+        "rsa"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "enterprise_security_soc",
+      "question": "Which type of Cross-Site Scripting (XSS) attack is considered most dangerous because the malicious script is permanently saved in the target application's database and served to every victim viewing that page?",
+      "options": [
+        "Reflected XSS",
+        "Stored (Persistent) XSS",
+        "DOM-based XSS",
+        "Blind SQLi"
+      ],
+      "answer": 1,
+      "explanation": "Stored XSS persists on the server (e.g., in comments or profiles) and executes in the browser of every user who loads the compromised page.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "security",
+        "xss",
+        "owasp"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "enterprise_security_soc",
+      "question": "What is the difference between Authentication and Authorization in information security?",
+      "options": [
+        "Authentication verifies WHO a user is; Authorization determines WHAT resources/actions that authenticated user is permitted to access",
+        "Authorization happens before Authentication",
+        "Authentication encrypts files; Authorization backs them up",
+        "They are identical terms"
+      ],
+      "answer": 0,
+      "explanation": "AuthN (Authentication) proves identity (password, MFA, biometrics); AuthZ (Authorization) enforces permissions/roles (RBAC/ABAC).",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "security",
+        "authn_vs_authz"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "enterprise_security_soc",
+      "question": "Which cryptographic property ensures that even if a server's long-term private key is compromised in the future, previously recorded TLS session traffic cannot be decrypted?",
+      "options": [
+        "Security through obscurity",
+        "Perfect Forward Secrecy (PFS)",
+        "ECB mode encryption",
+        "Non-repudiation"
+      ],
+      "answer": 1,
+      "explanation": "Perfect Forward Secrecy (achieved via ephemeral Diffie-Hellman key exchange, ECDHE, mandatory in TLS 1.3) generates unique session keys per connection that are never derived solely from the long-term private key.",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cryptography",
+        "tls",
+        "pfs"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "advanced_dbms_sql",
+      "question": "Which SQL transaction isolation level prevents Dirty Reads and Non-Repeatable Reads, but in the ANSI SQL-92 standard may still allow Phantom Reads?",
+      "options": [
+        "Read Uncommitted",
+        "Read Committed",
+        "Repeatable Read",
+        "Serializable"
+      ],
+      "answer": 2,
+      "explanation": "ANSI SQL-92 isolation hierarchy: Read Uncommitted (allows all 3) -> Read Committed (blocks Dirty Read) -> Repeatable Read (blocks Dirty & Non-Repeatable Read) -> Serializable (blocks all 3 including Phantom Read).",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "isolation_levels",
+        "transactions"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "advanced_dbms_sql",
+      "question": "What is the correct logical execution order of clauses in a standard SQL SELECT query?",
+      "options": [
+        "SELECT -> FROM -> WHERE -> GROUP BY -> HAVING -> ORDER BY",
+        "FROM -> WHERE -> GROUP BY -> HAVING -> SELECT -> ORDER BY",
+        "WHERE -> FROM -> SELECT -> GROUP BY -> HAVING -> ORDER BY",
+        "FROM -> SELECT -> WHERE -> HAVING -> GROUP BY -> ORDER BY"
+      ],
+      "answer": 1,
+      "explanation": "SQL evaluates FROM/JOIN first, filters rows via WHERE, groups via GROUP BY, filters groups via HAVING, projects columns in SELECT, and finally sorts via ORDER BY (then LIMIT).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "execution_order"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "advanced_dbms_sql",
+      "question": "Which SQL window function assigns consecutive ranks to rows within a partition WITHOUT leaving gaps after ties (e.g., 1, 2, 2, 3)?",
+      "options": [
+        "RANK()",
+        "DENSE_RANK()",
+        "ROW_NUMBER()",
+        "NTILE()"
+      ],
+      "answer": 1,
+      "explanation": "For ties: ROW_NUMBER() gives 1,2,3,4; RANK() skips numbers (1,2,2,4); DENSE_RANK() leaves no gaps (1,2,2,3).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "window_functions",
+        "dense_rank"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "advanced_dbms_sql",
+      "question": "In a relational table, how many Clustered Indexes can exist on a single table in SQL Server / MySQL InnoDB?",
+      "options": [
+        "At most one, because a clustered index dictates the physical storage order of the table rows",
+        "Up to 16",
+        "Unlimited",
+        "Exactly two (one for primary key and one for foreign key)"
+      ],
+      "answer": 0,
+      "explanation": "A table's rows can be physically sorted in only one order, so only ONE clustered index is possible per table (while multiple non-clustered indexes can exist).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "indexing",
+        "clustered_index"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "advanced_dbms_sql",
+      "question": "What does MVCC (Multi-Version Concurrency Control) in modern RDBMS engines like PostgreSQL and Oracle achieve?",
+      "options": [
+        "Readers do not block writers and writers do not block readers by maintaining snapshots of row versions",
+        "It disables all locks including write-write locks",
+        "It eliminates the need for transaction logs",
+        "It forces serial one-at-a-time execution of all queries"
+      ],
+      "answer": 0,
+      "explanation": "MVCC keeps multiple versions of modified rows so concurrent read transactions see a consistent snapshot without waiting on write locks.",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "mvcc",
+        "concurrency"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "advanced_dbms_sql",
+      "question": "Which normal form specifically deals with eliminating non-trivial Multivalued Dependencies (MVDs)?",
+      "options": [
+        "2NF",
+        "3NF",
+        "BCNF",
+        "4NF"
+      ],
+      "answer": 3,
+      "explanation": "1NF = atomic values; 2NF = no partial dependency; 3NF = no transitive dependency; BCNF = determinant is super key; 4NF = no non-trivial multivalued dependencies; 5NF = join dependencies.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "normalization",
+        "4nf"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "advanced_dbms_sql",
+      "question": "In SQL, what is the result of evaluating the expression (NULL = NULL) in a WHERE clause?",
+      "options": [
+        "TRUE",
+        "FALSE",
+        "UNKNOWN (which is filtered out by WHERE)",
+        "0"
+      ],
+      "answer": 2,
+      "explanation": "SQL uses three-valued logic (TRUE, FALSE, UNKNOWN). Any comparison with NULL using = or <> yields UNKNOWN; you must use IS NULL or IS NOT NULL.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "null_logic",
+        "sql_trap"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "advanced_dbms_sql",
+      "question": "In database recovery (Write-Ahead Logging / WAL), what is the Golden Rule that guarantees Atomicity and Durability?",
+      "options": [
+        "Data pages must be written to disk before log records are created",
+        "Log records describing a change must be flushed to stable storage BEFORE the modified data pages are written to disk or the transaction commits",
+        "Indexes must be dropped before every COMMIT",
+        "Checkpoints must erase all previous transactions"
+      ],
+      "answer": 1,
+      "explanation": "WAL ensures that in case of a crash, committed changes can be REDONE and uncommitted changes can be UNDONE reliably from the persisted log.",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "wal",
+        "recovery",
+        "acid"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "advanced_dbms_sql",
+      "question": "Which type of SQL view stores the actual query result physically on disk and must be refreshed when underlying base tables change?",
+      "options": [
+        "Inline view",
+        "Simple view",
+        "Materialized view",
+        "Temporary alias"
+      ],
+      "answer": 2,
+      "explanation": "A standard view is virtual (re-runs its SQL each time); a Materialized View physically caches query results for fast analytical/reporting reads.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "materialized_view",
+        "sql"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "advanced_dbms_sql",
+      "question": "In NoSQL databases, which category does MongoDB belong to, and which category does Redis belong to?",
+      "options": [
+        "Graph and Column-family",
+        "Document store and Key-Value store",
+        "Key-Value store and Relational",
+        "Column-family and Document store"
+      ],
+      "answer": 1,
+      "explanation": "MongoDB = Document (JSON/BSON); Redis = Key-Value (in-memory); Cassandra/HBase = Wide-Column; Neo4j = Graph.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "nosql",
+        "mongodb",
+        "redis"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "os_linux_internals",
+      "question": "What is the key difference between a Mutex and a Binary Semaphore in operating systems?",
+      "options": [
+        "A Mutex has strict ownership (only the thread that locked it can unlock it), whereas a Binary Semaphore has no ownership and can be signaled by another thread/ISR",
+        "A Binary Semaphore can hold values up to 255",
+        "A Mutex is used only for inter-process networking",
+        "There is no difference"
+      ],
+      "answer": 0,
+      "explanation": "Mutex = mutual exclusion with lock ownership (supports priority inheritance). Semaphore = signaling mechanism (wait/P and signal/V) without thread ownership.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "mutex_vs_semaphore",
+        "synchronization"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "os_linux_internals",
+      "question": "In Banker's Algorithm for deadlock avoidance, a system is in a 'Safe State' if and only if:",
+      "options": [
+        "Every process currently holds zero resources",
+        "There exists at least one safe execution sequence allowing all processes to obtain their maximum needed resources and finish without deadlock",
+        "No process is in the Ready queue",
+        "CPU utilization is 100%"
+      ],
+      "answer": 1,
+      "explanation": "A safe state guarantees no deadlock will occur if resources are allocated carefully. An unsafe state does not mean deadlock has already happened, only that deadlock COULD occur.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "bankers_algorithm",
+        "deadlock"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "os_linux_internals",
+      "question": "Which classic OS synchronization problem illustrates deadlock and starvation when N processes compete for N shared resources arranged in a ring?",
+      "options": [
+        "Reader-Writer problem",
+        "Dining Philosophers problem",
+        "Sleeping Barber problem",
+        "Tower of Hanoi problem"
+      ],
+      "answer": 1,
+      "explanation": "The Dining Philosophers problem demonstrates circular wait deadlock (all pick up left fork simultaneously) and starvation.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "dining_philosophers",
+        "synchronization"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "os_linux_internals",
+      "question": "In Unix/Linux, what does the command 'kill -9 1425' do?",
+      "options": [
+        "Gracefully asks process 1425 to save state and exit (SIGTERM)",
+        "Immediately and forcefully terminates process 1425 using SIGKILL (cannot be caught or ignored)",
+        "Pauses process 1425 for 9 seconds",
+        "Lowers the CPU priority of process 1425 to 9"
+      ],
+      "answer": 1,
+      "explanation": "Signal 9 is SIGKILL (immediate kernel termination). Default 'kill PID' sends signal 15 (SIGTERM) for graceful shutdown.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "linux",
+        "kill",
+        "signals",
+        "process_management"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "os_linux_internals",
+      "question": "In Linux cron scheduling, what schedule does the cron expression '30 2 * * 0' represent?",
+      "options": [
+        "Every 30 minutes past every 2nd hour",
+        "At 02:30 AM every Sunday",
+        "On the 30th of February every year",
+        "Every 2 hours on weekdays"
+      ],
+      "answer": 1,
+      "explanation": "Cron fields are: minute (30) hour (2) day-of-month (*) month (*) day-of-week (0 = Sunday) -> 02:30 AM every Sunday.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "linux",
+        "cron",
+        "administration"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "os_linux_internals",
+      "question": "In Linux, if a user's default umask is 022, what default permissions are assigned to a newly created regular file (base 666) and a newly created directory (base 777)?",
+      "options": [
+        "File: 644, Directory: 755",
+        "File: 755, Directory: 644",
+        "File: 600, Directory: 700",
+        "File: 666, Directory: 777"
+      ],
+      "answer": 0,
+      "explanation": "umask masks out permission bits: Regular files start at 666 -> 666 - 022 = 644 (rw-r--r--). Directories start at 777 -> 777 - 022 = 755 (rwxr-xr-x).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "linux",
+        "umask",
+        "file_permissions"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "os_linux_internals",
+      "question": "What is 'Internal Fragmentation' vs 'External Fragmentation' in OS memory management?",
+      "options": [
+        "Paging suffers from internal fragmentation (unused space inside the last allocated page); variable-partition segmentation suffers from external fragmentation (free memory scattered in small holes)",
+        "Paging suffers from external fragmentation; segmentation suffers from internal fragmentation",
+        "Both occur only on hard disks, never in RAM",
+        "Internal fragmentation is solved by compaction"
+      ],
+      "answer": 0,
+      "explanation": "Fixed-size pages eliminate external fragmentation but waste part of the final page (internal). Variable-size partitions/segments leave non-contiguous free holes between blocks (external).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "memory_management",
+        "fragmentation"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "os_linux_internals",
+      "question": "In Linux, what is an 'inode' in a filesystem like ext4?",
+      "options": [
+        "The text filename stored inside a file",
+        "A data structure storing a file's metadata (owner, permissions, timestamps, size, and pointers to disk data blocks) except its filename",
+        "A kernel thread responsible for network routing",
+        "The boot sector of a USB drive"
+      ],
+      "answer": 1,
+      "explanation": "In Unix/Linux filesystems, directories map filenames to inode numbers; the inode holds all file metadata and block pointers (which is why hard links share the same inode).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "linux",
+        "inode",
+        "filesystem"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "os_linux_internals",
+      "question": "Which memory allocation strategy searches the entire list of free holes and allocates the SMALLEST hole that is big enough for the process?",
+      "options": [
+        "First Fit",
+        "Best Fit",
+        "Worst Fit",
+        "Next Fit"
+      ],
+      "answer": 1,
+      "explanation": "First Fit picks the first sufficient hole; Best Fit picks the smallest sufficient hole (often leaves tiny unusable leftover fragments); Worst Fit picks the largest hole.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "memory_allocation",
+        "best_fit"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "os_linux_internals",
+      "question": "Which CPU scheduling phenomenon occurs when a high-priority task is forced to wait indirectly for a lower-priority task that holds a needed mutex, while a medium-priority task preempts the lower-priority task?",
+      "options": [
+        "Thrashing",
+        "Priority Inversion",
+        "Convoy Effect",
+        "Belady's Anomaly"
+      ],
+      "answer": 1,
+      "explanation": "Priority Inversion happens when a medium-priority process delays a low-priority lock holder needed by a high-priority process (solved via Priority Inheritance Protocol).",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "scheduling",
+        "priority_inversion"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "modern_tech_2026",
+      "question": "In Kubernetes (K8s), what is the smallest deployable computing unit that you can create and manage?",
+      "options": [
+        "Node",
+        "Cluster",
+        "Pod",
+        "Ingress"
+      ],
+      "answer": 2,
+      "explanation": "A Pod is the smallest deployable unit in Kubernetes, encapsulating one or more tightly coupled containers that share network IP/ports and storage volumes.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cloud",
+        "kubernetes",
+        "devops"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "modern_tech_2026",
+      "question": "In HTTP/REST error responses, what is the difference between status code 502 Bad Gateway and 503 Service Unavailable?",
+      "options": [
+        "502 means a proxy/gateway received an invalid response from an upstream server; 503 means the server is temporarily overloaded or down for maintenance",
+        "502 is a client syntax error; 503 is a missing file",
+        "503 means authentication failed; 502 means permission denied",
+        "502 is a permanent redirect"
+      ],
+      "answer": 0,
+      "explanation": "500 = Internal Server Error, 502 = Bad Gateway (upstream failure), 503 = Service Unavailable (overload/maintenance), 504 = Gateway Timeout.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "web",
+        "http_status",
+        "502_vs_503"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "modern_tech_2026",
+      "question": "A JSON Web Token (JWT) consists of three Base64Url-encoded parts separated by dots (.). What are they in order?",
+      "options": [
+        "Username.Password.Salt",
+        "Header.Payload.Signature",
+        "PublicKey.Ciphertext.Hash",
+        "Protocol.Domain.Path"
+      ],
+      "answer": 1,
+      "explanation": "A JWT structure is Header.Payload.Signature. Note: the Payload is Base64Url-encoded (readable by anyone), NOT encrypted unless JWE is used; the Signature ensures integrity/authenticity.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "web",
+        "jwt",
+        "authentication"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "modern_tech_2026",
+      "question": "What is the primary purpose of CORS (Cross-Origin Resource Sharing) headers like Access-Control-Allow-Origin?",
+      "options": [
+        "Encrypting database backups",
+        "Allowing a server to specify which external browser origins are permitted to read its HTTP responses, relaxing the Same-Origin Policy safely",
+        "Balancing traffic across multiple data centers",
+        "Compressing HTML pages with GZIP"
+      ],
+      "answer": 1,
+      "explanation": "Browsers enforce the Same-Origin Policy (SOP) by default; CORS headers let servers explicitly opt in trusted cross-origin frontends.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "web",
+        "cors",
+        "browser_security"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "modern_tech_2026",
+      "question": "In Machine Learning classification, what does the F1-Score represent?",
+      "options": [
+        "The arithmetic mean of Accuracy and Loss",
+        "The harmonic mean of Precision and Recall: 2 * (Precision * Recall) / (Precision + Recall)",
+        "The total number of false positives",
+        "The depth of a decision tree"
+      ],
+      "answer": 1,
+      "explanation": "F1-Score balances Precision (TP / (TP+FP)) and Recall (TP / (TP+FN)), making it far better than raw Accuracy for imbalanced datasets like banking fraud detection!",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "ai_ml",
+        "f1_score",
+        "precision_recall"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "modern_tech_2026",
+      "question": "In Machine Learning, a model that achieves 99% accuracy on the training set but only 62% accuracy on unseen test data is suffering from:",
+      "options": [
+        "Underfitting (High Bias)",
+        "Overfitting (High Variance)",
+        "Data normalization",
+        "Vanishing labels"
+      ],
+      "answer": 1,
+      "explanation": "Overfitting memorizes training noise and fails to generalize. Mitigations include regularization (L1/L2), dropout, cross-validation, early stopping, and more training data.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "ai_ml",
+        "overfitting",
+        "generalization"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "modern_tech_2026",
+      "question": "In the Transformer architecture powering modern Large Language Models (LLMs), what core mechanism lets the model weigh the relevance of every token relative to every other token in parallel?",
+      "options": [
+        "Recurrent Hidden Loop",
+        "Self-Attention (Multi-Head Attention)",
+        "Max Pooling",
+        "K-Means Clustering"
+      ],
+      "answer": 1,
+      "explanation": "Self-Attention computes Query-Key-Value attention weights across all tokens simultaneously, replacing sequential RNN recurrence and enabling massive parallel training.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "ai_ml",
+        "transformer",
+        "self_attention",
+        "llm"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "modern_tech_2026",
+      "question": "In Object-Oriented Design Patterns (Gang of Four), which behavioral pattern defines a one-to-many dependency so that when one object changes state, all its dependents are notified automatically?",
+      "options": [
+        "Singleton",
+        "Factory Method",
+        "Observer",
+        "Adapter"
+      ],
+      "answer": 2,
+      "explanation": "Observer (Pub/Sub event notification) is Behavioral; Singleton and Factory are Creational; Adapter/Decorator/Proxy are Structural.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "software_engineering",
+        "design_patterns",
+        "observer"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "modern_tech_2026",
+      "question": "In SOLID design principles, what does the Liskov Substitution Principle (LSP) state?",
+      "options": [
+        "A class should depend on concrete implementations rather than abstractions",
+        "Objects of a subclass should be substitutable for objects of their superclass without breaking program correctness",
+        "Every class must implement at least two interfaces",
+        "Functions should never exceed 20 lines"
+      ],
+      "answer": 1,
+      "explanation": "SOLID: S=Single Responsibility, O=Open/Closed, L=Liskov Substitution, I=Interface Segregation, D=Dependency Inversion.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "software_engineering",
+        "solid",
+        "lsp"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "modern_tech_2026",
+      "question": "In Git version control, what is the main difference between 'git fetch' and 'git pull'?",
+      "options": [
+        "git fetch downloads remote commits without modifying your working branch; git pull performs git fetch followed immediately by git merge (or rebase)",
+        "git pull only works on local repositories",
+        "git fetch permanently deletes unpushed local branches",
+        "There is no difference"
+      ],
+      "answer": 0,
+      "explanation": "git fetch safely updates remote-tracking branches (origin/main) so you can inspect changes first; git pull fetches and immediately integrates them into your current branch.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "devops",
+        "git",
+        "version_control"
+      ]
+    }
+  ]
+}

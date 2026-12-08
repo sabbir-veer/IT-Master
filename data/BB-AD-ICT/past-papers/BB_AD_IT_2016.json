@@ -1,0 +1,491 @@
+{
+  "dataset_id": "bb_ad_it_2016_preliminary_mcq",
+  "title": "Bangladesh Bank Assistant Director (IT) Preliminary Exam - 2016",
+  "topics": {
+    "computer_fundamentals": "Computer Fundamentals & History",
+    "computer_architecture_memory": "CPU, Memory & Computer Architecture",
+    "storage_io_devices": "Storage Media & Input/Output Devices",
+    "networking_data_comm": "Computer Networks & Data Communication"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "computer_fundamentals",
+      "question": "On which aspect the analog computers are better than digital?",
+      "options": [
+        "Speed",
+        "Accuracy",
+        "Reliability",
+        "Automatic"
+      ],
+      "answer": 1,
+      "explanation": "Option b (Accuracy) is marked as the correct answer in the exam key; analog computers process continuous physical information.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "computer_fundamentals",
+        "analog_computer"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "computer_fundamentals",
+      "question": "How many numbers could ENIAC store in its internal memory?",
+      "options": [
+        "100",
+        "20",
+        "80",
+        "40"
+      ],
+      "answer": 1,
+      "explanation": "ENIAC (Electronic Numerical Integrator And Computer) could store 20 numbers in its internal accumulators.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_IT_2016",
+        "computer_history",
+        "eniac"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "computer_architecture_memory",
+      "question": "Binary circuit elements have",
+      "options": [
+        "One stable state",
+        "two stable state",
+        "Three stable state",
+        "None of these"
+      ],
+      "answer": 1,
+      "explanation": "Binary circuit elements have two stable states: True/On/1 and False/Off/0.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "digital_logic",
+        "binary"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "computer_architecture_memory",
+      "question": "Which of the following is used for manufacturing chips?",
+      "options": [
+        "Control bus",
+        "Control unit",
+        "Parity unit",
+        "Semiconductor"
+      ],
+      "answer": 3,
+      "explanation": "Semiconductor materials (such as silicon) are used to manufacture integrated circuit chips.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "hardware",
+        "semiconductor"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "computer_architecture_memory",
+      "question": "Which of the following terms is the most closely related to main memory?",
+      "options": [
+        "Non-volatile",
+        "Permanent",
+        "Control unit",
+        "Temporary"
+      ],
+      "answer": 3,
+      "explanation": "Main memory is temporary/volatile storage where active programs and data are kept only while the processor is using them.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "memory",
+        "main_memory"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "computer_architecture_memory",
+      "question": "The word length of a computer is measured in",
+      "options": [
+        "Bytes",
+        "Millimeters",
+        "Meters",
+        "Bits"
+      ],
+      "answer": 3,
+      "explanation": "Word length (word size) is measured in bits and indicates the number of bits a CPU processes in a single operation (e.g., 32 bits or 64 bits).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "computer_architecture",
+        "word_length"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "storage_io_devices",
+      "question": "Which unit holds data permanently?",
+      "options": [
+        "Input unit",
+        "Secondary storage unit",
+        "Output unit",
+        "Primary Memory unit"
+      ],
+      "answer": 1,
+      "explanation": "The secondary storage unit retains data permanently even when power is switched off.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "storage",
+        "secondary_storage"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "storage_io_devices",
+      "question": "Before a disk can be used to store data, it must be",
+      "options": [
+        "Formatted",
+        "Reformatted",
+        "Addressed",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "A disk must be formatted to initialize its file system before it can be used to store data.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "storage",
+        "disk_formatting"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "storage_io_devices",
+      "question": "Magnetic tape can serve as--",
+      "options": [
+        "Secondary storage media",
+        "Output media",
+        "Input media",
+        "All of them"
+      ],
+      "answer": 0,
+      "explanation": "Magnetic tape serves as a sequential secondary storage medium.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "storage",
+        "magnetic_tape"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "storage_io_devices",
+      "question": "Which technology is used in Compact disks?",
+      "options": [
+        "Mechanical",
+        "Electrical",
+        "Electromagnetic",
+        "Laser"
+      ],
+      "answer": 3,
+      "explanation": "Compact discs use LaserDisc optical technology, employing a focused laser beam to read high-density digital data.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "storage",
+        "compact_disk",
+        "laser"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "storage_io_devices",
+      "question": "Which of the following is a storage device?",
+      "options": [
+        "Tape",
+        "Hard Disk",
+        "Floppy Disk",
+        "All of them"
+      ],
+      "answer": 3,
+      "explanation": "Tape, Hard Disk, and Floppy Disk are all secondary storage devices.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "storage",
+        "storage_devices"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "computer_fundamentals",
+      "question": "Which of the following is a class of computers based on model?",
+      "options": [
+        "Digital Computers",
+        "Hybrid Computers",
+        "Analog Computers",
+        "AT Computers"
+      ],
+      "answer": 3,
+      "explanation": "AT Computers refer to a model-based classification, whereas Digital, Analog, and Hybrid classify computers by signal/data processing type.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_IT_2016",
+        "computer_fundamentals",
+        "computer_classification"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "computer_architecture_memory",
+      "question": "Central Processing Unit is combination of",
+      "options": [
+        "Control Storage",
+        "Control and output unit",
+        "Arithmetic Logic And Input Unit",
+        "Arithmetic logic and control unit"
+      ],
+      "answer": 3,
+      "explanation": "The CPU consists of the Arithmetic Logic Unit (ALU) and the Control Unit (CU).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "cpu",
+        "alu",
+        "control_unit"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "storage_io_devices",
+      "question": "What does the disk drive of computer do?",
+      "options": [
+        "Rotate The Disk",
+        "Read the disk",
+        "Load a program from the disk into the memory",
+        "Both B and C"
+      ],
+      "answer": 3,
+      "explanation": "A disk drive reads data from the disk and loads programs/data from the disk into main memory.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "storage",
+        "disk_drive"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "storage_io_devices",
+      "question": "Which of the following produces the best quality graphics reproduction?",
+      "options": [
+        "Laser printer",
+        "InkJet printer",
+        "Plotter",
+        "Dot matrix printer"
+      ],
+      "answer": 2,
+      "explanation": "A plotter produces the highest quality vector graphics and technical drawings.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "output_devices",
+        "plotter"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "storage_io_devices",
+      "question": "What type of device is computer keyboard?",
+      "options": [
+        "Memory",
+        "Output",
+        "Storage",
+        "Input"
+      ],
+      "answer": 3,
+      "explanation": "A computer keyboard is an input device.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "input_devices",
+        "keyboard"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "computer_fundamentals",
+      "question": "Which of the following is not true?",
+      "options": [
+        "Transistors Are Much Smaller",
+        "Transistors produce low heat",
+        "Transistors Were Less Reliable",
+        "Transistors were used in radios and other electronic devices"
+      ],
+      "answer": 2,
+      "explanation": "Transistors were significantly more reliable than vacuum tubes, so 'Transistors Were Less Reliable' is false.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "computer_history",
+        "transistors"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "networking_data_comm",
+      "question": "Typical data transfer rates in LAN are of the order of",
+      "options": [
+        "Bits Per Sec",
+        "Kilobits Per Sec",
+        "Megabits per sec",
+        "None of them"
+      ],
+      "answer": 2,
+      "explanation": "Typical Local Area Network (LAN) data transfer rates are measured in Megabits per second (Mbps) or higher.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "networking",
+        "lan",
+        "data_rate"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "computer_fundamentals",
+      "question": "Which was the most popular first-generation computer?",
+      "options": [
+        "IBM 1650",
+        "IBM 360",
+        "IBM 1130",
+        "IBM 2700"
+      ],
+      "answer": 0,
+      "explanation": "Option a (IBM 1650) is marked as the correct answer in the exam key.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_IT_2016",
+        "computer_history",
+        "first_generation"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "networking_data_comm",
+      "question": "The computer code of the interchange of information between terminals is--",
+      "options": [
+        "ASCII",
+        "BCD",
+        "EBCDIC",
+        "All of them"
+      ],
+      "answer": 0,
+      "explanation": "ASCII (American Standard Code for Information Interchange) is the standard code for information interchange between terminals.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "character_encoding",
+        "ascii"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "computer_architecture_memory",
+      "question": "Which of the following is internal memory?",
+      "options": [
+        "Disks",
+        "Pen Drives",
+        "RAM",
+        "CDs"
+      ],
+      "answer": 2,
+      "explanation": "RAM is internal primary memory, whereas disks, pen drives, and CDs are external/secondary storage.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "memory",
+        "ram"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "computer_architecture_memory",
+      "question": "Which of the following memories needs refreshing?",
+      "options": [
+        "SRAM",
+        "DRAM",
+        "ROM",
+        "All of them"
+      ],
+      "answer": 1,
+      "explanation": "DRAM (Dynamic RAM) stores bits in capacitors that leak charge and therefore requires periodic refreshing, unlike SRAM.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "memory",
+        "dram",
+        "sram"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "storage_io_devices",
+      "question": "Which of the items below are considered removable storage media?",
+      "options": [
+        "Removable hard disk cartridges",
+        "(Magneto-optical) disk",
+        "Flexible disks cartridges",
+        "All of them"
+      ],
+      "answer": 3,
+      "explanation": "Removable hard disk cartridges, magneto-optical disks, and flexible disk cartridges are all removable storage media.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "storage",
+        "removable_media"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "computer_fundamentals",
+      "question": "Which of the following is not a form of data?",
+      "options": [
+        "number sand characters",
+        "images",
+        "sound",
+        "None of these"
+      ],
+      "answer": 3,
+      "explanation": "Numbers, characters, images, and sound are all forms of data, making 'None of these' the correct choice.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_IT_2016",
+        "computer_fundamentals",
+        "data_types"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "computer_architecture_memory",
+      "question": "The control unit of a microprocessor-",
+      "options": [
+        "stores data in the memory",
+        "accepts input data from keyboard",
+        "performs arithmetic/logic function",
+        "None of the above"
+      ],
+      "answer": 2,
+      "explanation": "Option c is marked as the correct answer in the exam key.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_IT_2016",
+        "microprocessor",
+        "control_unit"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1157 @@
+{
+  "dataset_id": "bb_so_it_bscs_23_10_2025",
+  "title": "Bangladesh Bank BSCS Senior Officer (IT) Exam - 23.10.2025",
+  "topics": {
+    "computer_architecture_os": "Computer Architecture, Memory & Operating Systems",
+    "programming_dsa": "Programming, BNF & Data Structures/Algorithms",
+    "dbms_sql": "Database Management Systems & SQL",
+    "networking_security": "Computer Networks, Security & Backup/RAID",
+    "software_engineering_math": "Software Engineering, Logic & Quantitative Math"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "computer_architecture_os",
+      "question": "When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal?",
+      "options": [
+        "2AF3",
+        "6AF3",
+        "AF34",
+        "EAF3"
+      ],
+      "answer": 0,
+      "explanation": "ABCD in binary is 1010 1011 1100 1101. Logical right shift by 2 bits fills the left with 0s, yielding 0010 1010 1111 0011, which is 2AF3 in hexadecimal.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "computer_architecture",
+        "bitwise_shift",
+        "hexadecimal"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "software_engineering_math",
+      "question": "What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?",
+      "options": [
+        "1/4",
+        "5/16",
+        "3/8",
+        "5/8"
+      ],
+      "answer": 1,
+      "explanation": "Total outcomes = 2^4 = 16. Favorable outcomes for at least 3 heads: C(4,3) + C(4,4) = 4 + 1 = 5. Probability = 5/16.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "probability",
+        "math"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "software_engineering_math",
+      "question": "Random(n) is a function that returns an integer 20 and n with uniform probability. When the following procedure is run on integer variables A, B, and C, what is the probability that C will be (A = Random(10), B = Random(10))?",
+      "options": [
+        "1/100",
+        "1/20",
+        "1/10",
+        "1/5"
+      ],
+      "answer": 2,
+      "explanation": "As listed in the source exam key, the answer is 1/10.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "probability",
+        "programming"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "programming_dsa",
+      "question": "Which of the following matches the variable-name defined below in BNF? <number> = 0|1|2|3|4|5|6|7|8|9, <letter> = A|B|C|D|E|F, <letter-and-number> = <letter>|<number>, <variable> = <letter>(<letter-and-number>)*",
+      "options": [
+        "B39",
+        "246",
+        "3E5",
+        "F5_3"
+      ],
+      "answer": 3,
+      "explanation": "According to the source exam key, option (d) F5_3 is marked as the answer.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "bnf",
+        "compiler_design"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "networking_security",
+      "question": "Which of the following is an error-detection method where, on the sender side, the data accompanies a remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?",
+      "options": [
+        "CRC",
+        "Hamming code",
+        "Horizontal parity check",
+        "Vertical parity check"
+      ],
+      "answer": 0,
+      "explanation": "Cyclic Redundancy Check (CRC) uses a generator polynomial to compute a remainder on the sender side and checks divisibility on the receiver side.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "networking",
+        "error_detection",
+        "crc"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "networking_security",
+      "question": "Which of the following in the RAID configuration achieves the highest-speed disk access at the cost of reliability?",
+      "options": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "answer": 0,
+      "explanation": "RAID 0 stripes data across disks for maximum read/write speed without any redundancy or parity, sacrificing reliability.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "raid",
+        "storage"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is classified as an internal interrupt?",
+      "options": [
+        "Interrupt caused by abnormal power condition",
+        "Interrupt caused by performing a divide-by-zero operation",
+        "Interrupt caused by completion of I/O",
+        "Interrupt caused by memory parity error"
+      ],
+      "answer": 1,
+      "explanation": "Divide-by-zero is an internal interrupt (software/CPU exception), whereas power failure, I/O completion, and memory parity error are external hardware interrupts.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "interrupts"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?",
+      "options": [
+        "Overlay",
+        "Write back",
+        "Write protected",
+        "Write through"
+      ],
+      "answer": 1,
+      "explanation": "Write-back updates only the cache initially and writes modified blocks back to main memory only when they are replaced, reducing memory write traffic.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "cache_memory",
+        "write_back"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "computer_architecture_os",
+      "question": "A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)",
+      "options": [
+        "98%",
+        "96%",
+        "4%",
+        "2%"
+      ],
+      "answer": 0,
+      "explanation": "Interrupt time per second = 400 * 50 us = 20,000 us = 0.02 s (2% CPU usage). Remaining free CPU = 100% - 2% = 98%.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "io_interrupt",
+        "cpu_utilization"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "networking_security",
+      "question": "Among different types of backup methods, which of the following is incremental backup? In the first backup, all files are backed up and the information indicating file updates is reset.",
+      "options": [
+        "All files are backed up regardless of update information, and that information is left unchanged",
+        "All files are backed up regardless of update information, and that information is reset",
+        "Only files marked as updated are backed up, and the update information is left unchanged",
+        "Only files marked as updated are backed up, and the update information is reset"
+      ],
+      "answer": 3,
+      "explanation": "Incremental backup backs up only files modified since the last backup and resets their update/archive flag.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "backup",
+        "incremental_backup"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "computer_architecture_os",
+      "question": "In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched?",
+      "options": [
+        "Accumulator",
+        "Index register",
+        "Instruction register",
+        "Program counter"
+      ],
+      "answer": 3,
+      "explanation": "The Program Counter (PC) holds the memory address of the next instruction to be fetched.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "cpu_registers",
+        "program_counter"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is an appropriate CPU operation associated with cache memory?",
+      "options": [
+        "When a cache hit occurs, the CPU fetches data from ROM.",
+        "When a cache hit occurs, the CPU fetches data from main memory.",
+        "When a cache miss occurs, the CPU fetches data from cache memory.",
+        "When a cache miss occurs, the CPU fetches data from main memory."
+      ],
+      "answer": 3,
+      "explanation": "When a cache miss occurs, the requested data is not in the cache, so the CPU fetches it from main memory.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "cache_memory",
+        "cache_miss"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?",
+      "options": [
+        "MIMD",
+        "MISD",
+        "SIMD",
+        "SISD"
+      ],
+      "answer": 2,
+      "explanation": "SIMD (Single Instruction, Multiple Data) executes a single instruction simultaneously across multiple data elements.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "flynn_taxonomy",
+        "simd"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "computer_architecture_os",
+      "question": "ECC is used for error detection and correction in memory. When n + 2 redundant bits are required for a data bus having a width of 2^n bits, what is the number of redundant bits required for a data bus having a width of 128 bits?",
+      "options": [
+        "3",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "128 = 2^7, so n = 7. Number of redundant bits = n + 2 = 7 + 2 = 9.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "ecc",
+        "memory"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is the most appropriate explanation of grid computing?",
+      "options": [
+        "A computing task is distributed to several computers in the network to attain high-speed computation.",
+        "A program written in an object-oriented language is executed on multiple processors.",
+        "Tasks are executed by switching multiple threads in one processor.",
+        "A system integrates multiple processors into a single shared-memory computer."
+      ],
+      "answer": 0,
+      "explanation": "Grid computing distributes computing tasks across multiple networked computers to achieve high-speed distributed computation.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "grid_computing",
+        "distributed_systems"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "computer_architecture_os",
+      "question": "For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?",
+      "options": [
+        "0111 1111 and 1111 1110",
+        "0111 1111 and 0111 1110",
+        "1000 0000 and 0111 0000",
+        "1111 1111 and 1111 1111"
+      ],
+      "answer": 1,
+      "explanation": "0111 1111 (+127) + 0111 1110 (+126) = +253, which exceeds the 8-bit signed 2's complement range (-128 to +127), causing overflow.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "twos_complement",
+        "overflow"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "software_engineering_math",
+      "question": "In a single roll of a fair six-sided die, how many outcomes are favorable for getting an even number?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 1,
+      "explanation": "The even outcomes on a six-sided die are {2, 4, 6}, which is 3 favorable outcomes.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "probability",
+        "math"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "programming_dsa",
+      "question": "The following postfix expression is evaluated where A=4, B=3, C=5, and D=6. What is its result? A B 2 * + D B - C * -",
+      "options": [
+        "-3",
+        "0",
+        "-5",
+        "403"
+      ],
+      "answer": 2,
+      "explanation": "Substituting values: 4 3 2 * + 6 3 - 5 * - -> (4 + 6) - ((6 - 3) * 5) = 10 - 15 = -5.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "postfix_evaluation",
+        "stack"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "software_engineering_math",
+      "question": "In machine learning, which of the following best describes supervised learning?",
+      "options": [
+        "Finds patterns in unlabeled data",
+        "Evaluates possible actions to find the best one",
+        "Learns from labeled data to predict answers for new inputs",
+        "Analyzes user behavior to predict future actions"
+      ],
+      "answer": 2,
+      "explanation": "Supervised learning trains models using labeled input-output pairs to predict answers for unseen inputs.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "machine_learning",
+        "supervised_learning"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "networking_security",
+      "question": "Which of the following is the appropriate description of a hot site in a backup configuration?",
+      "options": [
+        "A shared site prepared for loading backup data and programs after failure",
+        "A standby site updated in real time via network, allowing immediate resumption",
+        "A spare site prepared beforehand where hardware and backups are loaded manually",
+        "A spare site with hardware only, backups restored when failure occurs"
+      ],
+      "answer": 1,
+      "explanation": "A hot site is a fully operational standby backup facility with hardware, software, and real-time synchronized data allowing immediate failover.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "disaster_recovery",
+        "hot_site"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is classified as an internal interrupt?",
+      "options": [
+        "Power failure",
+        "Division by zero",
+        "I/O completion",
+        "Memory parity error"
+      ],
+      "answer": 1,
+      "explanation": "Division by zero is an internal CPU exception (trap/interrupt) triggered during instruction execution.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "interrupts"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following correctly describes thrashing in virtual memory?",
+      "options": [
+        "Fragmentation of files on disk",
+        "Paging activity so frequent that CPU utilization drops",
+        "Buffer overflow caused by memory leak",
+        "Cache misses in pipeline execution"
+      ],
+      "answer": 1,
+      "explanation": "Thrashing occurs when a system spends more time swapping pages between RAM and disk than executing instructions, causing CPU utilization to plummet.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "virtual_memory",
+        "thrashing"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following statements about SRAM and DRAM is correct?",
+      "options": [
+        "SRAM consumes less power than DRAM while idle",
+        "SRAM requires fewer transistors per bit than DRAM",
+        "SRAM does not need refreshing while DRAM does",
+        "SRAM stores data in capacitors while DRAM uses flip-flops"
+      ],
+      "answer": 2,
+      "explanation": "SRAM uses flip-flops and retains data without periodic refreshing, whereas DRAM stores bits in capacitors and requires periodic refresh cycles.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "memory",
+        "sram_vs_dram"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "networking_security",
+      "question": "Which of the following RAID levels allows data recovery if one disk fails?",
+      "options": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "answer": 1,
+      "explanation": "As marked in the source exam key, RAID 1 (mirroring) tolerates one disk failure (note: RAID 5 also recovers from 1 disk failure and RAID 6 from up to 2).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "raid",
+        "storage"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following statements about flash memory is correct?",
+      "options": [
+        "Its content can be erased electrically in blocks.",
+        "It requires periodic rewriting of data.",
+        "It can be rewritten at high speed and used as CPU cache.",
+        "Its entire content is erased by ultraviolet light."
+      ],
+      "answer": 0,
+      "explanation": "Flash memory is a type of EEPROM that is non-volatile and can be electrically erased and reprogrammed in blocks.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "memory",
+        "flash_memory"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is the octal equivalent of the hexadecimal number 7B5?",
+      "options": [
+        "735",
+        "3665",
+        "7551",
+        "7561"
+      ],
+      "answer": 1,
+      "explanation": "7B5 in binary is 0111 1011 0101. Grouping into 3-bit chunks from right: 011 110 110 101 = 3665 in octal.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "number_systems",
+        "hex_to_octal"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "programming_dsa",
+      "question": "For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?",
+      "options": [
+        "Bitwise AND with 7",
+        "Bitwise AND with 248",
+        "Bitwise OR with 8",
+        "Bitwise OR with 15"
+      ],
+      "answer": 0,
+      "explanation": "Dividing by 8 leaves a remainder in the lowest 3 bits. Performing bitwise AND with 7 (0111 in binary) extracts those 3 bits (x mod 8).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "bitwise_operations",
+        "modulo"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "programming_dsa",
+      "question": "When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?",
+      "options": [
+        "O(n log n), O(n)",
+        "O(n log n), O(n)",
+        "O(n log n), O(n)",
+        "O(n log n), O(n^2)"
+      ],
+      "answer": 3,
+      "explanation": "Randomized Quicksort has an average-case time complexity of O(n log n) and a worst-case time complexity of O(n^2).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "algorithms",
+        "quicksort",
+        "time_complexity"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is a computer architecture where multiple instruction stages execute in parallel by slightly offsetting the execution of different instructions?",
+      "options": [
+        "Multicore",
+        "Pipeline",
+        "RISC",
+        "VLIW"
+      ],
+      "answer": 1,
+      "explanation": "Pipelining overlaps the execution stages of multiple instructions like an assembly line to increase instruction throughput.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "computer_architecture",
+        "pipelining"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "networking_security",
+      "question": "Which of the following correctly describes RAID 5?",
+      "options": [
+        "Bit-level striping with a dedicated parity disk",
+        "Block-level striping with a dedicated parity disk",
+        "Block-level striping with distributed parity disks",
+        "Byte-level striping with a dedicated parity disk"
+      ],
+      "answer": 2,
+      "explanation": "RAID 5 uses block-level striping with parity information distributed across all member disks.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "raid",
+        "raid_5"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "software_engineering_math",
+      "question": "Which of the following is the most appropriate description of open-source software?",
+      "options": [
+        "Software that is free of charge and without license restrictions.",
+        "Software whose source code is available for modification and redistribution.",
+        "Software developed by a single vendor for profit.",
+        "Software that runs on only one specific platform."
+      ],
+      "answer": 1,
+      "explanation": "Open-source software makes its source code publicly accessible so users can inspect, modify, and redistribute it under its license terms.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "software_engineering",
+        "open_source"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "networking_security",
+      "question": "Which of the following is an example of a fail-safe concept for improving the security and reliability of an information system?",
+      "options": [
+        "Even when the user performs an incorrect operation, a problem does not occur in the system.",
+        "Even when there is a partial system fault, the required functions of the overall system are maintained.",
+        "When a device configuring the system fails, damage can be minimized by enabling the system to stop safely.",
+        "When a system failure occurs, processing is continued by switching to a standby system."
+      ],
+      "answer": 2,
+      "explanation": "Fail-safe design ensures that when a failure occurs, the system transitions to a safe stopped state to minimize damage or hazard.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "reliability",
+        "fail_safe"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "computer_architecture_os",
+      "question": "There are minor and major page faults in an Operating System (OS). Which of the following is an appropriate action of the OS when a major page fault occurs?",
+      "options": [
+        "Asking the user to input the instruction corresponding to the page",
+        "Looking for a page in CPU cache",
+        "Looking for a page in virtual memory on the hard disk",
+        "Looking for the missed block corresponding to the page"
+      ],
+      "answer": 2,
+      "explanation": "In a major page fault, the requested page is not in RAM, so the OS must retrieve it from secondary storage (virtual memory/swap space on disk).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "page_fault"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "computer_architecture_os",
+      "question": "A real-time OS performs pre-emptive priority scheduling for tasks A and B, with A having higher priority. Which of the following is the action that the OS takes?",
+      "options": [
+        "When A is launched during B's execution, B is put into a ready state and A executes.",
+        "When A is launched during B's execution, B is put into a waiting state and A executes.",
+        "When B is launched during A's execution, A is put into a ready state and B executes.",
+        "When B is launched during A's execution, A is put into a waiting state and B executes."
+      ],
+      "answer": 0,
+      "explanation": "Because A has higher priority under preemptive scheduling, launching A preempts B: B returns to the ready state and A begins executing.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "priority_scheduling"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "computer_architecture_os",
+      "question": "In a First-Come-First-Serve (FCFS) scheduling algorithm, which of the following is the correct combination of waiting times (in ms) for four processes P1-P4 having arrival and burst times as given?",
+      "options": [
+        "0 2 4 5",
+        "0 4 6 14",
+        "0 6 8 9",
+        "0 8 10 11"
+      ],
+      "answer": 0,
+      "explanation": "As marked in the source exam key, the correct waiting time combination is 0 2 4 5.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "fcfs"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "networking_security",
+      "question": "Which of the following describes a fail-over system?",
+      "options": [
+        "When a device fails, the system automatically switches to another standby system.",
+        "The system can detect and correct single-bit memory errors.",
+        "The system can perform rollback recovery after transaction failure.",
+        "The system stops safely to avoid further damage."
+      ],
+      "answer": 0,
+      "explanation": "A fail-over system maintains service availability by automatically switching operations to a redundant standby system upon failure.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "reliability",
+        "fail_over"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is the appropriate concept of a thin client?",
+      "options": [
+        "A workstation that stores all programs locally.",
+        "A terminal that performs most processing locally.",
+        "A computer that relies on a server to execute applications and store data.",
+        "A computer equipped with high-end graphics and storage for standalone use."
+      ],
+      "answer": 2,
+      "explanation": "A thin client has minimal local processing and storage, relying on a central server to execute applications and store data.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "client_server",
+        "thin_client"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "software_engineering_math",
+      "question": "Which of the following is an appropriate explanation of middleware?",
+      "options": [
+        "Software that directly manages computer hardware resources",
+        "Software that connects different applications or systems to enable data exchange",
+        "Application software that provides specific end-user functions",
+        "Software that translates high-level programs into machine code"
+      ],
+      "answer": 1,
+      "explanation": "Middleware acts as a software bridge connecting separate applications, databases, or systems to enable communication and data exchange.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "software_engineering",
+        "middleware"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "dbms_sql",
+      "question": "In a relational database, which of the following represents a foreign key?",
+      "options": [
+        "A field that uniquely identifies a record within its own table.",
+        "A field that links one table to another by referencing the primary key of the other table.",
+        "A field that stores calculated results of expressions.",
+        "A field that stores non-key attributes."
+      ],
+      "answer": 1,
+      "explanation": "A foreign key is an attribute (or set of attributes) in one table that references the primary key of another table to establish a link.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "dbms",
+        "foreign_key"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "dbms_sql",
+      "question": "Which of the following statements correctly explains the function of SQL's JOIN clause?",
+      "options": [
+        "It combines rows from two or more tables based on related columns.",
+        "It groups records with identical values in specified columns.",
+        "It retrieves only records that satisfy a given condition.",
+        "It deletes redundant rows from a result set."
+      ],
+      "answer": 0,
+      "explanation": "The SQL JOIN clause combines rows from two or more tables based on a related column between them.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "sql",
+        "join"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "networking_security",
+      "question": "Which of the following network devices extends the transmission distance by amplifying signals between segments of the same type?",
+      "options": [
+        "Bridge",
+        "Gateway",
+        "Repeater",
+        "Router"
+      ],
+      "answer": 2,
+      "explanation": "A repeater operates at the Physical layer, receiving weak signals, amplifying/regenerating them, and retransmitting them to extend distance.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "networking",
+        "repeater"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is an appropriate explanation of feedback control?",
+      "options": [
+        "It performs control in a fixed order regardless of changes in the system.",
+        "It performs control so that the output stays close to the target value.",
+        "It performs control only when the system stops.",
+        "It performs control without using the output information."
+      ],
+      "answer": 1,
+      "explanation": "Feedback control compares the actual system output against a desired target value and adjusts operations to keep the output close to the target.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "control_systems",
+        "feedback_control"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "programming_dsa",
+      "question": "Which of the following represents the post-order traversal of a binary tree?",
+      "options": [
+        "2, 3, 4, 7, 8, 10, 13, 15, 18",
+        "2, 4, 8, 7, 3, 15, 18, 13, 10",
+        "10, 3, 2, 7, 4, 8, 13, 18, 15",
+        "10, 3, 13, 2, 7, 18, 4, 8, 15"
+      ],
+      "answer": 1,
+      "explanation": "In post-order traversal (Left -> Right -> Root), the root node (10) appears last, matching 2, 4, 8, 7, 3, 15, 18, 13, 10.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "binary_tree",
+        "post_order"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "programming_dsa",
+      "question": "Which of the following correctly describes the Bubble Sort algorithm?",
+      "options": [
+        "It repeatedly selects the smallest element and swaps it with the first unsorted element.",
+        "It divides the list into halves recursively and merges sorted halves.",
+        "It repeatedly compares adjacent elements and swaps them if out of order.",
+        "It inserts each element into its correct position in the sorted part of the array."
+      ],
+      "answer": 2,
+      "explanation": "Bubble Sort repeatedly steps through the list, compares adjacent elements, and swaps them if they are in the wrong order.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "sorting",
+        "bubble_sort"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "programming_dsa",
+      "question": "Which of the following is an appropriate definition of structured programming?",
+      "options": [
+        "Breaking a program into modules that perform distinct functions.",
+        "Writing all code as a single sequence without procedures.",
+        "Implementing recursion exclusively instead of iteration.",
+        "Using dynamic binding between data and functions."
+      ],
+      "answer": 0,
+      "explanation": "Structured programming organizes code into clear, modular functions/procedures that perform distinct tasks.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "programming",
+        "structured_programming"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "computer_architecture_os",
+      "question": "Which of the following is an appropriate description of throughput in a computer system?",
+      "options": [
+        "The time required to complete one process.",
+        "The number of processes completed in a unit of time.",
+        "The total CPU time spent per process.",
+        "The ratio of busy to idle CPU time."
+      ],
+      "answer": 1,
+      "explanation": "Throughput measures the number of processes or tasks completed per unit of time.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "throughput"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "networking_security",
+      "question": "Which of the following statements regarding IPv6 is correct?",
+      "options": [
+        "IPv6 uses 32-bit addresses.",
+        "IPv6 includes a checksum field in the header.",
+        "IPv6 supports auto configuration and has a larger address space.",
+        "IPv6 does not support multicast communication."
+      ],
+      "answer": 2,
+      "explanation": "IPv6 uses 128-bit addresses (much larger address space than IPv4's 32-bit) and supports stateless address autoconfiguration (SLAAC).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "networking",
+        "ipv6"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "software_engineering_math",
+      "question": "Which of the following statements about open-source software is correct?",
+      "options": [
+        "It must be free of charge.",
+        "Its source code is publicly available for use and modification.",
+        "It cannot be distributed commercially.",
+        "It is restricted to non-profit organizations."
+      ],
+      "answer": 1,
+      "explanation": "Open-source software grants public access to its source code for viewing, modification, and redistribution under its license.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "software_engineering",
+        "open_source"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "computer_architecture_os",
+      "question": "Which device is most dependent on network connectivity to function properly?",
+      "options": [
+        "A standalone desktop with installed software",
+        "A thin client accessing virtual desktops",
+        "A gaming console with offline mode",
+        "A digital camera with internal memory"
+      ],
+      "answer": 1,
+      "explanation": "A thin client relies on network connectivity to access remote servers or Virtual Desktop Infrastructure (VDI) for processing and storage.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "thin_client",
+        "networking"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "dbms_sql",
+      "question": "Which of the following is a database key used to link one table to another?",
+      "options": [
+        "Primary key",
+        "Candidate key",
+        "Foreign key",
+        "Composite key"
+      ],
+      "answer": 2,
+      "explanation": "A foreign key links tables by referencing the primary key of another table.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "dbms",
+        "foreign_key"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "networking_security",
+      "question": "Which of the following network devices extends the communication range by regenerating signals?",
+      "options": [
+        "Router",
+        "Bridge",
+        "Repeater",
+        "Gateway"
+      ],
+      "answer": 2,
+      "explanation": "A repeater regenerates and strengthens attenuated signals before retransmitting them, extending communication range.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "networking",
+        "repeater"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "computer_architecture_os",
+      "question": "What is the decimal representation of the hexadecimal number 123.47?",
+      "options": [
+        "83.25",
+        "83.5",
+        "291.25",
+        "291.5"
+      ],
+      "answer": 3,
+      "explanation": "Printed answer key is (d) 291.5 (the source notes (123.47)_16 = 291.2773_10, whereas (123.4)_16 = 291.25_10).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "number_systems",
+        "hex_to_decimal"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "software_engineering_math",
+      "question": "P, Q, and R are propositions. It is known that P is true and both '(not P) or Q' and '(not Q) or R' are true. Which combination of truth values of Q and R is correct?",
+      "options": [
+        "False False",
+        "False True",
+        "True False",
+        "True True"
+      ],
+      "answer": 3,
+      "explanation": "Since P is True, (not P) is False, so Q must be True for '(not P) or Q' to hold. Since Q is True, (not Q) is False, so R must be True.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "discrete_math",
+        "propositional_logic"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "programming_dsa",
+      "question": "How many swaps are required in bubble sort when N elements are sorted in reverse order?",
+      "options": [
+        "N(N-1)/2",
+        "N^2/2",
+        "N(N-1)",
+        "N"
+      ],
+      "answer": 0,
+      "explanation": "In the worst case (reverse-sorted array), Bubble Sort performs N(N-1)/2 comparisons and swaps.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "sorting",
+        "bubble_sort"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "programming_dsa",
+      "question": "Given a binary tree with root 10, left subtree rooted at 5, and right subtree rooted at 15, which of the following is the post-order traversal?",
+      "options": [
+        "10, 5, 15",
+        "5, 15, 10",
+        "15, 5, 10",
+        "5, 10, 15"
+      ],
+      "answer": 1,
+      "explanation": "Post-order visits Left (5), Right (15), then Root (10), giving 5, 15, 10.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "binary_tree",
+        "post_order"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "programming_dsa",
+      "question": "For an 8-bit binary integer, which operation extracts the most significant 4 bits while making the others zero?",
+      "options": [
+        "Bitwise AND with 11110000",
+        "Bitwise NAND with 11110000",
+        "Bitwise OR with 00001111",
+        "Bitwise XOR with 00001111"
+      ],
+      "answer": 0,
+      "explanation": "Bitwise AND with mask 11110000 preserves the upper 4 bits and zeroes out the lower 4 bits.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "bitwise_operations",
+        "bitmask"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "software_engineering_math",
+      "question": "Which test ensures that interfaces and linkages between software modules work properly?",
+      "options": [
+        "Functional test",
+        "Integration test",
+        "Performance test",
+        "Unit test"
+      ],
+      "answer": 1,
+      "explanation": "Integration testing verifies the interfaces, interactions, and data flow between combined software modules.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "software_testing",
+        "integration_testing"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "software_engineering_math",
+      "question": "Which of the following explains a Sprint in Scrum methodology?",
+      "options": [
+        "A daily meeting for review and planning",
+        "A fixed-length period to develop a product increment",
+        "A self-organizing team responsible for development",
+        "A list of tasks to be completed"
+      ],
+      "answer": 1,
+      "explanation": "In Scrum, a Sprint is a time-boxed iteration (typically 1-4 weeks) during which a usable product increment is built.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "agile",
+        "scrum",
+        "sprint"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "software_engineering_math",
+      "question": "Which of the following is an appropriate definition of earned value in project management?",
+      "options": [
+        "Work completed measured in terms of budget authorized for that work",
+        "A time-phased budget estimating total project cost",
+        "The authorized budget for planned work",
+        "Actual cost incurred for performed work"
+      ],
+      "answer": 0,
+      "explanation": "Earned Value (Budgeted Cost of Work Performed, BCWP) measures the work actually completed in terms of the budget authorized for it.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "project_management",
+        "earned_value"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "software_engineering_math",
+      "question": "Which of the following explains the COCOMO model in software estimation?",
+      "options": [
+        "Effort and duration estimated from software size",
+        "Effort estimated from duration",
+        "Size and duration estimated from effort",
+        "Size and effort estimated from duration"
+      ],
+      "answer": 0,
+      "explanation": "COCOMO (Constructive Cost Model) estimates software development effort, cost, and schedule duration primarily from software size (KLOC).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "software_engineering",
+        "cocomo"
+      ]
+    }
+  ]
+}

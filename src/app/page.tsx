@@ -103,6 +103,14 @@ export default function HomePage() {
             </Link>
 
             <Link
+              href="/suggestions"
+              className="inline-flex items-center gap-2 rounded-xl border border-amber-500/40 bg-amber-500/15 px-5 py-3.5 text-sm font-bold text-amber-300 transition-colors hover:bg-amber-500/25 hover:text-amber-200"
+            >
+              <Target className="h-4 w-4 text-amber-400" />
+              BB AD (ICT) Suggestions
+            </Link>
+
+            <Link
               href="/reading"
               className="inline-flex items-center gap-2 rounded-xl border border-emerald-500/30 bg-emerald-950/40 px-5 py-3.5 text-sm font-semibold text-emerald-300 transition-colors hover:bg-emerald-900/60 hover:text-white"
             >

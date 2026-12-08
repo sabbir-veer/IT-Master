@@ -1,0 +1,1135 @@
+{
+  "dataset_id": "officer_it_2026",
+  "title": "Officer IT-2026 Preliminary Exam",
+  "topics": {
+    "oop_se_web": "OOP, Software Engineering & Web Technologies",
+    "security": "Cyber Security & Cryptography",
+    "networking": "Computer Networks & Protocols",
+    "dsa_dbms": "Data Structures, Algorithms & DBMS",
+    "os_arch_linux": "Operating Systems, Architecture & Linux"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "oop_se_web",
+      "question": "OOP stands for",
+      "options": [
+        "Object Oriented Programming",
+        "Open office Protocol",
+        "Object Operating Program",
+        "Output Oriented Process"
+      ],
+      "answer": 0,
+      "explanation": "OOP stands for Object Oriented Programming.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "oop"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "security",
+      "question": "Which attack floods a system with traffic?",
+      "options": [
+        "Phishing",
+        "DOS",
+        "Spoofing",
+        "Sniffing"
+      ],
+      "answer": 1,
+      "explanation": "A DoS (Denial of Service) attack floods a system with excessive traffic.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "dos"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "security",
+      "question": "HTTPS is more secure than HTTP because it uses:",
+      "options": [
+        "IP",
+        "Encryption",
+        "Cookies",
+        "Proxy"
+      ],
+      "answer": 1,
+      "explanation": "HTTPS uses TLS/SSL encryption to secure HTTP communication.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "https"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "security",
+      "question": "Firewall is used to:",
+      "options": [
+        "Store data",
+        "Monitor network traffic",
+        "Compile programs",
+        "Create backups"
+      ],
+      "answer": 1,
+      "explanation": "A firewall monitors and controls incoming and outgoing network traffic.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "firewall"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "oop_se_web",
+      "question": "Which model is known as linear sequential model?",
+      "options": [
+        "Agile",
+        "Spiral",
+        "Waterfall",
+        "V-Model"
+      ],
+      "answer": 2,
+      "explanation": "The Waterfall model is known as the linear sequential model.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "sdlc",
+        "waterfall"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "networking",
+      "question": "Which protocol is used for file transfer?",
+      "options": [
+        "SMTP",
+        "FTP",
+        "SNMP",
+        "TELNET"
+      ],
+      "answer": 1,
+      "explanation": "FTP (File Transfer Protocol) is used to transfer files.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "ftp"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "networking",
+      "question": "IPv4 address size is:",
+      "options": [
+        "16-bit",
+        "32-bit",
+        "64-bit",
+        "128-bit"
+      ],
+      "answer": 1,
+      "explanation": "An IPv4 address is 32 bits long (IPv6 is 128 bits).",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "ipv4"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "networking",
+      "question": "Which layer is responsible for routing in OSI model?",
+      "options": [
+        "Network",
+        "Transport",
+        "Data Link",
+        "Session"
+      ],
+      "answer": 0,
+      "explanation": "The Network layer (Layer 3) is responsible for routing.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "osi_model"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "oop_se_web",
+      "question": "Which tool is used for version control?",
+      "options": [
+        "Git",
+        "Jenkins",
+        "Docker",
+        "Maven"
+      ],
+      "answer": 0,
+      "explanation": "Git is a distributed version control system.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "git",
+        "devops"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "os_arch_linux",
+      "question": "Which storage has fastest access speed?",
+      "options": [
+        "HDD",
+        "SSD",
+        "Cache",
+        "DVD"
+      ],
+      "answer": 2,
+      "explanation": "Cache memory has the fastest access speed among the listed storage types.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "architecture",
+        "cache"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "os_arch_linux",
+      "question": "Which component is often referred to as the \"brain\" of the computer?",
+      "options": [
+        "Hard Drive",
+        "Central Processing Unit (CPU)",
+        "RAM",
+        "Power Supply Unit"
+      ],
+      "answer": 1,
+      "explanation": "The CPU is referred to as the brain of the computer.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "architecture",
+        "cpu"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "os_arch_linux",
+      "question": "What does \"GUI\" stand for in computing?",
+      "options": [
+        "Global User Interface",
+        "Graphical User Interface",
+        "General Utility Interface",
+        "Graphical Unit Interconnection"
+      ],
+      "answer": 1,
+      "explanation": "GUI stands for Graphical User Interface.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "it_fundamentals",
+        "gui"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "networking",
+      "question": "Which protocol is primarily used for securely browsing the web?",
+      "options": [
+        "HTTP",
+        "FTP",
+        "HTTPS",
+        "SMTP"
+      ],
+      "answer": 2,
+      "explanation": "HTTPS is used for secure web browsing.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "https"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "networking",
+      "question": "A user reports the internet is down. You can Ping 8.8.8.8 but cannot browse \"www.google.com\". What is the most likely issue?",
+      "options": [
+        "The ISP gateway is down",
+        "The DNS server is unreachable or misconfigured",
+        "The network cable is unplugged",
+        "The DHCP server is full"
+      ],
+      "answer": 1,
+      "explanation": "Being able to ping an IP but not resolve domain names indicates a DNS issue.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "dns",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "oop_se_web",
+      "question": "What is \"Cloud Storage\"?",
+      "options": [
+        "Storing data on your local hard drive",
+        "Storing data on the internet servers managed by a provider",
+        "Storing data on a CD-ROM",
+        "Printing data on paper"
+      ],
+      "answer": 1,
+      "explanation": "Cloud storage stores data on remote internet servers managed by a third-party provider.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "cloud"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "security",
+      "question": "Which concept ensures that a sender cannot deny having sent a message?",
+      "options": [
+        "Confidentiality",
+        "Integrity",
+        "Non-repudiation",
+        "Availability"
+      ],
+      "answer": 2,
+      "explanation": "Non-repudiation ensures a sender cannot deny sending a message.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "non_repudiation"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "os_arch_linux",
+      "question": "Which command in Linux is used to change the permissions of a file?",
+      "options": [
+        "chown",
+        "chmod",
+        "chgrp",
+        "umask"
+      ],
+      "answer": 1,
+      "explanation": "chmod changes file permissions in Linux.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "linux",
+        "chmod"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "networking",
+      "question": "Which command is used to display the IP configuration on a Windows host?",
+      "options": [
+        "ipconfig",
+        "route print",
+        "netstat",
+        "tracert"
+      ],
+      "answer": 0,
+      "explanation": "ipconfig displays Windows IP configuration.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "ipconfig"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "security",
+      "question": "Which of the following describes a \"Phishing\" attack?",
+      "options": [
+        "Scanning ports to find open services",
+        "Sending fraudulent emails to trick users into revealing credentials",
+        "Overloading a server with traffic",
+        "Intercepting Wi-Fi signals from a parking lot"
+      ],
+      "answer": 1,
+      "explanation": "Phishing uses fraudulent emails/messages to trick users into revealing credentials.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "phishing"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "os_arch_linux",
+      "question": "What is the result of the logic operation: (1 AND 0) OR (1 AND 1)?",
+      "options": [
+        "0",
+        "1",
+        "Null",
+        "-1"
+      ],
+      "answer": 1,
+      "explanation": "(1 AND 0) = 0; (1 AND 1) = 1; 0 OR 1 = 1.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "digital_logic"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "oop_se_web",
+      "question": "Which of the following is a key principle of \"Agile\" project management?",
+      "options": [
+        "Detailed documentation is more important than working software",
+        "Following a plan is more important than responding to change",
+        "Iterative development and customer collaboration",
+        "Contract negotiation is the primary goal"
+      ],
+      "answer": 2,
+      "explanation": "Agile emphasizes iterative development and customer collaboration.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "sdlc",
+        "agile"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "security",
+      "question": "Which of the following effectively mitigates \"Social Engineering\" attacks?",
+      "options": [
+        "Installing a stronger firewall",
+        "Regular security awareness training for employees",
+        "Increasing the complexity of database passwords",
+        "Upgrading the server RAM"
+      ],
+      "answer": 1,
+      "explanation": "Regular security awareness training mitigates social engineering attacks.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "social_engineering"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "networking",
+      "question": "What is the correct binary representation of the IP address 192.168.1.1?",
+      "options": [
+        "11000000.10101000.00000001.00000001",
+        "10100000.10101000.00000001.00000001",
+        "11000000.10001000.00000001.00000001",
+        "11000000.10101000.00000011.00000001"
+      ],
+      "answer": 0,
+      "explanation": "192=11000000, 168=10101000, 1=00000001.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "binary"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "networking",
+      "question": "What is the definition of \"Throughput\" in networking?",
+      "options": [
+        "The theoretical maximum speed of the medium",
+        "The actual amount of data successfully transferred over a period",
+        "The time it takes for a packet to travel to the destination",
+        "The number of errors on the line"
+      ],
+      "answer": 1,
+      "explanation": "Throughput is the actual amount of data successfully transferred over a given period.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "throughput"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "os_arch_linux",
+      "question": "What is a \"Logic Gate\" that outputs 1 only if the inputs are different (e.g., 1 and 0)?",
+      "options": [
+        "AND",
+        "OR",
+        "XOR",
+        "NAND"
+      ],
+      "answer": 2,
+      "explanation": "An XOR gate outputs 1 only when its inputs differ.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "digital_logic",
+        "xor"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "security",
+      "question": "Which of the following is an Administrative Control?",
+      "options": [
+        "Security Guards",
+        "User Training Program",
+        "Smart Cards",
+        "Encryption"
+      ],
+      "answer": 1,
+      "explanation": "User Training Program is an administrative security control.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "controls"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "networking",
+      "question": "Which port must be open to allow sending emails from a client to a server?",
+      "options": [
+        "25 or 587",
+        "110",
+        "143",
+        "443"
+      ],
+      "answer": 0,
+      "explanation": "SMTP uses ports 25 or 587 for sending emails.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "smtp",
+        "ports"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "security",
+      "question": "Which of the following is the most secure method for remote administration of a Linux server?",
+      "options": [
+        "Telnet using root account",
+        "SSH using password authentication",
+        "SSH using key-based authentication",
+        "VNC without encryption"
+      ],
+      "answer": 2,
+      "explanation": "SSH using key-based authentication is the most secure method among the choices.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "ssh"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "security",
+      "question": "What describes a \"Dictionary Attack\"?",
+      "options": [
+        "Guessing passwords by trying every word in a pre-defined list",
+        "Trying every possible combination of characters (Brute Force)",
+        "Stealing the physical password notebook",
+        "Asking the user for their password"
+      ],
+      "answer": 0,
+      "explanation": "A dictionary attack tries words from a pre-defined wordlist.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "dictionary_attack"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "security",
+      "question": "What is the primary purpose of a \"Demilitarized Zone\" (DMZ)?",
+      "options": [
+        "To store the core database",
+        "To host public-facing services (Web, Email) separate from the Internal LAN",
+        "To connect the CEO's computer to the internet",
+        "To test viruses safely"
+      ],
+      "answer": 1,
+      "explanation": "A DMZ isolates public-facing services from the internal private network.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "dmz"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "networking",
+      "question": "Which command is used to view active connections and ports?",
+      "options": [
+        "netstat",
+        "ping",
+        "nslookup",
+        "ipconfig"
+      ],
+      "answer": 0,
+      "explanation": "netstat displays active network connections and listening ports.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "netstat"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "os_arch_linux",
+      "question": "What is the decimal value of the binary number 111?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9"
+      ],
+      "answer": 2,
+      "explanation": "111_2 = 4 + 2 + 1 = 7.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "number_system",
+        "binary"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "dsa_dbms",
+      "question": "The data structure required to check whether an expression contains a balanced parenthesis is?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Tree",
+        "Array"
+      ],
+      "answer": 0,
+      "explanation": "A Stack (LIFO) is used to match opening and closing parentheses.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "data_structures",
+        "stack"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "dsa_dbms",
+      "question": "What data structure is often results in a time-space tradeoff by using extra memory to speed up operations?",
+      "options": [
+        "Arrays",
+        "Hash tables",
+        "Stacks",
+        "Queues"
+      ],
+      "answer": 1,
+      "explanation": "Hash tables trade extra memory for O(1) average lookup/insert/delete.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "data_structures",
+        "hash_table"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "dsa_dbms",
+      "question": "Which dynamic programming approach starts solving from the smallest sub problems?",
+      "options": [
+        "Greedy approach",
+        "Recursive approach",
+        "Top-down approach",
+        "Bottom-up approach"
+      ],
+      "answer": 3,
+      "explanation": "The bottom-up (tabulation) DP approach solves the smallest subproblems first.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "algorithms",
+        "dp"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "networking",
+      "question": "Which of the following service use TCP?",
+      "options": [
+        "DHCP",
+        "SMTP",
+        "CSMA",
+        "DNS"
+      ],
+      "answer": 1,
+      "explanation": "SMTP uses TCP for reliable email delivery.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "tcp",
+        "smtp"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "networking",
+      "question": "Which standard TCP port is assigned for contacting SSH servers?",
+      "options": [
+        "21",
+        "22",
+        "23",
+        "24"
+      ],
+      "answer": 1,
+      "explanation": "SSH uses TCP port 22.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "ssh",
+        "ports"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "os_arch_linux",
+      "question": "The memory that is allocated for any object is",
+      "options": [
+        "Cache",
+        "HDD",
+        "ROM",
+        "RAM"
+      ],
+      "answer": 3,
+      "explanation": "RAM (volatile memory) is used to allocate memory for objects during execution.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "os",
+        "memory"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "dsa_dbms",
+      "question": "What does ACID stand for in database transactions?",
+      "options": [
+        "All Columns in Database",
+        "Atomicity, Consistency, Isolation, Durability",
+        "Automated Commit in Database",
+        "Association of Conditions in Data"
+      ],
+      "answer": 1,
+      "explanation": "ACID stands for Atomicity, Consistency, Isolation, Durability.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "dbms",
+        "acid"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "oop_se_web",
+      "question": "Which neural network architecture is the foundation of most modern LLMs?",
+      "options": [
+        "Bayesian Network",
+        "Convolutional Neural Network (CNN)",
+        "Transformer",
+        "Auto encoder"
+      ],
+      "answer": 2,
+      "explanation": "The Transformer architecture forms the foundation of modern LLMs.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "ai_ml",
+        "transformer"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "os_arch_linux",
+      "question": "If a process fails, most operating systems write the error information to a —",
+      "options": [
+        "new file",
+        "another running file",
+        "log file",
+        "database"
+      ],
+      "answer": 2,
+      "explanation": "Operating systems record process failure and error information in a log file.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "os",
+        "logging"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "dsa_dbms",
+      "question": "Which data structure is generally used for implementing recursion?",
+      "options": [
+        "Stack",
+        "Queue",
+        "List",
+        "Array"
+      ],
+      "answer": 0,
+      "explanation": "The call stack stores activation records/return addresses for recursion.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "data_structures",
+        "stack",
+        "recursion"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "oop_se_web",
+      "question": "Which of the following tags is used to define an image in HTML?",
+      "options": [
+        "<img>",
+        "<image>",
+        "<picture>",
+        "<src>"
+      ],
+      "answer": 0,
+      "explanation": "The <img> tag defines an image in HTML.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "web",
+        "html"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "oop_se_web",
+      "question": "What does CSS stand for?",
+      "options": [
+        "Computer Style Sheets",
+        "Creative Style Sheets",
+        "Cascading Style Sheets",
+        "Colorful Style Sheets"
+      ],
+      "answer": 2,
+      "explanation": "CSS stands for Cascading Style Sheets.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "web",
+        "css"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "os_arch_linux",
+      "question": "Which of the following is a type of memory that retains its contents even when the power is turned off?",
+      "options": [
+        "RAM",
+        "ROM",
+        "Cache memory",
+        "Register"
+      ],
+      "answer": 1,
+      "explanation": "ROM (Read Only Memory) is non-volatile and retains data without power.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "architecture",
+        "rom"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "dsa_dbms",
+      "question": "After groups have been established, SQL applies predicates in the clause, allowing aggregate functions to be used.",
+      "options": [
+        "Having",
+        "Where",
+        "With",
+        "Select"
+      ],
+      "answer": 0,
+      "explanation": "The HAVING clause filters groups after GROUP BY using aggregate functions.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "sql",
+        "having"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "networking",
+      "question": "An administrator is troubleshooting network connectivity and would like to view the path that packets are taking from workstation A to server 1. Which of the following command line tools is MOST appropriate to use?",
+      "options": [
+        "traceroute",
+        "dig",
+        "ping",
+        "route"
+      ],
+      "answer": 0,
+      "explanation": "traceroute (tracert on Windows) displays the hop-by-hop path packets take to a destination.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "traceroute"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "oop_se_web",
+      "question": "Wrapping data and its related functionality into a single entity is known as",
+      "options": [
+        "Abstraction",
+        "Encapsulation",
+        "Polymorphism",
+        "Modularity"
+      ],
+      "answer": 1,
+      "explanation": "Encapsulation binds data and methods operating on that data into a single unit.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "oop",
+        "encapsulation"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "oop_se_web",
+      "question": "In the Model-View-Controller (MVC) architecture used in web applications, which component is responsible for handling HTTP requests such as GET and POST?",
+      "options": [
+        "Model",
+        "View",
+        "Controller",
+        "Both Model and View"
+      ],
+      "answer": 2,
+      "explanation": "In MVC, the Controller handles incoming HTTP requests and application flow.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "web",
+        "mvc"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "oop_se_web",
+      "question": "Source code translation and Program modularization are the activities of",
+      "options": [
+        "Reverse engineering",
+        "Forward engineering",
+        "Reengineering",
+        "Testing"
+      ],
+      "answer": 1,
+      "explanation": "Source code translation and program modularization are activities of Forward engineering (as keyed in the source).",
+      "difficulty": "medium",
+      "tags": [
+        "Officer_IT_2026",
+        "software_engineering"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "os_arch_linux",
+      "question": "Which one of these is NOT shared by the same process's threads?",
+      "options": [
+        "Address Space",
+        "Stack",
+        "Message Queue",
+        "File Descriptor Table"
+      ],
+      "answer": 1,
+      "explanation": "Each thread within a process has its own private Stack.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "os",
+        "threads"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "os_arch_linux",
+      "question": "If a process is executing in its critical section, then no other processes can be executing in their critical section. What is the condition called?",
+      "options": [
+        "mutual exclusion",
+        "race condition",
+        "critical condition",
+        "synchronous condition"
+      ],
+      "answer": 0,
+      "explanation": "Mutual exclusion ensures only one process executes in its critical section at a time.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "os",
+        "synchronization"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "networking",
+      "question": "Which statement best describes a public IP address?",
+      "options": [
+        "Used only within a local network",
+        "Not routable on the Internet",
+        "Assigned only by local routers",
+        "Unique and globally routable on the Internet"
+      ],
+      "answer": 3,
+      "explanation": "A public IP address is unique and globally routable across the Internet.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "public_ip"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "os_arch_linux",
+      "question": "Which scheduling algorithm gives minimum average waiting time",
+      "options": [
+        "FCFS",
+        "Round Robin",
+        "SJF",
+        "Priority"
+      ],
+      "answer": 2,
+      "explanation": "Shortest Job First (SJF) yields the minimum average waiting time.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "os",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "os_arch_linux",
+      "question": "Context switching occurs in:",
+      "options": [
+        "Compiler",
+        "Memory",
+        "CPU",
+        "I/O device"
+      ],
+      "answer": 2,
+      "explanation": "Context switching occurs in the CPU when switching between processes or threads.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "os",
+        "context_switch"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "networking",
+      "question": "Port number for HTTP is:",
+      "options": [
+        "21",
+        "25",
+        "80",
+        "443"
+      ],
+      "answer": 2,
+      "explanation": "HTTP uses port 80 by default.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "http",
+        "ports"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "dsa_dbms",
+      "question": "Which language is used to manage databases?",
+      "options": [
+        "HTML",
+        "SQL",
+        "XML",
+        "JAVA"
+      ],
+      "answer": 1,
+      "explanation": "SQL (Structured Query Language) is used to manage relational databases.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "sql"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "dsa_dbms",
+      "question": "Which command is used to remove a table?",
+      "options": [
+        "DELETE",
+        "DROP",
+        "REMOVE",
+        "Truncate"
+      ],
+      "answer": 1,
+      "explanation": "DROP TABLE completely removes a table and its structure from the database.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "sql",
+        "drop"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "oop_se_web",
+      "question": "Which is not a programming language?",
+      "options": [
+        "Python",
+        "Java",
+        "HTML",
+        "C++"
+      ],
+      "answer": 2,
+      "explanation": "HTML is a markup language, not a programming language.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "web",
+        "html"
+      ]
+    }
+  ]
+}

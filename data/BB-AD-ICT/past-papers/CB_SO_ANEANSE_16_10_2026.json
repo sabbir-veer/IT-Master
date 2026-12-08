@@ -1,0 +1,1931 @@
+{
+  "dataset_id": "cb_so_aneanse_16_10_2026",
+  "title": "Combined Bank Senior Officer (ANE/ANSE)-25109 - 16.10.2026",
+  "topics": {
+    "networking_security": "Computer Networks & Cyber Security",
+    "dsa_oop_se": "Data Structures, Algorithms, OOP & Software Engineering",
+    "dbms_os_arch": "DBMS, Operating Systems & Computer Architecture",
+    "web_cloud_ai": "Web Technologies, Cloud, APIs & AI",
+    "math_gk": "Quantitative Aptitude & General Knowledge"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "networking_security",
+      "question": "During a packet analysis using Wireshark, a sequence shows an ICMP packet with Type 3, Code 3. What does this message represent?",
+      "options": [
+        "Echo Request",
+        "Echo Reply",
+        "Time Exceeded: TIL expired in transit",
+        "Destination Unreachable: Port Unreachable"
+      ],
+      "answer": 3,
+      "explanation": "ICMP Type 3 indicates Destination Unreachable, and Code 3 specifies Port Unreachable.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "icmp",
+        "wireshark"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "networking_security",
+      "question": "Which protocol operates at the Application Layer to provide automatic dynamic IP address configuration to host devices?",
+      "options": [
+        "ARP",
+        "DHCP",
+        "ICMP",
+        "IGMP"
+      ],
+      "answer": 1,
+      "explanation": "DHCP (Dynamic Host Configuration Protocol) operates at the Application Layer to dynamically assign IP addresses.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "dhcp"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "dsa_oop_se",
+      "question": "Which traversal of a binary search tree visits keys in ascending order?",
+      "options": [
+        "Preorder",
+        "Postorder",
+        "Inorder",
+        "Level order"
+      ],
+      "answer": 2,
+      "explanation": "Inorder traversal (Left -> Root -> Right) visits BST keys in ascending order.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "bst",
+        "inorder"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "networking_security",
+      "question": "An enterprise network experiences high jitter and packet drops on VoIP calls over a WAN link. Which Quality of Service (QoS) mechanism should be deployed so prioritize voice traffic into a strict priority queue?",
+      "options": [
+        "Weighted Random Early Detection (WRED)",
+        "Low Latency Queuing (LLQ)",
+        "Class-Based Weighted Fair Queuing (CBWFQ) without priority",
+        "Traffic Shaping with Leaky Bucket"
+      ],
+      "answer": 1,
+      "explanation": "Low Latency Queuing (LLQ) provides a strict priority queue for delay-sensitive traffic such as VoIP.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "qos",
+        "llq"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "networking_security",
+      "question": "Which network topology connects all nodes to a central device (such as a switch or hub), where a single cable failure affects only that node?",
+      "options": [
+        "Bus Topology",
+        "Ring Topology",
+        "Star Topology",
+        "Mesh Topology"
+      ],
+      "answer": 2,
+      "explanation": "In a Star Topology, all nodes connect to a central switch or hub, isolating single-cable failures to that node.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "topology"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "networking_security",
+      "question": "In telecommunications, what does BGP stand for?",
+      "options": [
+        "Basic Gateway Protocol",
+        "Border Gateway Protocol",
+        "Broadband Gateway Path",
+        "Binary Grouping Protocol"
+      ],
+      "answer": 1,
+      "explanation": "BGP stands for Border Gateway Protocol, used for routing between Autonomous Systems on the Internet.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "bgp"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "networking_security",
+      "question": "Which protocol is used by network management applications to query and collect monitoring data from routers, switches, and servers?",
+      "options": [
+        "SMTP",
+        "SNMP",
+        "NTP",
+        "TFTP"
+      ],
+      "answer": 1,
+      "explanation": "SNMP (Simple Network Management Protocol) is an application-layer protocol (default UDP port 161) used to monitor and manage network devices.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "snmp"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "dbms_os_arch",
+      "question": "In Linux system administration, which file contains the local host-to-IP address static mappings?",
+      "options": [
+        "/etc/resolv.conf",
+        "/etc/hosts",
+        "/etc/network/interfaces",
+        "/etc/nsswitch.conf"
+      ],
+      "answer": 1,
+      "explanation": "The /etc/hosts file stores static mappings between IP addresses and hostnames on a Linux system.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "linux",
+        "etc_hosts"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "networking_security",
+      "question": "What is the minimum segment length for a 1000BASE-T Ethernet connection using standard Category 6 (Cat6) twisted-pair copper cable?",
+      "options": [
+        "50 meters",
+        "100 meters",
+        "185 meters",
+        "500 meters"
+      ],
+      "answer": 1,
+      "explanation": "In 10/100/1000BASE-T Ethernet, the standard maximum cable segment distance for Cat6 twisted-pair copper cable is 100 meters (328 feet).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ethernet",
+        "cat6"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "networking_security",
+      "question": "What is the fundamental difference between TCP and UDP headers in terms of header size and fields?",
+      "options": [
+        "TCP header is bytes, UDP header is 20 bytes.",
+        "TCP header minimum size is 20 bytes; UDP header fixed size is 8 bytes.",
+        "TCP header lacks port numbers, UDP header includes sequence numbers.",
+        "Both TCP and UDP headers are fixed at 12 bytes with mandatory options."
+      ],
+      "answer": 1,
+      "explanation": "A TCP header has a minimum size of 20 bytes (up to 60 bytes with options), whereas a UDP header has a fixed size of 8 bytes.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "tcp",
+        "udp"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "networking_security",
+      "question": "In an optical fiber communication link, if the input power to a 20 km optical fiber is 10 mW and the fiber attenuation coefficient is 0.5 dB/km, what is the output optical power at the end of the link?",
+      "options": [
+        "0.1mW",
+        "1.0 mW",
+        "2.5 mW",
+        "5.0 mW"
+      ],
+      "answer": 1,
+      "explanation": "Total attenuation = 0.5 dB/km * 20 km = 10 dB. Since 10 * log10(10 / P_out) = 10, P_out = 10 / 10 = 1.0 mW.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "optical_fiber",
+        "attenuation"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "networking_security",
+      "question": "When using the command tcpdump -i eth0 -n \"tcp port 80 and host 192.168.1.100\" on a Linux server, what packet stream is captured?",
+      "options": [
+        "All UDP and TCP traffic originating from host 192.168.1.100",
+        "Only HTTP (TCP port 80) traffic involving host 192.168.1.100 on interface eth0, with IP resolution disabled",
+        "ICMP and TCP port 80 broadcast frames targeting interface eth0.",
+        "All traffic from 192.168.1.100 except port 80 HTTP requests."
+      ],
+      "answer": 1,
+      "explanation": "-i eth0 selects interface eth0, -n disables DNS/port name resolution, and the filter captures TCP port 80 traffic involving host 192.168.1.100.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "linux",
+        "tcpdump"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "networking_security",
+      "question": "Which technique is commonly used to protect stored passwords against offline guessing attacks?",
+      "options": [
+        "Store passwords in plaintext",
+        "Use reversible encryption alone",
+        "Use a unique salt and a password-hashing",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Using a unique random salt per password combined with a slow password-hashing algorithm (e.g., Argon2id, bcrypt, scrypt) protects against offline guessing and rainbow table attacks.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "password_hashing",
+        "salt"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "dsa_oop_se",
+      "question": "Which testing level verifies interactions between integrated software components?",
+      "options": [
+        "Unit testing",
+        "Integration testing",
+        "Stress testing",
+        "Acceptance testing"
+      ],
+      "answer": 1,
+      "explanation": "Integration testing focuses on verifying interactions and data flow between integrated software modules or components.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "software_engineering",
+        "integration_testing"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "web_cloud_ai",
+      "question": "Which cloud service model provides virtual machines, storage, and networking resources on demand?",
+      "options": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "DanS"
+      ],
+      "answer": 2,
+      "explanation": "Infrastructure as a Service (IaaS) provides virtualized compute, storage, and networking resources on demand.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "cloud",
+        "iaas"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "dsa_oop_se",
+      "question": "Which algorithm finds the shortest paths in a weighted graph with non-negative edge weights?",
+      "options": [
+        "BFS",
+        "Dijkstra",
+        "DFS",
+        "Prim"
+      ],
+      "answer": 1,
+      "explanation": "Dijkstra's algorithm finds shortest paths in a weighted graph with non-negative edge weights.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "algorithms",
+        "dijkstra"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "web_cloud_ai",
+      "question": "Which algorithm is commonly used for classification?",
+      "options": [
+        "K-means",
+        "Decision tree",
+        "PCA",
+        "Apriori"
+      ],
+      "answer": 1,
+      "explanation": "Decision tree is a supervised learning algorithm used for classification and regression.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "ai_ml",
+        "classification"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "networking_security",
+      "question": "Which algorithm is a cryptographic hash function?",
+      "options": [
+        "AES",
+        "RSA",
+        "SHA-256",
+        "Diffie-Hellman"
+      ],
+      "answer": 2,
+      "explanation": "SHA-256 is a cryptographic hash function producing a fixed 256-bit digest.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "cryptography",
+        "sha256"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "dbms_os_arch",
+      "question": "Which normal form eliminates partial dependency on a candidate key?",
+      "options": [
+        "1NF",
+        "2NF",
+        "3NF",
+        "BCNF"
+      ],
+      "answer": 1,
+      "explanation": "2NF eliminates partial functional dependencies on a candidate key.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "dbms",
+        "2nf"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "networking_security",
+      "question": "Which attack tricks a browser into sending an authenticated request?",
+      "options": [
+        "XSS",
+        "CSRF",
+        "DDoS",
+        "Brute force"
+      ],
+      "answer": 1,
+      "explanation": "CSRF (Cross-Site Request Forgery) tricks a user's browser into sending an unwanted authenticated request.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "csrf"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "networking_security",
+      "question": "Which attack redirects users to a fake website?",
+      "options": [
+        "Phishing",
+        "Pharming",
+        "Man-in-the-Middle (MitM)",
+        "SQL Injection"
+      ],
+      "answer": 1,
+      "explanation": "Pharming (or DNS cache poisoning) redirects users from a legitimate website to a fraudulent one.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "pharming"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "dbms_os_arch",
+      "question": "The dirty bit (d) is set, before which operation is carried out",
+      "options": [
+        "write",
+        "read",
+        "initialization",
+        "none of the mentioned"
+      ],
+      "answer": 0,
+      "explanation": "The dirty bit is set before a write operation is carried out on a page.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "os",
+        "virtual_memory"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "dbms_os_arch",
+      "question": "The two phase locking protocol consists of ______",
+      "options": [
+        "growing & shrinking phase",
+        "shrinking & creation phase",
+        "creation & growing phase",
+        "destruction & creation phase"
+      ],
+      "answer": 0,
+      "explanation": "2PL consists of a growing phase and a shrinking phase.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "dbms",
+        "2pl"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "networking_security",
+      "question": "Which of the below-mentioned tool is used for Wi-Fi hacking?",
+      "options": [
+        "Wireshark",
+        "Nessus",
+        "Aircrack-ng",
+        "Snort"
+      ],
+      "answer": 2,
+      "explanation": "Aircrack-ng is a suite of tools used to assess and audit Wi-Fi network security.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "aircrack_ng"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "networking_security",
+      "question": "Which routing algorithm is associated with RIP?",
+      "options": [
+        "Link-state",
+        "Distance-vector",
+        "Path-vector",
+        "Flooding only"
+      ],
+      "answer": 1,
+      "explanation": "Routing Information Protocol (RIP) is a distance-vector routing protocol.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "rip"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "networking_security",
+      "question": "Which attack creates a fake wireless access point?",
+      "options": [
+        "MAC filtering",
+        "Evil twin",
+        "Port scanning",
+        "Packet fragmentation"
+      ],
+      "answer": 1,
+      "explanation": "An Evil Twin attack sets up a rogue Wi-Fi access point imitating a legitimate one.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "evil_twin"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "dbms_os_arch",
+      "question": "Which type of backup can preserve a point-in-time view of a system or data?",
+      "options": [
+        "Differential Backup",
+        "Snapshot",
+        "Incremental Backup",
+        "Full Backup"
+      ],
+      "answer": 1,
+      "explanation": "A Snapshot captures the exact point-in-time state of a system, VM, or storage volume.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "storage",
+        "snapshot"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "networking_security",
+      "question": "What is the principle of least privilege?",
+      "options": [
+        "Every user receives administrator access",
+        "All services must run as root",
+        "Users and processes receive only the permissions necessary for their tasks",
+        "Passwords should never expire"
+      ],
+      "answer": 2,
+      "explanation": "The Principle of Least Privilege grants only the minimum permissions required to perform a task.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "least_privilege"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "networking_security",
+      "question": "Which technology distributes incoming requests across multiple servers?",
+      "options": [
+        "ARP",
+        "Load balancing",
+        "Subnetting",
+        "Encapsulation"
+      ],
+      "answer": 1,
+      "explanation": "Load balancing distributes incoming traffic across multiple servers to improve reliability and performance.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "load_balancing"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "networking_security",
+      "question": "What is the main purpose of ICMP-",
+      "options": [
+        "File transfer",
+        "Hostname resolution",
+        "Network error reporting and diagnostic messaging",
+        "Dynamic IP address allocation"
+      ],
+      "answer": 2,
+      "explanation": "ICMP is used for network diagnostics and error reporting (e.g., ping, traceroute).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "icmp"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "dsa_oop_se",
+      "question": "Which development model emphasizes short iterations and frequent feedback?",
+      "options": [
+        "Waterfall",
+        "Agile",
+        "Big bang",
+        "Pure maintenance"
+      ],
+      "answer": 1,
+      "explanation": "Agile emphasizes short iterations, continuous feedback, and adaptability.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "software_engineering",
+        "agile"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "dbms_os_arch",
+      "question": "What is the decimal equivalent of the binary number 101101?",
+      "options": [
+        "35",
+        "43",
+        "45",
+        "53"
+      ],
+      "answer": 2,
+      "explanation": "101101_2 = 32 + 8 + 4 + 1 = 45.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "number_system",
+        "binary"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "dbms_os_arch",
+      "question": "What is a hypervisor?",
+      "options": [
+        "Database engine",
+        "Virtual machine manager",
+        "Web browser",
+        "Network cable"
+      ],
+      "answer": 1,
+      "explanation": "A hypervisor (Virtual Machine Monitor) creates and manages virtual machines.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "virtualization",
+        "hypervisor"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "networking_security",
+      "question": "Which routing protocol uses link-state information?",
+      "options": [
+        "RIP",
+        "OSPF",
+        "ARP",
+        "DHCP"
+      ],
+      "answer": 1,
+      "explanation": "OSPF (Open Shortest Path First) is a link-state routing protocol.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ospf"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "dbms_os_arch",
+      "question": "Which property of ACID guarantees that a transaction's changes committed completely or rolled back?",
+      "options": [
+        "Consistency",
+        "Isolation",
+        "Atomicity",
+        "Durability"
+      ],
+      "answer": 2,
+      "explanation": "Atomicity guarantees all-or-nothing execution of a transaction.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "dbms",
+        "acid",
+        "atomicity"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "dsa_oop_se",
+      "question": "Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?",
+      "options": [
+        "Encapsulation only",
+        "Serialization",
+        "Polymorphism",
+        "Tokenization"
+      ],
+      "answer": 2,
+      "explanation": "Polymorphism allows the same interface or method call to behave differently depending on the object.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "oop",
+        "polymorphism"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "dbms_os_arch",
+      "question": "Which type of memory is generally the fastest among the following?",
+      "options": [
+        "Hard disk",
+        "RAM",
+        "L3 cache",
+        "CPU registers"
+      ],
+      "answer": 3,
+      "explanation": "CPU registers are the fastest memory in the hierarchy.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "architecture",
+        "memory_hierarchy"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "networking_security",
+      "question": "Which attack tries common passwords against many different accounts?",
+      "options": [
+        "SQL injection",
+        "Password spraying",
+        "XSS",
+        "Replay attack"
+      ],
+      "answer": 1,
+      "explanation": "Password spraying tries a few common passwords against many different user accounts to avoid lockouts.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "password_spraying"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "networking_security",
+      "question": "Which technique reduces external electromagnetic interference in a cable?",
+      "options": [
+        "Compression",
+        "Shielding",
+        "Routing",
+        "Multiplexing"
+      ],
+      "answer": 1,
+      "explanation": "Shielding uses a conductive barrier around internal wires to reduce EMI/RFI.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "cabling"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "networking_security",
+      "question": "Which device supplies power and data through a single Ethernet cable?",
+      "options": [
+        "UPS",
+        "PoE switch",
+        "Modem only",
+        "Patch panel"
+      ],
+      "answer": 1,
+      "explanation": "A Power over Ethernet (PoE) switch delivers both power and data over one Ethernet cable.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "poe"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "networking_security",
+      "question": "Why are Ethernet pairs twisted?",
+      "options": [
+        "Reduce cable weight",
+        "Reduce interference and crosstalk",
+        "Increase voltage",
+        "Store signals"
+      ],
+      "answer": 1,
+      "explanation": "Twisting wire pairs reduces electromagnetic interference (EMI) and crosstalk.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "twisted_pair"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "web_cloud_ai",
+      "question": "What does DOM stand for?",
+      "options": [
+        "Data Object Model",
+        "Document Object Model",
+        "Digital Object Model",
+        "Document Operation Model"
+      ],
+      "answer": 1,
+      "explanation": "DOM stands for Document Object Model.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "dom"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "web_cloud_ai",
+      "question": "Which server commonly serves web pages and acts as a reverse proxy?",
+      "options": [
+        "MySQL",
+        "Nginx",
+        "DHCP",
+        "Redis"
+      ],
+      "answer": 1,
+      "explanation": "Nginx is widely used as a web server and reverse proxy.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "nginx"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "networking_security",
+      "question": "Which protocol is commonly used to securely access a remote Linux server through a command-line interface?",
+      "options": [
+        "Telnet",
+        "SSH",
+        "FTP",
+        "SNMP"
+      ],
+      "answer": 1,
+      "explanation": "SSH (Secure Shell) provides encrypted remote command-line access over port 22.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ssh"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "web_cloud_ai",
+      "question": "What does a WebSocket connection support?",
+      "options": [
+        "One-way file storage",
+        "Persistent two-way communication",
+        "Static HTML only",
+        "IP address allocation"
+      ],
+      "answer": 1,
+      "explanation": "WebSocket provides persistent, full-duplex two-way communication over a single connection.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "websocket"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "web_cloud_ai",
+      "question": "Which REST constraint requires each request to contain the information needed to process it?",
+      "options": [
+        "Layered system",
+        "Statelessness",
+        "Code on demand",
+        "Uniform interface"
+      ],
+      "answer": 1,
+      "explanation": "Statelessness requires each client request to carry all information needed to process it.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "rest"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "web_cloud_ai",
+      "question": "What is a key characteristic of microservices?",
+      "options": [
+        "Single executable for all functions",
+        "Independent deployment",
+        "One shared process",
+        "No network communication"
+      ],
+      "answer": 1,
+      "explanation": "Microservices are small, loosely coupled services that can be deployed independently.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "architecture",
+        "microservices"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "web_cloud_ai",
+      "question": "Which status code indicates that a request has been accepted for processing?",
+      "options": [
+        "200",
+        "201",
+        "202",
+        "409"
+      ],
+      "answer": 2,
+      "explanation": "HTTP 202 (Accepted) indicates the request has been accepted for asynchronous processing.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "http_status"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "web_cloud_ai",
+      "question": "Which technology supports remote procedure calls with strongly typed service contracts?",
+      "options": [
+        "CSS",
+        "gRPC",
+        "SMTP",
+        "FTP"
+      ],
+      "answer": 1,
+      "explanation": "gRPC uses Protocol Buffers and strongly defined service contracts for remote procedure calls.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "grpc"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "web_cloud_ai",
+      "question": "What does API stand for?",
+      "options": [
+        "Application Process Interface",
+        "Application Programming Interface",
+        "Advanced Programming Integration",
+        "Automated Program Integration"
+      ],
+      "answer": 1,
+      "explanation": "API stands for Application Programming Interface.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "api"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "networking_security",
+      "question": "The outcome of Dijkstra's calculation is used to populate the",
+      "options": [
+        "Topology table",
+        "Routing table",
+        "Neighbor table",
+        "Adjacency table"
+      ],
+      "answer": 1,
+      "explanation": "In OSPF, Dijkstra's SPF calculation populates the Routing table.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ospf",
+        "dijkstra"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "dbms_os_arch",
+      "question": "Communication between processors using a common system bus and common memory takes place in ________",
+      "options": [
+        "loosely coupled system",
+        "tightly coupled system",
+        "tightly and loosely coupled system",
+        "none of the mentioned"
+      ],
+      "answer": 1,
+      "explanation": "In tightly coupled multiprocessor systems, processors communicate via shared common memory and a common system bus.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "architecture",
+        "multiprocessor"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "networking_security",
+      "question": "The client in socket programming must know which information?",
+      "options": [
+        "IP address of Server",
+        "Port number",
+        "Both IP address of Server & Port number",
+        "Only its own IP address"
+      ],
+      "answer": 2,
+      "explanation": "To connect to a server, a client socket must know both the server's IP address and its listening port number.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "socket_programming"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "networking_security",
+      "question": "What is the default subnet mask for a Class B IPv4 network?",
+      "options": [
+        "255.0.0.0",
+        "255.255.0.0",
+        "255.255.255.0",
+        "255.255.255.240"
+      ],
+      "answer": 1,
+      "explanation": "The default subnet mask for a Class B (/16) IPv4 network is 255.255.0.0.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "subnet_mask",
+        "class_b"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "networking_security",
+      "question": "Which switching technology breaks loops in Ethernet networks at Layer 2?",
+      "options": [
+        "Border Gateway Protocol (BGP)",
+        "Spanning Tree Protocol (STP)",
+        "Open Shortest Path Find (OSPF)",
+        "Virtual Local Area Network (VLAN)"
+      ],
+      "answer": 1,
+      "explanation": "Spanning Tree Protocol (STP) prevents Layer 2 switching loops in Ethernet networks by blocking redundant paths.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "stp",
+        "layer_2"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "networking_security",
+      "question": "Firewall examines each ________ that are entering or leaving the internal network.",
+      "options": [
+        "emails users",
+        "updates",
+        "connections",
+        "data packets"
+      ],
+      "answer": 3,
+      "explanation": "Firewalls inspect data packets entering or leaving an internal network to block unauthorized traffic.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "firewall"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "networking_security",
+      "question": "What is the maximum number of usable host addresses in IPv4 subnet with a mask of /27?",
+      "options": [
+        "14",
+        "30",
+        "32",
+        "62"
+      ],
+      "answer": 1,
+      "explanation": "A /27 subnet has 32 - 27 = 5 host bits, yielding 2^5 - 2 = 30 usable host addresses.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "subnetting",
+        "cidr"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "networking_security",
+      "question": "Which network security component is designed to passively monitor traffic and alert administrators to suspicious patterns without dropping packets inline?",
+      "options": [
+        "Stateful Firewall",
+        "Intrusion Prevention System (IPS)",
+        "Proxy Server",
+        "Intrusion Detection System (IDS)"
+      ],
+      "answer": 3,
+      "explanation": "An Intrusion Detection System (IDS) passively monitors network traffic and generates alerts without blocking or dropping packets inline.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "ids"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "networking_security",
+      "question": "Which command-line tool provides active socket connections, listening ports, and routing tables on Linux/Windows hosts?",
+      "options": [
+        "dig",
+        "ipconfig",
+        "netstat",
+        "arp"
+      ],
+      "answer": 2,
+      "explanation": "netstat displays active network connections, listening ports, and routing tables on Linux and Windows hosts.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "netstat"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "networking_security",
+      "question": "If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?",
+      "options": [
+        "3 Mbps",
+        "12 Mbps",
+        "15 Mbps",
+        "30 Mbps"
+      ],
+      "answer": 2,
+      "explanation": "By Shannon's Capacity Theorem, C = B * log2(1 + SNR) = 3 MHz * log2(1 + 31) = 3 * 5 = 15 Mbps.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "shannon_capacity"
+      ]
+    },
+    {
+      "id": "Q061",
+      "topic": "networking_security",
+      "question": "You need to subnet the 10.1.0.0/16 network into small subnets that can support at least 5 host interfaces per point-to-point link or small segment with minimal wasted IP addresses. Which subnet mask offers the maximum efficiency?",
+      "options": [
+        "/28",
+        "/29",
+        "/30",
+        "/31"
+      ],
+      "answer": 1,
+      "explanation": "To support at least 5 usable hosts, we need 2^h - 2 >= 5, so h = 3 host bits (2^3 - 2 = 6 usable hosts). Prefix length = 32 - 3 = /29.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "subnetting",
+        "vlsm"
+      ]
+    },
+    {
+      "id": "Q062",
+      "topic": "dbms_os_arch",
+      "question": "In digital logic, what is the simplified output expression Y for a circuit defined by Y = AB + AB' + A'B?",
+      "options": [
+        "A + B",
+        "AB",
+        "A' + B",
+        "A xor B"
+      ],
+      "answer": 0,
+      "explanation": "Y = AB + AB' + A'B = A(B + B') + A'B = A + A'B = A + B.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "digital_logic",
+        "boolean_algebra"
+      ]
+    },
+    {
+      "id": "Q063",
+      "topic": "networking_security",
+      "question": "An administrator executes a packet capture using Wireshark and notices TCP flags set to SYN followed by SYN-ACK, but the client repeatedly sends RST instead of ACK. What condition does this pattern most strongly indicate?",
+      "options": [
+        "Normal 3-way TCP handshake completion",
+        "Port scanning or host discovery activity",
+        "DNS cache poisoning attack",
+        "Maximum Transmission Unit (MTU) path discovery"
+      ],
+      "answer": 1,
+      "explanation": "Sending RST instead of completing the 3-way handshake with ACK after receiving SYN-ACK is characteristic of half-open (SYN) port scanning or host discovery.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "wireshark",
+        "port_scanning"
+      ]
+    },
+    {
+      "id": "Q064",
+      "topic": "networking_security",
+      "question": "Which layer of the TCP/IP model corresponds to the combined Data Link and Physical layers of the OSI model?",
+      "options": [
+        "Internet Layer",
+        "Network Access Layer",
+        "Transport Layer",
+        "Application Layer"
+      ],
+      "answer": 1,
+      "explanation": "The Network Access Layer in TCP/IP corresponds to OSI Layers 1 and 2.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "tcp_ip"
+      ]
+    },
+    {
+      "id": "Q065",
+      "topic": "networking_security",
+      "question": "What is the standard port number used by Secure Shell (SSH) for encrypted remote access?",
+      "options": [
+        "Port 20",
+        "Port 22",
+        "Port 25",
+        "Port 443"
+      ],
+      "answer": 1,
+      "explanation": "SSH uses TCP port 22 by default.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ssh",
+        "ports"
+      ]
+    },
+    {
+      "id": "Q066",
+      "topic": "networking_security",
+      "question": "Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?",
+      "options": [
+        "Global Unicast (2000::/3)",
+        "Unique Local (FC00::/7)",
+        "Link-Local (FE80::/10)",
+        "Multicast (FF00::/8)"
+      ],
+      "answer": 1,
+      "explanation": "IPv6 Unique Local Addresses (FC00::/7) are used for private internal networks like RFC 1918 IPv4 addresses.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ipv6"
+      ]
+    },
+    {
+      "id": "Q067",
+      "topic": "networking_security",
+      "question": "Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?",
+      "options": [
+        "WEP",
+        "WPA",
+        "WPA2",
+        "WPS"
+      ],
+      "answer": 2,
+      "explanation": "WPA2 introduced AES-CCMP for stronger wireless encryption.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "wpa2",
+        "wireless"
+      ]
+    },
+    {
+      "id": "Q068",
+      "topic": "networking_security",
+      "question": "Which utility command on a Windows operating system displays the current NetBIOS over TCP/IP statistics and table?",
+      "options": [
+        "netsh",
+        "nbtstat",
+        "pathping",
+        "route print"
+      ],
+      "answer": 1,
+      "explanation": "nbtstat displays NetBIOS over TCP/IP (NetBT) statistics and name tables on Windows.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "windows_cli"
+      ]
+    },
+    {
+      "id": "Q069",
+      "topic": "networking_security",
+      "question": "What is the main purpose of Network Address Translation (NAT) in modern networking?",
+      "options": [
+        "Encrypting data packets in transit",
+        "Conserving public IPv4 addresses by mapping private IPs to public IPs",
+        "Automatically assigning IP addresses to end devices",
+        "Translating domain names into IP addresses"
+      ],
+      "answer": 1,
+      "explanation": "NAT translates private IP addresses into public IP addresses, conserving public IPv4 space.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "nat"
+      ]
+    },
+    {
+      "id": "Q070",
+      "topic": "networking_security",
+      "question": "An engineer needs to configure an access list (ACL) to block standard web traffic (HTTP) targeting a specific web server host at 172.16.1.50. Which statement represents a valid extended ACL rule syntax?",
+      "options": [
+        "access-list 10 deny host 172.16.1.50 eq 80",
+        "access-list 101 deny tcp any host 172.16.1.50 eq 80",
+        "access-list 101 block http host 172.16.1.50",
+        "access-list 10 deny tcp host 172.16.1.50 any port 80"
+      ],
+      "answer": 1,
+      "explanation": "Extended ACLs use numbers 100-199 and specify protocol, source, destination, and port: access-list 101 deny tcp any host 172.16.1.50 eq 80.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "acl",
+        "cisco"
+      ]
+    },
+    {
+      "id": "Q071",
+      "topic": "networking_security",
+      "question": "An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per sample, what is the resulting PCM bit rate?",
+      "options": [
+        "27.2 kbps",
+        "56.0 kbps",
+        "64.0 kbps",
+        "128.0 kbps"
+      ],
+      "answer": 2,
+      "explanation": "PCM Bit Rate = Sampling Rate * Bits per Sample = 8000 * 8 = 64,000 bps = 64 kbps.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "pcm"
+      ]
+    },
+    {
+      "id": "Q072",
+      "topic": "networking_security",
+      "question": "A network administrator splits the network 172.16.0.0/24 into subnets of /28. How many total subnets are created, and how many usable hosts?",
+      "options": [
+        "Total subnets: 16, Usable hosts per subnet: 14",
+        "Total subnets: 32, Usable hosts per subnet: 30",
+        "Total subnets: 8, Usable hosts per subnet: 6",
+        "Total subnets: 64, Usable hosts per subnet: 62"
+      ],
+      "answer": 0,
+      "explanation": "Subnets = 2^(28-24) = 16; Host bits = 32-28 = 4 => Usable hosts = 2^4 - 2 = 14.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "subnetting"
+      ]
+    },
+    {
+      "id": "Q073",
+      "topic": "web_cloud_ai",
+      "question": "Which of the following is a type of artificial intelligence agent?",
+      "options": [
+        "Learning AI Agent",
+        "Simple Reflex AI Agent",
+        "Goal-Based AI Agent",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Simple Reflex, Goal-Based, and Learning agents are all standard AI agent architectures.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "ai_ml",
+        "agents"
+      ]
+    },
+    {
+      "id": "Q074",
+      "topic": "dbms_os_arch",
+      "question": "In a JK flip-flop, if J = 0, K = 1 and the current state is Q = 1, what will be the next output after one clock pulse?",
+      "options": [
+        "Q will remain 1; Q' will remain 0",
+        "Q will toggle to 0; Q' will toggle to 1",
+        "Q will be reset to 0; Q' will be set to 1",
+        "The output will be undefined"
+      ],
+      "answer": 2,
+      "explanation": "J=0, K=1 triggers the Reset operation, setting Q = 0 and Q' = 1.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "digital_logic",
+        "flip_flop"
+      ]
+    },
+    {
+      "id": "Q075",
+      "topic": "web_cloud_ai",
+      "question": "What is the form of Fuzzy logic?",
+      "options": [
+        "Two-valued logic",
+        "Crisp set logic",
+        "Many-valued logic",
+        "Binary set logic"
+      ],
+      "answer": 2,
+      "explanation": "Fuzzy logic is a many-valued logic where truth values range between 0 and 1.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "ai_ml",
+        "fuzzy_logic"
+      ]
+    },
+    {
+      "id": "Q076",
+      "topic": "math_gk",
+      "question": "For which value of k does the equation x^2 - 5x + k = 0 have two square roots (or real roots as keyed)?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "The source prints Ans: a,b (k=3 and k=6 both give positive discriminant 25 - 4k > 0); stored as 0 (3) per single-index format.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "quadratic"
+      ]
+    },
+    {
+      "id": "Q077",
+      "topic": "math_gk",
+      "question": "The sum of the interior angles of a pentagon is:",
+      "options": [
+        "360",
+        "540",
+        "720",
+        "900"
+      ],
+      "answer": 1,
+      "explanation": "(5 - 2) * 180° = 540°.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "geometry"
+      ]
+    },
+    {
+      "id": "Q078",
+      "topic": "math_gk",
+      "question": "A square is inscribed in a circle, and the circle is inscribed in another square. What percentage of the larger square's area is by the smaller square?",
+      "options": [
+        "40%",
+        "50%",
+        "60%",
+        "75%"
+      ],
+      "answer": 1,
+      "explanation": "If circle radius is r, outer square area = (2r)^2 = 4r^2; inner square diagonal = 2r => area = 2r^2, which is 50%.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "geometry"
+      ]
+    },
+    {
+      "id": "Q079",
+      "topic": "math_gk",
+      "question": "What is the sum of 1 + 3 + 5 ..... + 21?",
+      "options": [
+        "81",
+        "100",
+        "110",
+        "121"
+      ],
+      "answer": 3,
+      "explanation": "There are 11 odd numbers from 1 to 21; sum of first n odd numbers = n^2 = 11^2 = 121.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "series"
+      ]
+    },
+    {
+      "id": "Q080",
+      "topic": "math_gk",
+      "question": "In a class of 40 candidates, 25 passed English and 22 passed Mathematics. If 5 failed both subjects, how many passed both subjects?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "15"
+      ],
+      "answer": 2,
+      "explanation": "Passed at least one = 40 - 5 = 35. Passed both = 25 + 22 - 35 = 12.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "sets"
+      ]
+    },
+    {
+      "id": "Q081",
+      "topic": "math_gk",
+      "question": "Find the missing number: 5, 11, 23, 47, ..... ?",
+      "options": [
+        "91",
+        "93",
+        "95",
+        "97"
+      ],
+      "answer": 2,
+      "explanation": "Each term is (previous * 2) + 1: 47 * 2 + 1 = 95.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "sequence"
+      ]
+    },
+    {
+      "id": "Q082",
+      "topic": "math_gk",
+      "question": "A boat can travel 60 km downstream in 5 hours and 42 km upstream in 6 hours. Find the speed of the boat in still?",
+      "options": [
+        "5.2 km/h",
+        "2.9 km/h",
+        "9.5 km/h",
+        "2.5 km"
+      ],
+      "answer": 2,
+      "explanation": "Downstream = 60/5 = 12 km/h; Upstream = 42/6 = 7 km/h. Still water = (12 + 7)/2 = 9.5 km/h.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "boats_streams"
+      ]
+    },
+    {
+      "id": "Q083",
+      "topic": "math_gk",
+      "question": "The average of six numbers is 30. The average of the first four numbers is 25, and the average of the last three numbers is 35. What is the fourth number?",
+      "options": [
+        "23",
+        "24",
+        "25",
+        "26"
+      ],
+      "answer": 2,
+      "explanation": "Sum(6) = 180; Sum(first 4) = 100; Sum(last 3) = 105. Fourth number = 100 + 105 - 180 = 25.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "average"
+      ]
+    },
+    {
+      "id": "Q084",
+      "topic": "math_gk",
+      "question": "The difference between compound interest and simple interest on a sum for 2 years at 10% per annum is 100 taka. If compound interest is calculated annually, what is the principal?",
+      "options": [
+        "5,000 taka",
+        "8,000 taka",
+        "10,000 taka",
+        "12,000 taka"
+      ],
+      "answer": 2,
+      "explanation": "100 = P * (0.10)^2 = 0.01 P => P = 10,000 taka.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "compound_interest"
+      ]
+    },
+    {
+      "id": "Q085",
+      "topic": "math_gk",
+      "question": "A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?",
+      "options": [
+        "10 years",
+        "12 years",
+        "14 years",
+        "16 years"
+      ],
+      "answer": 1,
+      "explanation": "3x + 12 = 2(x + 12) => x = 12 years.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "age_problem"
+      ]
+    },
+    {
+      "id": "Q086",
+      "topic": "math_gk",
+      "question": "A shopkeeper marks an article 40% above its cost price and then allows a 15% discount on the marked price. What is the profit percentage?",
+      "options": [
+        "15%",
+        "19%",
+        "25%",
+        "40%"
+      ],
+      "answer": 1,
+      "explanation": "MP = 140, SP = 140 * 0.85 = 119. Profit = 19%.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "profit_loss"
+      ]
+    },
+    {
+      "id": "Q087",
+      "topic": "math_gk",
+      "question": "In an office, the ratio of male to female employees is 5:3. After 12 female employees join, the ratio becomes 5:4. How many employees were there originally?",
+      "options": [
+        "72",
+        "84",
+        "96",
+        "108"
+      ],
+      "answer": 2,
+      "explanation": "Female ratio increases from 3x to 4x (+x = 12). Original total = 8x = 8 * 12 = 96.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "ratio"
+      ]
+    },
+    {
+      "id": "Q088",
+      "topic": "math_gk",
+      "question": "If a + b = 10 and a^2 + b^2 = 58 what is the value of (a - b)^2?",
+      "options": [
+        "12",
+        "16",
+        "21",
+        "42"
+      ],
+      "answer": 1,
+      "explanation": "2ab = 100 - 58 = 42. (a - b)^2 = 58 - 42 = 16.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "algebra"
+      ]
+    },
+    {
+      "id": "Q089",
+      "topic": "math_gk",
+      "question": "If log x = 2 and log y = 3 then log (x^2 y) is:",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "log(x^2 y) = 2 log x + log y = 2(2) + 3 = 7.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "logarithm"
+      ]
+    },
+    {
+      "id": "Q090",
+      "topic": "math_gk",
+      "question": "If the difference between the squares of two natural numbers is 15. What is the sum of the squares of the two numbers?",
+      "options": [
+        "113",
+        "116",
+        "225",
+        "240"
+      ],
+      "answer": 0,
+      "explanation": "a^2 - b^2 = 15 => (a-b)(a+b) = 15. For (a-b)=1, (a+b)=15 => a=8, b=7 => 8^2 + 7^2 = 64 + 49 = 113.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "math",
+        "number_theory"
+      ]
+    },
+    {
+      "id": "Q091",
+      "topic": "networking_security",
+      "question": "What is the full form of DHCP?",
+      "options": [
+        "Dynamic Host Configuration Protocol",
+        "Digital Host Configuration Protocol",
+        "Dynamic Hardware Communication Protocol",
+        "Data Host Communication Process"
+      ],
+      "answer": 0,
+      "explanation": "DHCP stands for Dynamic Host Configuration Protocol.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "dhcp"
+      ]
+    },
+    {
+      "id": "Q092",
+      "topic": "math_gk",
+      "question": "Usain Bolt is from which country?",
+      "options": [
+        "Bahamas",
+        "Jamaica",
+        "Grenada",
+        "Barbados"
+      ],
+      "answer": 1,
+      "explanation": "Usain Bolt is from Jamaica.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "sports"
+      ]
+    },
+    {
+      "id": "Q093",
+      "topic": "math_gk",
+      "question": "Which two country is hosting FIFA ASEAN Cup 2026?",
+      "options": [
+        "Indonesia and Hongkong",
+        "Philippines and Hongkong",
+        "Malaysia and Indonesia",
+        "Philippines and Indonesia"
+      ],
+      "answer": 0,
+      "explanation": "As keyed in the source, the answer is (a) Indonesia and Hongkong.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "sports"
+      ]
+    },
+    {
+      "id": "Q094",
+      "topic": "math_gk",
+      "question": "The President of the 81st Session of the United Nations General Assembly was from which country?",
+      "options": [
+        "South Africa",
+        "Portugal",
+        "South Korea",
+        "Bangladesh"
+      ],
+      "answer": 0,
+      "explanation": "As keyed in the source, the answer is (a) South Africa.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "international"
+      ]
+    },
+    {
+      "id": "Q095",
+      "topic": "math_gk",
+      "question": "Which famous concept was proposed by Satoshi Nakamoto?",
+      "options": [
+        "Bitcoin",
+        "Lite Coin",
+        "Doge Coin",
+        "Polkadot"
+      ],
+      "answer": 0,
+      "explanation": "Satoshi Nakamoto proposed Bitcoin in the 2008 whitepaper.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "blockchain"
+      ]
+    },
+    {
+      "id": "Q096",
+      "topic": "math_gk",
+      "question": "In which year was the Tk 1000 bank note introduced in Bangladesh?",
+      "options": [
+        "2006",
+        "2007",
+        "2008",
+        "2009"
+      ],
+      "answer": 2,
+      "explanation": "The Tk 1000 banknote was introduced in Bangladesh in 2008.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q097",
+      "topic": "math_gk",
+      "question": "Ety Khatun is a Bangladeshi sportsperson associated with which sports?",
+      "options": [
+        "Archery",
+        "Athletics",
+        "Shooting",
+        "Boxing"
+      ],
+      "answer": 0,
+      "explanation": "Ety Khatun is a Bangladeshi archer.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "sports"
+      ]
+    },
+    {
+      "id": "Q098",
+      "topic": "math_gk",
+      "question": "Which district of Bangladesh is Char Jongli located in?",
+      "options": [
+        "Patuakhali",
+        "Bhola",
+        "Barguna",
+        "Noakhali"
+      ],
+      "answer": 1,
+      "explanation": "Char Jongli is located in Bhola district.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q099",
+      "topic": "math_gk",
+      "question": "Which numbered General Election was held in Bangladesh in 2026?",
+      "options": [
+        "11th",
+        "12th",
+        "13th",
+        "14th"
+      ],
+      "answer": 2,
+      "explanation": "The 13th General Election was held in Bangladesh in 2026.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q100",
+      "topic": "web_cloud_ai",
+      "question": "What is the full form of QR Code?",
+      "options": [
+        "Quick Response Code",
+        "Quick Read Code",
+        "Quality Response Code",
+        "Quick Record Code"
+      ],
+      "answer": 0,
+      "explanation": "QR Code stands for Quick Response Code.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "it_fundamentals",
+        "qr_code"
+      ]
+    }
+  ]
+}

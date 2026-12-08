@@ -12,6 +12,7 @@ import {
   X,
   Sparkles,
   Layers,
+  Target,
 } from 'lucide-react';
 
 export default function Navbar() {
@@ -20,6 +21,7 @@ export default function Navbar() {
 
   const navLinks = [
     { href: '/', label: 'Overview', icon: BookOpenCheck },
+    { href: '/suggestions', label: 'Suggestions', icon: Target },
     { href: '/reading', label: 'Reading Mode', icon: BookOpen },
     { href: '/quiz', label: 'Take Quiz', icon: Sparkles },
     { href: '/analytics', label: 'Analytics', icon: BarChart3 },

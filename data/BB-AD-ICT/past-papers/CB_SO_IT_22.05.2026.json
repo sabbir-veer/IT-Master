@@ -1,0 +1,866 @@
+{
+  "dataset_id": "cb_so_it_22_05_2026",
+  "title": "Combined Bank Senior Officer (IT)-(10225) - 22.05.2026",
+  "topics": {
+    "english": "English Grammar & Vocabulary",
+    "dbms_sql": "Database Management Systems & SQL",
+    "networking": "Computer Networks & IP Addressing",
+    "programming_dsa": "Programming, Data Structures & Logic",
+    "security_ai_it": "Cyber Security, AI & IT Fundamentals"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "english",
+      "question": "What is the meaning of 'French leave'?",
+      "options": [
+        "Leave on holidays",
+        "Spending time in French",
+        "Leave without permission",
+        "Emergency leave"
+      ],
+      "answer": 2,
+      "explanation": "'French leave' means taking leave or leaving without permission.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "english",
+        "idiom"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "english",
+      "question": "Identify the correct passive form of the sentence \"Open the door\".",
+      "options": [
+        "Let the door is opened",
+        "Let the door be opened",
+        "Let the door be open",
+        "The door should be opened"
+      ],
+      "answer": 1,
+      "explanation": "Passive form of 'Open the door' is 'Let the door be opened'.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "english",
+        "voice"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "english",
+      "question": "What is the abstract noun form of 'Hero'?",
+      "options": [
+        "Heroism",
+        "Heroine",
+        "Heroic",
+        "Hero-like"
+      ],
+      "answer": 0,
+      "explanation": "Heroism is the abstract noun form of Hero.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "english",
+        "parts_of_speech"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "english",
+      "question": "What is the antonym of 'Honorary'?",
+      "options": [
+        "Official",
+        "Literary",
+        "Honorable",
+        "Salaried"
+      ],
+      "answer": 3,
+      "explanation": "Honorary means unpaid/voluntary; its antonym is Salaried.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "english",
+        "antonym"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "english",
+      "question": "Choose the correct one.",
+      "options": [
+        "Let he, you and I go their",
+        "Let you, me and him go there",
+        "Let you, him and me go their",
+        "Let I, you and he go there"
+      ],
+      "answer": 1,
+      "explanation": "After 'Let', objective pronouns (you, me, him) are used: 'Let you, me and him go there'.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "english",
+        "grammar"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "english",
+      "question": "He was accused ___ sealing.",
+      "options": [
+        "of",
+        "by",
+        "for",
+        "with"
+      ],
+      "answer": 0,
+      "explanation": "'Accused' is followed by the preposition 'of'.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "english",
+        "preposition"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "dbms_sql",
+      "question": "Which SQL command is used to retrieve data from a database?",
+      "options": [
+        "INSERT",
+        "UPDATE",
+        "SELECT",
+        "DELETE"
+      ],
+      "answer": 2,
+      "explanation": "SELECT retrieves data from database tables.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "sql",
+        "select"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "networking",
+      "question": "Which is a Class A IP Address?",
+      "options": [
+        "10.25.16.5",
+        "172.16.10.1",
+        "192.168.1.10",
+        "224.0.0.5"
+      ],
+      "answer": 0,
+      "explanation": "Class A IPv4 addresses range from 1.0.0.0 to 126.255.255.255; 10.25.16.5 is Class A.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "ip_address"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "security_ai_it",
+      "question": "Which one is not a web browser?",
+      "options": [
+        "Google Chrome",
+        "Mozilla Firefox",
+        "Microsoft Edge",
+        "Microsoft Excel"
+      ],
+      "answer": 3,
+      "explanation": "Microsoft Excel is spreadsheet software, not a web browser.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "it_fundamentals",
+        "browser"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "networking",
+      "question": "Routing is performed at which layer of the OSI model?",
+      "options": [
+        "Physical Layer",
+        "Data Link Layer",
+        "Network Layer",
+        "Transport Layer"
+      ],
+      "answer": 2,
+      "explanation": "The Network Layer (Layer 3) performs IP addressing and routing.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "osi_model"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "networking",
+      "question": "Which is a Private IP Address?",
+      "options": [
+        "8.8.8.8",
+        "172.16.5.10",
+        "200.1.1.1",
+        "150.10.10.5"
+      ],
+      "answer": 1,
+      "explanation": "172.16.0.0 - 172.31.255.255 is the Class B private IPv4 range.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "private_ip"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "dbms_sql",
+      "question": "Which SQL clause is used to filter rows (records) in a query?",
+      "options": [
+        "SELECT",
+        "WHERE",
+        "ORDER BY",
+        "GROUP BY"
+      ],
+      "answer": 1,
+      "explanation": "The WHERE clause filters individual rows matching a condition.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "sql",
+        "where"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "security_ai_it",
+      "question": "What is the purpose of a Firewall?",
+      "options": [
+        "To increase internet speed",
+        "To protect a network from unauthorized access",
+        "To store data permanently",
+        "To create computer programs"
+      ],
+      "answer": 1,
+      "explanation": "A firewall protects a network from unauthorized access by filtering traffic.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "security",
+        "firewall"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "dbms_sql",
+      "question": "Which normal form is used to remove partial dependency?",
+      "options": [
+        "First Normal Form (1NF)",
+        "Second Normal Form (2NF)",
+        "Third Normal Form (3NF)",
+        "Boyce-Codd Normal Form (BCNF)"
+      ],
+      "answer": 1,
+      "explanation": "2NF removes partial dependencies.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "dbms",
+        "2nf"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "dbms_sql",
+      "question": "Which symbol is used as a wildcard in SQL LIKE operator?",
+      "options": [
+        "#",
+        "%",
+        "&",
+        "@"
+      ],
+      "answer": 1,
+      "explanation": "The % wildcard matches zero or more characters in SQL LIKE.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "sql",
+        "like"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "dbms_sql",
+      "question": "Which SQL command is used to give user permission to access a table?",
+      "options": [
+        "GRANT",
+        "REVOKE",
+        "COMMIT",
+        "CREATE"
+      ],
+      "answer": 0,
+      "explanation": "GRANT gives user privileges/permissions on database objects.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "sql",
+        "grant"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "security_ai_it",
+      "question": "What is the best method to protect passwords when storing them in a database?",
+      "options": [
+        "Store passwords as plain text",
+        "Store passwords using encryption only",
+        "Store passwords using salted hashing",
+        "Store passwords in a text file"
+      ],
+      "answer": 2,
+      "explanation": "Salted hashing with a slow hash algorithm is the best practice for storing passwords.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "security",
+        "password"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "security_ai_it",
+      "question": "Which of the following is an example of an Operating System (OS)?",
+      "options": [
+        "Microsoft Word",
+        "Windows",
+        "Google Chrome",
+        "MySQL"
+      ],
+      "answer": 1,
+      "explanation": "Windows is an Operating System.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "os"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "programming_dsa",
+      "question": "What is the output for the following C code segment? int i; if (printf(\"0\")) i = 5; else i = 3; printf(\"%d\", i);",
+      "options": [
+        "3",
+        "5",
+        "03",
+        "05"
+      ],
+      "answer": 3,
+      "explanation": "printf(\"0\") prints '0' and returns 1 (truthy), so i becomes 5 and printf(\"%d\", i) prints '5', giving '05'.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "c_programming",
+        "output"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "networking",
+      "question": "What is Single Center Cable?",
+      "options": [
+        "Single-mode Fiber Optic Cable",
+        "Coaxial Cable",
+        "Twisted Pair Cable",
+        "Multi-mode Fiber Cable"
+      ],
+      "answer": 0,
+      "explanation": "Single-mode Fiber Optic Cable has a very narrow center core allowing a single ray/mode of light.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "fiber"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "programming_dsa",
+      "question": "What is the full form of IDE in programming?",
+      "options": [
+        "Integrated Development Environment",
+        "Internet Development Environment",
+        "Internal Design Engine",
+        "Integrated Data Execution"
+      ],
+      "answer": 0,
+      "explanation": "IDE stands for Integrated Development Environment.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "programming",
+        "ide"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "dbms_sql",
+      "question": "Which one is used to uniquely identify a record in a database table?",
+      "options": [
+        "Foreign Key",
+        "Primary Key",
+        "Candidate Key",
+        "Composite Key"
+      ],
+      "answer": 1,
+      "explanation": "A Primary Key uniquely identifies each record in a table.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "dbms",
+        "primary_key"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "programming_dsa",
+      "question": "Which of the following is a Tautology?",
+      "options": [
+        "P -> ¬P",
+        "P -> P (as printed P->P)",
+        "P v ¬P",
+        "¬P"
+      ],
+      "answer": 2,
+      "explanation": "P v ¬P is always true regardless of the truth value of P.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "discrete_math",
+        "logic"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "programming_dsa",
+      "question": "Which traversal method is used to visit nodes in a tree?",
+      "options": [
+        "Deque",
+        "BFS",
+        "Queue",
+        "Stack"
+      ],
+      "answer": 1,
+      "explanation": "BFS (Breadth-First Search) is a tree/graph traversal method.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "algorithms",
+        "bfs"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "networking",
+      "question": "What is the broadcast address of 192.168.10.1/26?",
+      "options": [
+        "192.168.10.0",
+        "192.168.10.62",
+        "192.168.10.63",
+        "192.168.10.255"
+      ],
+      "answer": 2,
+      "explanation": "/26 block size is 64 (subnet 192.168.10.0 - 192.168.10.63), so broadcast is 192.168.10.63.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "subnetting"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "networking",
+      "question": "Which command is used to test connectivity between devices?",
+      "options": [
+        "ipconfig",
+        "ping",
+        "tracert",
+        "nslookup"
+      ],
+      "answer": 1,
+      "explanation": "ping tests reachability/connectivity to a host on an IP network.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "ping"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "programming_dsa",
+      "question": "What is a Bug?",
+      "options": [
+        "A type of computer hardware",
+        "An error or defect in a software program",
+        "A computer virus only",
+        "A programming language"
+      ],
+      "answer": 1,
+      "explanation": "A software bug is an error or defect in a computer program.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "software_engineering",
+        "bug"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "security_ai_it",
+      "question": "What is Two-Factor Authentication?",
+      "options": [
+        "A security process that requires two different methods of verification",
+        "A method of creating two user accounts",
+        "A technique used to store two copies of data",
+        "A process of using two passwords only"
+      ],
+      "answer": 0,
+      "explanation": "2FA requires two distinct verification factors to authenticate a user.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "security",
+        "2fa"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "networking",
+      "question": "What is the HTTPs Port Number?",
+      "options": [
+        "21",
+        "80",
+        "443",
+        "2"
+      ],
+      "answer": 2,
+      "explanation": "HTTPS uses port 443.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "https"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "networking",
+      "question": "HTTP stands for",
+      "options": [
+        "Hyper Text Transfer Protocol",
+        "HighText Transfer Program",
+        "Hyper Transfer Text Process",
+        "Hyper Tool Transfer Protocol"
+      ],
+      "answer": 0,
+      "explanation": "HTTP stands for Hyper Text Transfer Protocol.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "http"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "networking",
+      "question": "Which is a Layer 2 Device?",
+      "options": [
+        "Router",
+        "Switch",
+        "Gateway",
+        "Repeater"
+      ],
+      "answer": 1,
+      "explanation": "A Switch operates at Layer 2 (Data Link Layer) of the OSI model.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "switch"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "security_ai_it",
+      "question": "What is AI Development?",
+      "options": [
+        "The process of creating systems that can perform tasks requiring human intelligence",
+        "The process of repairing computer hardware",
+        "The process of designing only computer networks",
+        "The process of increasing internet speed"
+      ],
+      "answer": 0,
+      "explanation": "AI development builds systems capable of performing tasks that require human intelligence.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "ai_ml"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "security_ai_it",
+      "question": "What is RAID 10?",
+      "options": [
+        "A combination of RAID 0 and RAID 1 (Striping + Mirroring)",
+        "A combination of RAID 1 and RAID 5",
+        "A single disk storage technology",
+        "A backup software system"
+      ],
+      "answer": 0,
+      "explanation": "RAID 10 (RAID 1+0) combines mirroring (RAID 1) and striping (RAID 0).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "storage",
+        "raid"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "security_ai_it",
+      "question": "What is the Purpose of a Neural Network in AI?",
+      "options": [
+        "To store files permanently in a computer",
+        "To enable machines to learn patterns and make decisions from data",
+        "To increase the speed of computer hardware",
+        "To create computer networks only"
+      ],
+      "answer": 1,
+      "explanation": "Neural networks enable machines to learn patterns and make decisions from data.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "ai_ml",
+        "neural_network"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "networking",
+      "question": "Which Routing Protocol Uses Hop Count as a Metric?",
+      "options": [
+        "OSPF",
+        "RIP",
+        "BGP",
+        "EIGRP"
+      ],
+      "answer": 1,
+      "explanation": "RIP (Routing Information Protocol) uses hop count as its routing metric.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "rip"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "security_ai_it",
+      "question": "In the CIA Triad, what does \"A\" stand for?",
+      "options": [
+        "Authentication",
+        "Availability",
+        "Authorization",
+        "Access Control"
+      ],
+      "answer": 1,
+      "explanation": "CIA Triad stands for Confidentiality, Integrity, Availability.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "security",
+        "cia_triad"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "networking",
+      "question": "What is DHCP?",
+      "options": [
+        "Dynamic Host Configuration Protocol",
+        "Data Host Control Protocol",
+        "Digital Hypertext Configuration Protocol",
+        "Dynamic Hardware Communication Protocol"
+      ],
+      "answer": 0,
+      "explanation": "DHCP stands for Dynamic Host Configuration Protocol.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "dhcp"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "programming_dsa",
+      "question": "Convert: 15_10 = (?)_2",
+      "options": [
+        "1010",
+        "1111",
+        "1101",
+        "1001"
+      ],
+      "answer": 1,
+      "explanation": "15 in binary is 1111.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "number_system",
+        "binary"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "programming_dsa",
+      "question": "Calculate: 1010_2 - 10_2 = (?)_2",
+      "options": [
+        "1110_2",
+        "1000_2",
+        "0110_2",
+        "1010_2"
+      ],
+      "answer": 1,
+      "explanation": "10 - 2 = 8, which is 1000_2.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "number_system",
+        "binary"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "security_ai_it",
+      "question": "What is Demand Money?",
+      "options": [
+        "Money kept only for investment purposes",
+        "Money that people want to hold for transactions and daily needs",
+        "Money stored in a bank for a fixed period",
+        "Money used only for international trade"
+      ],
+      "answer": 1,
+      "explanation": "Demand for money is the desire to hold financial assets as cash/bank deposits for transactions.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "economics",
+        "banking"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "networking",
+      "question": "What is a 404 Error?",
+      "options": [
+        "Server is not found",
+        "Requested web page or resource is not found on the server",
+        "Internet connection is disconnected",
+        "A security attack on a website"
+      ],
+      "answer": 1,
+      "explanation": "HTTP 404 Not Found means the requested resource could not be found on the server.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "web",
+        "http_status"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "security_ai_it",
+      "question": "A computer operator in an organization has accidentally deleted an important document. How can the document be recovered?",
+      "options": [
+        "By formatting the hard disk",
+        "By restoring from the Recycle Bin or backup copy",
+        "By installing a new operating system",
+        "By deleting temporary files"
+      ],
+      "answer": 1,
+      "explanation": "Deleted files can be restored from the Recycle Bin or a backup copy.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "it_fundamentals",
+        "recovery"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "security_ai_it",
+      "question": "What are computer crimes that are organized around the Internet called?",
+      "options": [
+        "Cyber Crimes",
+        "Computer Hardware Crimes",
+        "Software Errors",
+        "Network Maintenance"
+      ],
+      "answer": 0,
+      "explanation": "Crimes committed via the Internet/computers are called Cyber Crimes.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "security",
+        "cyber_crime"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "programming_dsa",
+      "question": "Which statement always executes at least one block?",
+      "options": [
+        "if",
+        "switch",
+        "if-else",
+        "none"
+      ],
+      "answer": 2,
+      "explanation": "An if-else statement always executes either the if block or the else block.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "programming",
+        "control_flow"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "programming_dsa",
+      "question": "Which command is used for a single-line comment in Java?",
+      "options": [
+        "/ Comment */",
+        "// Comment",
+        "<!-- Comment -->",
+        "# Comment"
+      ],
+      "answer": 1,
+      "explanation": "In Java, single-line comments start with //.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "java",
+        "syntax"
+      ]
+    }
+  ]
+}

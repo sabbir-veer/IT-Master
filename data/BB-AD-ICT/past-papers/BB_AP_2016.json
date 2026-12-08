@@ -1,0 +1,346 @@
+{
+  "dataset_id": "bb_ap_2016_preliminary_mcq",
+  "title": "Bangladesh Bank Assistant Programmer Preliminary Exam - 2016",
+  "topics": {
+    "data_structures_algorithms": "Data Structures & Algorithms",
+    "web_programming": "HTML, JavaScript & PHP",
+    "database_networking": "Database Normalization & Computer Networks",
+    "c_programming": "C Programming & Language Fundamentals",
+    "general_knowledge": "Bangladesh Affairs & General Knowledge"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "data_structures_algorithms",
+      "question": "Which is correct for stack?",
+      "options": [
+        "FIFO",
+        "LIFO",
+        "Both",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "A stack is a linear data structure that follows the LIFO (Last In First Out) principle—the last element added is the first one to be removed.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "data_structures",
+        "stack",
+        "lifo"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "general_knowledge",
+      "question": "Pundranagar is the previous name of......",
+      "options": [
+        "Comilla",
+        "Barishal",
+        "Bogura",
+        "Dhaka"
+      ],
+      "answer": 2,
+      "explanation": "Pundranagar is the previous name of Mahasthangarh, the oldest known ancient city in Bangladesh, located in Bogura.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "general_knowledge",
+        "bangladesh_history",
+        "pundranagar"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "web_programming",
+      "question": "Which is correct?",
+      "options": [
+        "<body color = 'yellow'>",
+        "<body bgcolor = 'yellow'>",
+        "<body background>yellow</body>",
+        "<body background = 'yellow'>"
+      ],
+      "answer": 1,
+      "explanation": "<body bgcolor = 'yellow'> sets the background color of a webpage to yellow using the legacy HTML bgcolor attribute.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "html",
+        "web_programming",
+        "bgcolor"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "web_programming",
+      "question": "Which is correct to open new window/tab of browser?",
+      "options": [
+        "<a href = \"http://www.example.com\" target = \"_blank\">new window/tab</a>",
+        "<a href = \"http://www.example.com\" target = \"blank\">new window/tab</a>",
+        "<a href = \"http://www.example.com\" target = \"new window\">new window</a>",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Using target=\"_blank\" inside an HTML <a> tag opens the linked document in a new browser tab or window.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "html",
+        "anchor_tag",
+        "target_blank"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "web_programming",
+      "question": "Which is the correct variable declaration in JavaScript?",
+      "options": [
+        "var a = {'a','b','c'};",
+        "var a = {'a' 'b' 'c'}",
+        "var a = {\"a\" \"b\" \"c\"}",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Option a is marked as the correct answer in the exam key.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "javascript",
+        "variable_declaration"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "web_programming",
+      "question": "Which is correct for calculating sum in PHP?",
+      "options": [
+        "$add = $add +1",
+        "$add = $add + $add +1",
+        "$add = $add + $add",
+        "$add .= +1"
+      ],
+      "answer": 3,
+      "explanation": "Option d is marked as the correct answer in the exam key.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AP_2016",
+        "php",
+        "operators"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "web_programming",
+      "question": "Which is used for adding two or more string in PHP?",
+      "options": [
+        "+",
+        "*",
+        ".",
+        "|"
+      ],
+      "answer": 2,
+      "explanation": "In PHP, the dot operator (.) is the string concatenation operator used to join two or more strings.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "php",
+        "string_concatenation"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "data_structures_algorithms",
+      "question": "Which is the slowest algorithm?",
+      "options": [
+        "Bubble Sort",
+        "Quicksort",
+        "Heap sort",
+        "None"
+      ],
+      "answer": 0,
+      "explanation": "Bubble Sort has O(n^2) average and worst-case time complexity, making it slower than Quicksort and Heap sort, which run in O(n log n) average time.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "algorithms",
+        "sorting",
+        "time_complexity"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "data_structures_algorithms",
+      "question": "Find the correct arranged data after stack operation push(1) , push(2) , pop, push(1) , push(2) , pop, pop, pop, push(2)",
+      "options": [
+        "2 2 1 1 2",
+        "2 2 1 2 1",
+        "2 2 2 2 1",
+        "2 2 1 2"
+      ],
+      "answer": 0,
+      "explanation": "Tracing the operations: push(1), push(2), pop -> 2; push(1), push(2), pop -> 2, pop -> 1, pop -> 1; push(2) -> 2, yielding the sequence 2, 2, 1, 1, 2.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AP_2016",
+        "data_structures",
+        "stack",
+        "push_pop"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "data_structures_algorithms",
+      "question": "Stack operations are --",
+      "options": [
+        "delete, insertion",
+        "insertion, delete",
+        "push,pop",
+        "pop, push"
+      ],
+      "answer": 2,
+      "explanation": "The standard operations on a stack are push (to insert an element) and pop (to remove an element).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "data_structures",
+        "stack"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "database_networking",
+      "question": "Whole network will break if node is defect in which network topology?",
+      "options": [
+        "Star",
+        "Bus",
+        "Mesh",
+        "Hybrid"
+      ],
+      "answer": 0,
+      "explanation": "In a Star topology, all devices connect to a central node/hub; if the central node fails, the entire network goes down.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "networking",
+        "topology",
+        "star_topology"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "c_programming",
+      "question": "Which is the keywords of structured programming?",
+      "options": [
+        "Keywords",
+        "const",
+        "volatile",
+        "Above all"
+      ],
+      "answer": 0,
+      "explanation": "Option a (Keywords) is marked as the correct answer in the exam key.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "structured_programming",
+        "keywords"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "database_networking",
+      "question": "Repeated data exist at--",
+      "options": [
+        "unnormalized",
+        "1NF",
+        "2NF",
+        "3NF"
+      ],
+      "answer": 0,
+      "explanation": "Unnormalized tables contain repeated/redundant data; normalization organizes data into normal forms (1NF, 2NF, 3NF) to reduce redundancy.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "dbms",
+        "normalization",
+        "redundancy"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "database_networking",
+      "question": "Server machine is connected to--",
+      "options": [
+        "network",
+        "client",
+        "supercomputer",
+        "Host"
+      ],
+      "answer": 1,
+      "explanation": "In a client-server model, a server machine is connected to client machines to provide services.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "networking",
+        "client_server"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "data_structures_algorithms",
+      "question": "Which is not linear?",
+      "options": [
+        "linked list",
+        "array",
+        "graph",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Linked lists and arrays are linear data structures, whereas a graph is a non-linear data structure.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "data_structures",
+        "graph",
+        "non_linear"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "c_programming",
+      "question": "The value 9.87 to 10 when use?",
+      "options": [
+        "floor ()",
+        "ceil()",
+        "both",
+        "None"
+      ],
+      "answer": 1,
+      "explanation": "The ceil() function rounds a floating-point value up to the nearest integer (so 9.87 rounds up to 10).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "c_programming",
+        "math_functions",
+        "ceil"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "database_networking",
+      "question": "Which is not work of Data link layer?",
+      "options": [
+        "error control",
+        "adding MAC address",
+        "cabling",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Cabling belongs to the Physical layer (Layer 1), whereas error control and adding MAC addresses are responsibilities of the Data Link layer (Layer 2).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AP_2016",
+        "osi_model",
+        "data_link_layer"
+      ]
+    }
+  ]
+}

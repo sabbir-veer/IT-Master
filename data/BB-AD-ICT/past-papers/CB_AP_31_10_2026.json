@@ -1,0 +1,1940 @@
+{
+  "dataset_id": "cb_ap_31_10_2026",
+  "title": "Combined Bank Assistant Programmer (25106) - 31.10.2026",
+  "topics": {
+    "os_architecture": "Operating Systems & Computer Architecture",
+    "networking_web": "Computer Networks & Web Technologies",
+    "dsa_programming": "Data Structures, Algorithms & Programming",
+    "dbms_se": "Database Management Systems & Software Engineering",
+    "math_gk": "Quantitative Aptitude & General Knowledge"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "os_architecture",
+      "question": "Which page replacement algorithm can exhibit Belady's anomaly?",
+      "options": [
+        "LRU",
+        "Optimal",
+        "FIFO",
+        "LFU"
+      ],
+      "answer": 2,
+      "explanation": "FIFO can suffer from Belady's anomaly, where increasing the number of page frames can increase page faults.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "page_replacement",
+        "fifo"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "os_architecture",
+      "question": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+      "options": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "Circular wait",
+        "Preemption is allowed"
+      ],
+      "answer": 3,
+      "explanation": "The four necessary conditions for deadlock are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "deadlock"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "os_architecture",
+      "question": "A computer system uses a 32-bit virtual address and a page size 4 KB. How many bits are required for the page offset?",
+      "options": [
+        "10 bits",
+        "12 bits",
+        "16 bits",
+        "20 bits"
+      ],
+      "answer": 1,
+      "explanation": "Page offset bits = log2(4 KB) = log2(4096) = 12 bits.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "paging",
+        "memory"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "os_architecture",
+      "question": "Which CPU scheduling algorithm may cause starvation of low-priority processes?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Round Robin",
+        "Shortest Remaining Time First with aging",
+        "Priority Scheduling"
+      ],
+      "answer": 3,
+      "explanation": "Priority Scheduling can starve low-priority processes if high-priority processes continually arrive.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "cpu_scheduling"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "os_architecture",
+      "question": "Which cache mapping technique allows a main-memory block to be placed in any cache line?",
+      "options": [
+        "Direct mapping",
+        "Set-associative mapping",
+        "Fully associative map",
+        "Fixed mapping"
+      ],
+      "answer": 2,
+      "explanation": "In fully associative mapping, any block of main memory can be placed in any available cache line.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "architecture",
+        "cache_mapping"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "os_architecture",
+      "question": "Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?",
+      "options": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "answer": 2,
+      "explanation": "RAID 5 uses block-level striping with distributed parity and tolerates a single disk failure.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "storage",
+        "raid"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "os_architecture",
+      "question": "What is the decimal equivalent of the 8-bit two's complement number 11111101?",
+      "options": [
+        "-5",
+        "-3",
+        "3",
+        "-2"
+      ],
+      "answer": 1,
+      "explanation": "Inverting bits gives 00000010, adding 1 gives 00000011 (3), so the signed value is -3.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "number_system",
+        "twos_complement"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "networking_web",
+      "question": "Which OSI layer is responsible for routing packets between networks?",
+      "options": [
+        "Physical layer",
+        "Data Link layer",
+        "Network layer",
+        "Presentation layer"
+      ],
+      "answer": 2,
+      "explanation": "The Network layer (Layer 3) handles logical addressing and routing packets between different networks.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "osi_model"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "networking_web",
+      "question": "Which protocol is commonly used to send email between mail servers?",
+      "options": [
+        "SMTP",
+        "FTP",
+        "SNMP",
+        "DHCP"
+      ],
+      "answer": 0,
+      "explanation": "SMTP (Simple Mail Transfer Protocol) is used to send emails between mail servers.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "smtp"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "networking_web",
+      "question": "What is the default port number for HTTPS?",
+      "options": [
+        "21",
+        "25",
+        "80",
+        "443"
+      ],
+      "answer": 3,
+      "explanation": "HTTPS uses TCP port 443 by default.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "ports",
+        "https"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "networking_web",
+      "question": "Which device primarily forwards packets between different IP networks?",
+      "options": [
+        "Hub",
+        "Router",
+        "SNMP",
+        "DHCP"
+      ],
+      "answer": 1,
+      "explanation": "A router forwards packets between different IP networks using IP addresses and routing tables.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "router"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "networking_web",
+      "question": "Which HTML tag is used to create a hyperlink?",
+      "options": [
+        "<link>",
+        "<a>",
+        "<href>",
+        "<url>"
+      ],
+      "answer": 1,
+      "explanation": "The HTML anchor tag <a> is used to create hyperlinks.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "web",
+        "html"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "networking_web",
+      "question": "Which HTTP method is commonly used to retrieve a resource from a server?",
+      "options": [
+        "GET",
+        "POST",
+        "DELETE",
+        "PATCH"
+      ],
+      "answer": 0,
+      "explanation": "The HTTP GET method retrieves data/resources from a server.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "web",
+        "http"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "dbms_se",
+      "question": "In the Software Development Life Cycle (SDLC), which phase primarily identifies user needs and system requirements?",
+      "options": [
+        "Requirements analysis",
+        "Coding",
+        "Deployment",
+        "Maintenance"
+      ],
+      "answer": 0,
+      "explanation": "Requirements analysis gathers and defines user needs and system requirements.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sdlc",
+        "software_engineering"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "dsa_programming",
+      "question": "Which data structure is most suitable for representing a hierarchical file system?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Tree",
+        "Hash table"
+      ],
+      "answer": 2,
+      "explanation": "A Tree represents parent-child relationships naturally, making it ideal for hierarchical file systems.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "data_structures",
+        "tree"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "os_architecture",
+      "question": "The decimal value of binary 10110110 is:",
+      "options": [
+        "172",
+        "180",
+        "182",
+        "190"
+      ],
+      "answer": 2,
+      "explanation": "10110110_2 = 128 + 32 + 16 + 4 + 2 = 182.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "number_system",
+        "binary"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "os_architecture",
+      "question": "Which of the following is the fastest storage location?",
+      "options": [
+        "L2 cache",
+        "CPU register",
+        "RAM",
+        "Hard disk"
+      ],
+      "answer": 1,
+      "explanation": "CPU registers are built inside the CPU core and provide the fastest access speed.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "architecture",
+        "memory_hierarchy"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "os_architecture",
+      "question": "The expression A + A' B simplifies to:",
+      "options": [
+        "A",
+        "A'B",
+        "AB",
+        "A + B"
+      ],
+      "answer": 3,
+      "explanation": "A + A'B = (A + A')(A + B) = 1(A + B) = A + B.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "digital_logic",
+        "boolean_algebra"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "dsa_programming",
+      "question": "What is the final value of x? x = 0; for (i=1; i<=5; i++) { if (i % 2 == 0) continue; x = x + 1; }",
+      "options": [
+        "15",
+        "9",
+        "6",
+        "12",
+        "None of these (3)"
+      ],
+      "answer": 4,
+      "explanation": "The loop increments x by 1 only for odd values i = 1, 3, 5, so the final value of x is 3 (printed as Ans: None in the source; note that if it were x = x + i, it would be 1 + 3 + 5 = 9).",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "c_programming",
+        "loops"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "dsa_programming",
+      "question": "Given: int a[] = { 10, 20, 30, 40 }; int *p = a; p++; *p = *p + 5; What is a[0] + a[1]?",
+      "options": [
+        "35",
+        "30",
+        "25",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "p points to a[1], so a[1] becomes 20 + 5 = 25. Thus a[0] + a[1] = 10 + 25 = 35.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "c_programming",
+        "pointers"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "dsa_programming",
+      "question": "How many values does f(3) print? void f(int n) { if (n>0) { f(n-1); print n; f(n-1); } }",
+      "options": [
+        "3",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Using T(n) = 2T(n-1) + 1 with T(0) = 0: T(1)=1, T(2)=3, T(3)=7.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "recursion",
+        "algorithms"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "dsa_programming",
+      "question": "Keys 8, 3, 10, 1, 6, 14 are inserted in this order into an initially empty BST. The preorder traversal is:",
+      "options": [
+        "1, 3, 6, 8, 10, 14",
+        "8, 3, 1, 6, 10, 14",
+        "1, 6, 3, 14, 10, 8",
+        "8, 3, 10, 1, 6, 14"
+      ],
+      "answer": 1,
+      "explanation": "Preorder traversal visits Root -> Left -> Right, yielding 8, 3, 1, 6, 10, 14.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "bst",
+        "tree_traversal"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "dsa_programming",
+      "question": "For coin denominations (1, 3, 4) and a target of 6, which statement is correct?",
+      "options": [
+        "The greedy method and the optimal solution both use 2 coins",
+        "The greedy method uses 3 coins, but the optimal solution uses 2 coins",
+        "The greedy method uses 2 coins, but the optimal solution uses 3 coins",
+        "The greedy method and the optimal solution both use 3 coins"
+      ],
+      "answer": 1,
+      "explanation": "Greedy chooses 4 + 1 + 1 (3 coins), whereas optimal chooses 3 + 3 (2 coins).",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "greedy",
+        "dp"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "dsa_programming",
+      "question": "A tree has exactly three vertices of degree 3, and every other vertex is a leaf (degree 1). The total number of vertices is:",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Sum of degrees = 2(n - 1). With 3 vertices of degree 3 and x leaves: 9 + x = 2(3 + x - 1) => x = 5, so n = 3 + 5 = 8.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "graph_theory",
+        "tree"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "dbms_se",
+      "question": "A column that refers to the primary key of another table is called a-",
+      "options": [
+        "Candidate key",
+        "Foreign key",
+        "Super key",
+        "Composite key"
+      ],
+      "answer": 1,
+      "explanation": "A foreign key references the primary key of another table to link records.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "foreign_key"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "dbms_se",
+      "question": "A bank transfer crashes after debiting one account but before crediting the other; the system rolls back the debit. Which ACID property ensures this?",
+      "options": [
+        "Isolation",
+        "Consistency",
+        "Durability",
+        "Atomicity"
+      ],
+      "answer": 3,
+      "explanation": "Atomicity ensures a transaction executes completely or not at all (all-or-nothing).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "acid",
+        "atomicity"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "os_architecture",
+      "question": "Which of the following is private to each thread within a process?",
+      "options": [
+        "Heap",
+        "Global variables",
+        "Code segment",
+        "Stack"
+      ],
+      "answer": 3,
+      "explanation": "Each thread maintains its own private stack, while heap, global variables, and code are shared.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "threads"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "os_architecture",
+      "question": "Processes P1, P2 and P3 arrive at time 0 with burst times 6, 8, and 3 ms and run in FCFS order. The average waiting time is:",
+      "options": [
+        "14/3 ms",
+        "23/3 ms",
+        "17/3 ms",
+        "20/3 ms"
+      ],
+      "answer": 3,
+      "explanation": "Waiting times are P1=0, P2=6, P3=14. Average = (0 + 6 + 14) / 3 = 20/3 ms.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "fcfs",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "os_architecture",
+      "question": "Requiring a process to request all its resources before execution begins prevents which deadlock condition?",
+      "options": [
+        "Mutual Exclusion",
+        "No preemption",
+        "Hold and wait",
+        "Circular wait"
+      ],
+      "answer": 2,
+      "explanation": "Requesting all required resources at once before execution begins prevents the Hold and Wait condition.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "deadlock",
+        "hold_and_wait"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "networking_web",
+      "question": "Which protocol resolves domain names to IP addresses?",
+      "options": [
+        "DHCP",
+        "DNS",
+        "ARP",
+        "NAT"
+      ],
+      "answer": 1,
+      "explanation": "DNS (Domain Name System) translates human-readable domain names into IP addresses.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "dns"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "networking_web",
+      "question": "How many usable host addresses are there in a /26 IPv4 subnet?",
+      "options": [
+        "30",
+        "64",
+        "126",
+        "62"
+      ],
+      "answer": 3,
+      "explanation": "A /26 IPv4 subnet has 32 - 26 = 6 host bits, giving 2^6 - 2 = 62 usable host addresses.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "subnetting",
+        "cidr"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "networking_web",
+      "question": "The most effective primary defense against SQL injection is:",
+      "options": [
+        "Parameterized queries",
+        "Longer passwords",
+        "Longer session timeouts",
+        "Disabling cookies"
+      ],
+      "answer": 0,
+      "explanation": "Parameterized queries (prepared statements) prevent user input from being interpreted as executable SQL code.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "security",
+        "sql_injection"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "networking_web",
+      "question": "The network address of host 172.16.45.200/20 is —",
+      "options": [
+        "172.16.40.0",
+        "172.16.32.0",
+        "172.16.45.0",
+        "172.16.0.0"
+      ],
+      "answer": 1,
+      "explanation": "With a /20 mask (255.255.240.0), the block size in the third octet is 16 (ranges 0-15, 16-31, 32-47). Since 45 falls in 32-47, the network address is 172.16.32.0.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "subnetting",
+        "network_address"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "dbms_se",
+      "question": "In Scrum, a fixed-length iteration that produces a potentially shippable increment is called a:",
+      "options": [
+        "Backlog",
+        "Sprint",
+        "Epic",
+        "Burndown"
+      ],
+      "answer": 1,
+      "explanation": "In Scrum, a Sprint is a fixed-length development cycle (usually 1-4 weeks) that produces a potentially shippable product increment.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "scrum",
+        "sprint"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "dbms_se",
+      "question": "Testing performed to decide whether a system meets the customer's requirements and can be accepted is:",
+      "options": [
+        "Unit testing",
+        "Integration testing",
+        "Acceptance testing",
+        "Regression testing"
+      ],
+      "answer": 2,
+      "explanation": "Acceptance Testing verifies customer requirements and determines whether the software system meets business needs and is ready for acceptance.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "testing",
+        "acceptance_testing"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "dbms_se",
+      "question": "A control-flow graph (one connected component) has 14 edges and 11 nodes. Its cyclomatic complexity is:",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Cyclomatic Complexity V(G) = E - N + 2P = 14 - 11 + 2(1) = 5.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "cyclomatic_complexity"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "dbms_se",
+      "question": "Which architecture decomposes an application into small, independently deployable services?",
+      "options": [
+        "Microservices",
+        "Monolithic",
+        "Layered",
+        "Peer-to-peer"
+      ],
+      "answer": 0,
+      "explanation": "Microservices architecture decomposes an application into small, independently deployable services.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "microservices"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "dbms_se",
+      "question": "A distributed store keeps serving requests on both sides of a network partition. According to the CAP theorem, which property is sacrificed?",
+      "options": [
+        "Partition tolerance",
+        "Availability",
+        "Latency",
+        "Consistency"
+      ],
+      "answer": 3,
+      "explanation": "During a network partition (P), choosing to continue serving requests on both sides prioritizes Availability (A) over Consistency (C), so Consistency is sacrificed.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "distributed_systems",
+        "cap_theorem"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "dbms_se",
+      "question": "A well-modularized design typically shows:",
+      "options": [
+        "High cohesion and low coupling",
+        "Low cohesion and high coupling",
+        "High cohesion and high coupling",
+        "Low cohesion and low coupling"
+      ],
+      "answer": 0,
+      "explanation": "High cohesion (each module focuses on a single responsibility) and low coupling (minimal dependencies between modules) make software easier to maintain and reuse.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "cohesion_coupling"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "dbms_se",
+      "question": "\"A class should have only one reason to change\" describes:",
+      "options": [
+        "Single Responsibility Principle",
+        "Open/Closed Principle",
+        "Liskov Substitution Principle",
+        "Interface Segregation Principle"
+      ],
+      "answer": 0,
+      "explanation": "The Single Responsibility Principle (SRP) in SOLID states that a class should have only one reason to change.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "solid",
+        "srp"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "dsa_programming",
+      "question": "Which pattern ensures a class has only one instance with a global access point?",
+      "options": [
+        "Factory Method",
+        "Builder",
+        "Singleton",
+        "Decorator"
+      ],
+      "answer": 2,
+      "explanation": "The Singleton design pattern ensures a class has only one instance and provides a global point of access to it.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "design_patterns",
+        "singleton"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "dbms_se",
+      "question": "Each time a new discount type is added, developers edit an existing if-else chain in Pricing Service. Which principle is mainly violated?",
+      "options": [
+        "Liskov Substitution",
+        "Interface Segregation",
+        "DRY",
+        "Open/Closed"
+      ],
+      "answer": 3,
+      "explanation": "The Open/Closed Principle (OCP) states that software entities should be open for extension but closed for modification.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "solid",
+        "ocp"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "networking_web",
+      "question": "A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:",
+      "options": [
+        "200",
+        "201",
+        "301",
+        "401"
+      ],
+      "answer": 1,
+      "explanation": "HTTP 201 Created indicates that a request has succeeded and led to the creation of a new resource.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "web",
+        "rest_api",
+        "http_status"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "networking_web",
+      "question": "A logged-in user with a \"viewer\" role receives HTTP 403 on an admin page. Which concept denied access?",
+      "options": [
+        "Authentication",
+        "Encryption",
+        "Hashing",
+        "Authorization"
+      ],
+      "answer": 3,
+      "explanation": "The user is already authenticated, but lacks permission for the admin resource; HTTP 403 Forbidden reflects an Authorization failure.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "security",
+        "authorization",
+        "http_403"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "networking_web",
+      "question": "Renting virtual machines, storage, and networks while managing the OS and applications yourself is:",
+      "options": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "DBaaS"
+      ],
+      "answer": 2,
+      "explanation": "In Infrastructure as a Service (IaaS), the provider supplies virtualized compute, storage, and networking, while the user manages the OS and applications.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "cloud",
+        "iaas"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "dsa_programming",
+      "question": "In an LLM, a token is:",
+      "options": [
+        "A password for API access",
+        "A unit of text the model processes",
+        "A neural network layer",
+        "A GPU instruction"
+      ],
+      "answer": 1,
+      "explanation": "In Large Language Models (LLMs), a token is a small unit of text (such as a word or subword) processed by the model.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "ai",
+        "llm",
+        "token"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "dsa_programming",
+      "question": "Supervised learning means training a model on:",
+      "options": [
+        "Unlabelled data to find clusters",
+        "Rewards only, with no examples",
+        "Labelled input-output examples",
+        "Data with no target at all"
+      ],
+      "answer": 2,
+      "explanation": "Supervised learning trains models using labelled datasets containing both inputs and their corresponding target outputs.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "ai",
+        "machine_learning",
+        "supervised_learning"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "networking_web",
+      "question": "In the Model Context Protocol, the component that exposes tools, resources, and prompts to an AI application is the:",
+      "options": [
+        "MCP server",
+        "Vector database",
+        "Tokenizer",
+        "Reranker"
+      ],
+      "answer": 0,
+      "explanation": "In the Model Context Protocol (MCP), the MCP Server exposes tools, resources, and prompts to an AI application (MCP Client).",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "ai",
+        "mcp"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "math_gk",
+      "question": "The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is:",
+      "options": [
+        "8/9",
+        "2/3",
+        "1/3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Dot product = 1*2 + 2*1 + 2*2 = 8. Magnitude of each vector = sqrt(1^2 + 2^2 + 2^2) = 3. Cosine similarity = 8 / (3 * 3) = 8/9.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "ai",
+        "cosine_similarity"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "dsa_programming",
+      "question": "Which of the following is a valid C variable name?",
+      "options": [
+        "2 value",
+        "total_marks",
+        "float",
+        "total-marks"
+      ],
+      "answer": 1,
+      "explanation": "total_marks is valid in C; variable names cannot start with a digit, contain spaces or hyphens, or be reserved keywords like float.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "c_programming",
+        "identifiers"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "dsa_programming",
+      "question": "What data structure would you most likely see in non-recursive implementation of a recursive algorithm?",
+      "options": [
+        "Stack",
+        "Linked List",
+        "Tree",
+        "Queue"
+      ],
+      "answer": 0,
+      "explanation": "A Stack simulates the call stack used by recursion, making it the standard structure for iterative implementations of recursive algorithms.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dsa",
+        "stack",
+        "recursion"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "dsa_programming",
+      "question": "Which data structure follows the LIFO principle?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Linked list",
+        "Tree"
+      ],
+      "answer": 1,
+      "explanation": "A Stack follows the Last-In, First-Out (LIFO) principle (note: the source prints 'Ans: a' as a typo, whereas Queue is FIFO).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dsa",
+        "stack",
+        "lifo"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "dsa_programming",
+      "question": "Which of the following is NOT an object-oriented programming principle?",
+      "options": [
+        "Encapsulation",
+        "Inheritance generally",
+        "Polymorphism",
+        "Compilation"
+      ],
+      "answer": 3,
+      "explanation": "The four core OOP principles are Encapsulation, Inheritance, Polymorphism, and Abstraction; Compilation is a translation process.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "oop",
+        "programming"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "dsa_programming",
+      "question": "Which sorting algorithm has an average time complexity of O(nlog n)?",
+      "options": [
+        "Bubble sort",
+        "Selection sort",
+        "Merge sort",
+        "Linear search"
+      ],
+      "answer": 2,
+      "explanation": "Merge sort has an average (and worst-case) time complexity of O(n log n).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "sorting",
+        "merge_sort"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "dsa_programming",
+      "question": "Which C function releases dynamically allocated memory?",
+      "options": [
+        "malloc()",
+        "calloc()",
+        "realloc()",
+        "free()"
+      ],
+      "answer": 3,
+      "explanation": "free() deallocates dynamically allocated memory in C.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "c_programming",
+        "memory"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "dsa_programming",
+      "question": "Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?",
+      "options": [
+        "Encapsulation",
+        "Method overriding",
+        "Method overloading",
+        "Data abstraction"
+      ],
+      "answer": 1,
+      "explanation": "Method overriding allows a subclass to redefine a method already defined in its superclass.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "oop",
+        "overriding"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "dsa_programming",
+      "question": "Consider a sorted array containing 1024 elements. Approximately how many comparisons are required in the worst case for binary search?",
+      "options": [
+        "10",
+        "32",
+        "512",
+        "1024"
+      ],
+      "answer": 0,
+      "explanation": "Binary search requires at most log2(1024) = 10 comparisons.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "binary_search"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "dsa_programming",
+      "question": "Which algorithm is most suitable for finding the shortest path between two vertices in an unweighted graph?",
+      "options": [
+        "Prim's algorithm",
+        "Depth-First Search (DFS)",
+        "Breadth-First Search (BFS)",
+        "Kruskal's algorithm"
+      ],
+      "answer": 2,
+      "explanation": "BFS explores vertices level by level, guaranteeing the shortest path in an unweighted graph.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "bfs"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "dbms_se",
+      "question": "Two transactions execute concurrently. One transaction updates an account balance, while another reads the balance before the first transaction commits. Which anomaly may occur if the second transaction reads the uncommitted value?",
+      "options": [
+        "Lost update",
+        "Dirty read",
+        "Phantom read",
+        "Deadlock"
+      ],
+      "answer": 1,
+      "explanation": "A Dirty Read occurs when a transaction reads data modified by another uncommitted transaction.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "concurrency",
+        "dirty_read"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "dsa_programming",
+      "question": "Which data structure is commonly used in Breadth-First Search (BFS)?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Heap",
+        "Hash table"
+      ],
+      "answer": 1,
+      "explanation": "BFS uses a Queue to track vertices to visit in FIFO order.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "data_structures",
+        "bfs",
+        "queue"
+      ]
+    },
+    {
+      "id": "Q061",
+      "topic": "dsa_programming",
+      "question": "Which data structure is most suitable for implementing a priority queue efficiently?",
+      "options": [
+        "Heap",
+        "Stack",
+        "Ordinary array only",
+        "Linked list only"
+      ],
+      "answer": 0,
+      "explanation": "A binary heap supports O(log n) insertion and extraction of the highest-priority element.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "data_structures",
+        "heap",
+        "priority_queue"
+      ]
+    },
+    {
+      "id": "Q062",
+      "topic": "dsa_programming",
+      "question": "Which algorithm finds the shortest paths from a single source in a graph with non-negative edge weights?",
+      "options": [
+        "Prim's algorithm",
+        "Kruskal's algorithm",
+        "Dijkstra's algorithm",
+        "Binary search"
+      ],
+      "answer": 2,
+      "explanation": "Dijkstra's algorithm computes single-source shortest paths for graphs with non-negative edge weights.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "dijkstra"
+      ]
+    },
+    {
+      "id": "Q063",
+      "topic": "dsa_programming",
+      "question": "What is the maximum number of edges in a simple undirected graph with n vertices?",
+      "options": [
+        "n^2",
+        "n(n - 1) / 2",
+        "n(n + 1) / 2",
+        "2n"
+      ],
+      "answer": 1,
+      "explanation": "A complete simple undirected graph on n vertices has n(n - 1)/2 edges.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "graph_theory"
+      ]
+    },
+    {
+      "id": "Q064",
+      "topic": "dsa_programming",
+      "question": "Which algorithmic technique is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer?",
+      "options": [
+        "Greedy selection by value-to-weight ratio",
+        "Dynamic programming",
+        "Depth-first search without pruning",
+        "Binary search"
+      ],
+      "answer": 1,
+      "explanation": "Dynamic programming solves the 0/1 Knapsack problem optimally in pseudo-polynomial time.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "dynamic_programming",
+        "knapsack"
+      ]
+    },
+    {
+      "id": "Q065",
+      "topic": "dsa_programming",
+      "question": "Which algorithm is commonly used to find strongly connected components in a directed graph?",
+      "options": [
+        "Prim's algorithm",
+        "Kruskal's algorithm",
+        "Tarjan's algorithm",
+        "A* search"
+      ],
+      "answer": 2,
+      "explanation": "Tarjan's algorithm finds Strongly Connected Components (SCCs) in a directed graph in linear time.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "tarjan",
+        "scc"
+      ]
+    },
+    {
+      "id": "Q066",
+      "topic": "dbms_se",
+      "question": "Which SQL command retrieves data from a database?",
+      "options": [
+        "UPDATE",
+        "DELETE",
+        "SELECT",
+        "INSERT"
+      ],
+      "answer": 2,
+      "explanation": "SELECT retrieves rows from database tables.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "select"
+      ]
+    },
+    {
+      "id": "Q067",
+      "topic": "dbms_se",
+      "question": "Which SQL clause filters grouped results based on an aggregate condition?",
+      "options": [
+        "WHERE",
+        "ORDER BY",
+        "HAVING",
+        "DISTINCT"
+      ],
+      "answer": 2,
+      "explanation": "HAVING filters grouped rows after GROUP BY based on aggregate conditions.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "having"
+      ]
+    },
+    {
+      "id": "Q068",
+      "topic": "dbms_se",
+      "question": "Which SQL statement removes all rows from a table while retaining the table structure?",
+      "options": [
+        "DROP TABLE",
+        "TRUNCATE TABLE",
+        "ALTER TABLE",
+        "CREATE TABLE"
+      ],
+      "answer": 1,
+      "explanation": "TRUNCATE TABLE removes all rows from a table while keeping the table schema intact.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "truncate"
+      ]
+    },
+    {
+      "id": "Q069",
+      "topic": "dbms_se",
+      "question": "Which normal form primarily eliminates partial functional dependencies on a candidate key?",
+      "options": [
+        "First Normal Form (1NF)",
+        "Second Normal Form (2NF)",
+        "Third Normal Form (3NF)",
+        "Boyce-Codd Normal Form (BCNF)"
+      ],
+      "answer": 1,
+      "explanation": "Second Normal Form (2NF) removes partial functional dependencies.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "normalization",
+        "2nf"
+      ]
+    },
+    {
+      "id": "Q070",
+      "topic": "dbms_se",
+      "question": "Which SQL join returns only rows that satisfy the join condition in both tables?",
+      "options": [
+        "LEFT JOIN",
+        "RIGHT JOIN",
+        "FULL OUTER JOIN",
+        "INNER JOIN"
+      ],
+      "answer": 3,
+      "explanation": "INNER JOIN returns only matching rows that satisfy the join condition.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "inner_join"
+      ]
+    },
+    {
+      "id": "Q071",
+      "topic": "dbms_se",
+      "question": "Which normal form eliminates transitive dependencies of non-key attributes on candidate keys?",
+      "options": [
+        "First Normal Form (1NF)",
+        "Second Normal Form (2NF)",
+        "Third Normal Form (3NF)",
+        "Fourth Normal Form (4NF)"
+      ],
+      "answer": 2,
+      "explanation": "Third Normal Form (3NF) eliminates transitive dependencies.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "normalization",
+        "3nf"
+      ]
+    },
+    {
+      "id": "Q072",
+      "topic": "dbms_se",
+      "question": "In database transaction scheduling, a schedule is conflict-serializable if and only if its precedence graph is:",
+      "options": [
+        "Complete",
+        "Connected",
+        "Acyclic",
+        "Strongly connected"
+      ],
+      "answer": 2,
+      "explanation": "A schedule is conflict-serializable if and only if its precedence graph contains no cycles (is acyclic).",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "serializability"
+      ]
+    },
+    {
+      "id": "Q073",
+      "topic": "os_architecture",
+      "question": "Which of the following is responsible for managing processes, memory, and hardware resources?",
+      "options": [
+        "Web browser",
+        "Operating system",
+        "Text editor",
+        "Compiler only"
+      ],
+      "answer": 1,
+      "explanation": "The operating system manages CPU processes, memory, and hardware resources.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os"
+      ]
+    },
+    {
+      "id": "Q074",
+      "topic": "os_architecture",
+      "question": "Which scheduling algorithm assigns each process a fixed time slice in a cyclic manner?",
+      "options": [
+        "First Come First Served",
+        "Shortest Job First",
+        "Priority Scheduling",
+        "Round Robin"
+      ],
+      "answer": 3,
+      "explanation": "Round Robin scheduling allocates a fixed time quantum to each process in cyclic order.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "round_robin"
+      ]
+    },
+    {
+      "id": "Q075",
+      "topic": "dbms_se",
+      "question": "What does ACT stand for in Boehm model for software maintenance?",
+      "options": [
+        "Actual change track",
+        "Annual change track",
+        "Annual change traffic",
+        "Actual change traffic"
+      ],
+      "answer": 2,
+      "explanation": "In Boehm's COCOMO software maintenance model, ACT stands for Annual Change Traffic.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "boehm_model"
+      ]
+    },
+    {
+      "id": "Q076",
+      "topic": "dbms_se",
+      "question": "The two phase locking protocol consists of ______",
+      "options": [
+        "growing & shrinking phase",
+        "shrinking & creation phase",
+        "creation & growing phase",
+        "destruction & creation phase"
+      ],
+      "answer": 0,
+      "explanation": "Two-Phase Locking (2PL) consists of a Growing phase (acquire locks) and a Shrinking phase (release locks).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "2pl"
+      ]
+    },
+    {
+      "id": "Q077",
+      "topic": "math_gk",
+      "question": "At simple interest, a sum becomes 9 times itself in 32 years; in how many years will it become 13 times itself?",
+      "options": [
+        "40 years",
+        "44 years",
+        "48 years",
+        "52 years"
+      ],
+      "answer": 2,
+      "explanation": "8P interest in 32 years => 4 years per P. To become 13P (12P interest), it takes 12 * 4 = 48 years.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "simple_interest"
+      ]
+    },
+    {
+      "id": "Q078",
+      "topic": "math_gk",
+      "question": "If log x = 2 and log y = 3 then log(x^2 y) is:",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "log(x^2 y) = 2 log x + log y = 2(2) + 3 = 7.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "logarithm"
+      ]
+    },
+    {
+      "id": "Q079",
+      "topic": "math_gk",
+      "question": "What is the smaller angle between the hour hand and the minute hand at 8:25?",
+      "options": [
+        "97.5°",
+        "100°",
+        "102.5°",
+        "107.5°"
+      ],
+      "answer": 2,
+      "explanation": "|30*8 - 5.5*25| = |240 - 137.5| = 102.5°.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "clock_angle"
+      ]
+    },
+    {
+      "id": "Q080",
+      "topic": "math_gk",
+      "question": "The ratio of milk to water in a mixture is 7:4. If 18 liters of water are added, the ratio becomes 7:10. The original quantity of milk was:",
+      "options": [
+        "21 liters",
+        "28 liters",
+        "35 liters",
+        "42 liters"
+      ],
+      "answer": 0,
+      "explanation": "Water increases from 4x to 10x (+6x = 18 => x = 3). Milk = 7x = 21 liters.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "ratio"
+      ]
+    },
+    {
+      "id": "Q081",
+      "topic": "math_gk",
+      "question": "A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?",
+      "options": [
+        "10 km/h",
+        "12 km/h",
+        "15 km/h",
+        "13 km/h"
+      ],
+      "answer": 3,
+      "explanation": "Downstream = 72/4 = 18 km/h; Upstream = 48/6 = 8 km/h. Still water = (18 + 8)/2 = 13 km/h.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "boats_streams"
+      ]
+    },
+    {
+      "id": "Q082",
+      "topic": "math_gk",
+      "question": "Given that a + b = 12 and a^2 + b^2 = 74. Find the value of (a - b)^2?",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "2ab = (a+b)^2 - (a^2+b^2) = 144 - 74 = 70. (a-b)^2 = (a^2+b^2) - 2ab = 74 - 70 = 4.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "algebra"
+      ]
+    },
+    {
+      "id": "Q083",
+      "topic": "math_gk",
+      "question": "Find the least positive number that leaves a remainder of 4 when divided by 5, 6, or 8 and is also a multiple of 11.",
+      "options": [
+        "364",
+        "244",
+        "604",
+        "484"
+      ],
+      "answer": 3,
+      "explanation": "LCM(5,6,8) = 120. 120k + 4 divisible by 11 occurs at k = 4: 480 + 4 = 484.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "number_theory"
+      ]
+    },
+    {
+      "id": "Q084",
+      "topic": "math_gk",
+      "question": "A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?",
+      "options": [
+        "25%",
+        "10%",
+        "30%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "Let CP = 100, MP = 150, SP = 150 * 0.8 = 120. Profit = 20%.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "profit_loss"
+      ]
+    },
+    {
+      "id": "Q085",
+      "topic": "math_gk",
+      "question": "Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?",
+      "options": [
+        "30,000 taka",
+        "25,000 taka",
+        "32,000 taka",
+        "28,000 taka"
+      ],
+      "answer": 0,
+      "explanation": "Difference = P * (r/100)^2 => 192 = P * (0.08)^2 = 0.0064 P => P = 30,000 taka.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "compound_interest"
+      ]
+    },
+    {
+      "id": "Q086",
+      "topic": "math_gk",
+      "question": "Out of 50 students in a class, 32 passed in Bangla, 28 passed in English, and 6 failed in both. How many passed in both subjects?",
+      "options": [
+        "14",
+        "18",
+        "16",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Passed at least one = 50 - 6 = 44. Passed both = 32 + 28 - 44 = 16.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "sets"
+      ]
+    },
+    {
+      "id": "Q087",
+      "topic": "math_gk",
+      "question": "A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?",
+      "options": [
+        "10 days",
+        "8 days",
+        "12 days",
+        "15 days"
+      ],
+      "answer": 0,
+      "explanation": "6 men = 2*(3 men) and 10 boys = 2*(5 boys), so together they equal 4 times the work rate: 40 / 4 = 10 days.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "time_work"
+      ]
+    },
+    {
+      "id": "Q088",
+      "topic": "math_gk",
+      "question": "A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?",
+      "options": [
+        "10 years",
+        "12 years",
+        "14 years",
+        "16 years"
+      ],
+      "answer": 1,
+      "explanation": "3x + 12 = 2(x + 12) => x = 12 years.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "age_problem"
+      ]
+    },
+    {
+      "id": "Q089",
+      "topic": "math_gk",
+      "question": "Find the missing number in the following sequence: 2, 6, 15, 31, 56, 92?",
+      "options": [
+        "128",
+        "135",
+        "141",
+        "148"
+      ],
+      "answer": 2,
+      "explanation": "Differences are 4 (2^2), 9 (3^2), 16 (4^2), 25 (5^2), 36 (6^2). Next difference is 49 (7^2): 92 + 49 = 141.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "sequence"
+      ]
+    },
+    {
+      "id": "Q090",
+      "topic": "math_gk",
+      "question": "For which value of k does the equation x^2 - 6x + k = 0 have two equal roots?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Discriminant b^2 - 4ac = 36 - 4k = 0 => k = 9.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "quadratic"
+      ]
+    },
+    {
+      "id": "Q091",
+      "topic": "math_gk",
+      "question": "During the Liberation War in 1971, the Bangladesh Citizens' Committee (BCC) in the USA was established by-",
+      "options": [
+        "Fazle Hasan Abed",
+        "Rehman Sobhan",
+        "Abu Sayeed Chowdhury",
+        "Dr. Muhammad Yunus"
+      ],
+      "answer": 2,
+      "explanation": "As keyed in the source, the answer is (c) Abu Sayeed Chowdhury.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "liberation_war"
+      ]
+    },
+    {
+      "id": "Q092",
+      "topic": "math_gk",
+      "question": "The first Bangladeshi to play 100 Tests is-",
+      "options": [
+        "Tamim Iqbal",
+        "Shakib Al Hasan",
+        "Mushfiqur Rahim",
+        "Mahmudullah Riyad"
+      ],
+      "answer": 2,
+      "explanation": "Mushfiqur Rahim is the first Bangladeshi cricketer to play 100 Test matches.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "cricket"
+      ]
+    },
+    {
+      "id": "Q093",
+      "topic": "math_gk",
+      "question": "The previous name of Bangladesh Bank was-",
+      "options": [
+        "Federal Bank of Pakistan",
+        "Reserve Bank of Pakistan",
+        "State Bank of Pakistan",
+        "National Bank of Pakistan"
+      ],
+      "answer": 2,
+      "explanation": "Before independence, the central bank operating in East Pakistan was the State Bank of Pakistan.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "banking"
+      ]
+    },
+    {
+      "id": "Q094",
+      "topic": "math_gk",
+      "question": "Tumbru Rohingya Camp of Bangladesh is located in -",
+      "options": [
+        "Cox's Bazar",
+        "Rangamati",
+        "Khagrachari",
+        "Bandarban"
+      ],
+      "answer": 0,
+      "explanation": "The source keys this as (a) Cox's Bazar.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q095",
+      "topic": "math_gk",
+      "question": "Who serves as the Chairperson of Bangladesh's Executive Committee of the National Economic Council (ECNEC)?",
+      "options": [
+        "President",
+        "Prime Minister",
+        "Finance Minister",
+        "Bangladesh Bank Governor"
+      ],
+      "answer": 1,
+      "explanation": "The Prime Minister serves as the Chairperson of ECNEC.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q096",
+      "topic": "math_gk",
+      "question": "Which one of the following policies was formulated by the European Union?",
+      "options": [
+        "The New Deal",
+        "The Belt and Road Initia",
+        "The Marshall Plan",
+        "The Green Deal"
+      ],
+      "answer": 3,
+      "explanation": "The European Green Deal is a set of policy initiatives by the European Commission.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "international"
+      ]
+    },
+    {
+      "id": "Q097",
+      "topic": "math_gk",
+      "question": "Which of the following is a Japanese multinational conglomerate investment company?",
+      "options": [
+        "Samsung",
+        "Alibaba",
+        "Oracle",
+        "SoftBank"
+      ],
+      "answer": 3,
+      "explanation": "SoftBank Group Corp. is a Japanese multinational investment holding company.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "international"
+      ]
+    },
+    {
+      "id": "Q098",
+      "topic": "math_gk",
+      "question": "Which country has no official capital city?",
+      "options": [
+        "Tuvalu",
+        "The Marshall Island",
+        "Monaco",
+        "Nauru"
+      ],
+      "answer": 3,
+      "explanation": "Nauru has no official capital city (Yaren serves as the de facto seat of government).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "geography"
+      ]
+    },
+    {
+      "id": "Q099",
+      "topic": "math_gk",
+      "question": "The 2026 AFC Women's Asian Cup is being held in -",
+      "options": [
+        "Japan",
+        "China",
+        "Australia",
+        "South Africa"
+      ],
+      "answer": 2,
+      "explanation": "Australia is the host for the 2026 AFC Women's Asian Cup.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "sports"
+      ]
+    },
+    {
+      "id": "Q100",
+      "topic": "math_gk",
+      "question": "Which is the largest single source of revenue for the Government of Bangladesh?",
+      "options": [
+        "Land revenue",
+        "Value Added Tax",
+        "Export Duty",
+        "Income Tax"
+      ],
+      "answer": 1,
+      "explanation": "Value Added Tax (VAT) is the largest single source of tax revenue for the Government of Bangladesh.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "economy"
+      ]
+    }
+  ]
+}

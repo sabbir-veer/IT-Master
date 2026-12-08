@@ -1,0 +1,2142 @@
+{
+  "dataset_id": "bb_ad_ict_s_tier_master_100",
+  "title": "S-Tier Master Suggestion | BB AD (ICT) Dec 11 High-Probability Set (100 Qs)",
+  "description": "Highest-probability 100-question master set built by analyzing all 10 past papers (2016–2026) and your entire 1,476-question dataset. Combines top recurring concepts with critical predicted exam gaps tagged 'new_predicted_gap'.",
+  "topics": {
+    "computer_networks": "Computer Networks, Protocols & Subnetting",
+    "dbms_sql": "DBMS, Normalization, Transactions & SQL",
+    "operating_systems_linux": "Operating Systems, Virtual Memory & Linux",
+    "cyber_security_cryptography": "Cyber Security, OWASP & Cryptography",
+    "data_structures_algorithms": "Data Structures & Algorithms",
+    "programming_oop": "Programming, C/C++ Tracing & OOP",
+    "architecture_digital_electronics": "Computer Architecture, Digital Logic & Electronics",
+    "software_engineering_web": "Software Engineering, System Design & Web APIs",
+    "banking_it_cloud_ai": "Banking IT Systems, Cloud, Data Center & AI/ML",
+    "quantitative_aptitude": "High-Repeat Bank IT Quantitative Math"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "computer_networks",
+      "question": "Which OSI layer is responsible for routing packets between networks?",
+      "options": [
+        "Physical layer",
+        "Data Link layer",
+        "Network layer",
+        "Presentation layer"
+      ],
+      "answer": 2,
+      "explanation": "The Network layer (Layer 3) handles logical addressing and routing packets between different networks. [Repeated in CB AP Oct 2026, CB SO IT May 2026, Officer IT 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "osi_model",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "computer_networks",
+      "question": "What is the default port number for HTTPS?",
+      "options": [
+        "21",
+        "25",
+        "80",
+        "443"
+      ],
+      "answer": 3,
+      "explanation": "HTTPS uses TCP port 443 by default. [Repeated in CB AP Oct 2026, CB SO IT May 2026, CB SO IT Jul 2026, Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "ports",
+        "https",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "computer_networks",
+      "question": "How many usable host addresses are there in a /26 IPv4 subnet?",
+      "options": [
+        "30",
+        "64",
+        "126",
+        "62"
+      ],
+      "answer": 3,
+      "explanation": "A /26 IPv4 subnet has 32 - 26 = 6 host bits, giving 2^6 - 2 = 62 usable host addresses. [Repeated pattern in BB AD ICT 2025, CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "subnetting",
+        "cidr",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "computer_networks",
+      "question": "The network address of host 172.16.45.200/20 is —",
+      "options": [
+        "172.16.40.0",
+        "172.16.32.0",
+        "172.16.45.0",
+        "172.16.0.0"
+      ],
+      "answer": 1,
+      "explanation": "With a /20 mask (255.255.240.0), the block size in the third octet is 16 (ranges 0-15, 16-31, 32-47). Since 45 falls in 32-47, the network address is 172.16.32.0.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "subnetting",
+        "network_address",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "computer_networks",
+      "question": "What is the broadcast address of 192.168.10.1/26?",
+      "options": [
+        "192.168.10.0",
+        "192.168.10.62",
+        "192.168.10.63",
+        "192.168.10.255"
+      ],
+      "answer": 2,
+      "explanation": "/26 block size is 64 (subnet 192.168.10.0 - 192.168.10.63), so broadcast is 192.168.10.63.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "subnetting",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "computer_networks",
+      "question": "What is the fundamental difference between TCP and UDP headers in terms of header size and fields?",
+      "options": [
+        "TCP header is bytes, UDP header is 20 bytes.",
+        "TCP header minimum size is 20 bytes; UDP header fixed size is 8 bytes.",
+        "TCP header lacks port numbers, UDP header includes sequence numbers.",
+        "Both TCP and UDP headers are fixed at 12 bytes with mandatory options."
+      ],
+      "answer": 1,
+      "explanation": "A TCP header has a minimum size of 20 bytes (up to 60 bytes with options), whereas a UDP header has a fixed size of 8 bytes.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "tcp",
+        "udp",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "computer_networks",
+      "question": "Which routing protocol uses link-state information?",
+      "options": [
+        "RIP",
+        "OSPF",
+        "ARP",
+        "DHCP"
+      ],
+      "answer": 1,
+      "explanation": "OSPF (Open Shortest Path First) is a link-state routing protocol. [OSPF/RIP routing protocols recur across CB SO ANE/ANSE 2026, CB SO IT May 2026, Networking Batch 4]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ospf",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "computer_networks",
+      "question": "Which Routing Protocol Uses Hop Count as a Metric?",
+      "options": [
+        "OSPF",
+        "RIP",
+        "BGP",
+        "EIGRP"
+      ],
+      "answer": 1,
+      "explanation": "RIP (Routing Information Protocol) uses hop count as its routing metric.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "networking",
+        "rip",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "computer_networks",
+      "question": "Which switching technology breaks loops in Ethernet networks at Layer 2?",
+      "options": [
+        "Border Gateway Protocol (BGP)",
+        "Spanning Tree Protocol (STP)",
+        "Open Shortest Path Find (OSPF)",
+        "Virtual Local Area Network (VLAN)"
+      ],
+      "answer": 1,
+      "explanation": "Spanning Tree Protocol (STP) prevents Layer 2 switching loops in Ethernet networks by blocking redundant paths.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "stp",
+        "layer_2",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "computer_networks",
+      "question": "Which command-line tool provides active socket connections, listening ports, and routing tables on Linux/Windows hosts?",
+      "options": [
+        "dig",
+        "ipconfig",
+        "netstat",
+        "arp"
+      ],
+      "answer": 2,
+      "explanation": "netstat displays active network connections, listening ports, and routing tables on Linux and Windows hosts. [Repeated in CB SO ANE/ANSE Oct 2026 & Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "netstat",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "computer_networks",
+      "question": "A user reports the internet is down. You can Ping 8.8.8.8 but cannot browse \"www.google.com\". What is the most likely issue?",
+      "options": [
+        "The ISP gateway is down",
+        "The DNS server is unreachable or misconfigured",
+        "The network cable is unplugged",
+        "The DHCP server is full"
+      ],
+      "answer": 1,
+      "explanation": "Being able to ping an IP but not resolve domain names indicates a DNS issue.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "dns",
+        "troubleshooting",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "computer_networks",
+      "question": "Which of the following is an error-detection method where, on the sender side, the data accompanies a remainder of the data-bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received sequence is divisible by the same polynomial?",
+      "options": [
+        "CRC",
+        "Hamming code",
+        "Horizontal parity check",
+        "Vertical parity check"
+      ],
+      "answer": 0,
+      "explanation": "Cyclic Redundancy Check (CRC) uses a generator polynomial to compute a remainder on the sender side and checks divisibility on the receiver side.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "networking",
+        "error_detection",
+        "crc",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "computer_networks",
+      "question": "Which DNS record type is used to specify the mail server responsible for accepting email messages on behalf of a domain?",
+      "options": [
+        "A record",
+        "CNAME record",
+        "MX record",
+        "PTR record"
+      ],
+      "answer": 2,
+      "explanation": "An MX (Mail Exchange) record directs email to a mail server. A maps hostname to IPv4, AAAA to IPv6, CNAME aliases one domain to another, and PTR performs reverse DNS (IP to hostname).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dns",
+        "dns_records",
+        "networking"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "computer_networks",
+      "question": "During a TCP 3-way handshake, what is the correct sequence of control flags exchanged between client and server?",
+      "options": [
+        "SYN -> ACK -> SYN-ACK",
+        "SYN -> SYN-ACK -> ACK",
+        "SYN-ACK -> SYN -> ACK",
+        "ACK -> SYN -> FIN"
+      ],
+      "answer": 1,
+      "explanation": "TCP establishes a reliable connection via Client SYN -> Server SYN-ACK -> Client ACK (and closes cleanly via a 4-way FIN/ACK exchange).",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "tcp",
+        "three_way_handshake",
+        "transport_layer"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "computer_networks",
+      "question": "Which protocol uses TCP port 179 to exchange routing and reachability information between different Autonomous Systems (AS) on the Internet?",
+      "options": [
+        "OSPF",
+        "RIP",
+        "BGP",
+        "EIGRP"
+      ],
+      "answer": 2,
+      "explanation": "Border Gateway Protocol (BGP) is the standard Exterior Gateway Protocol (EGP) using path-vector routing over TCP port 179.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "bgp",
+        "routing",
+        "ports"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "computer_networks",
+      "question": "Which of the following IPv4 addresses is NOT a valid RFC 1918 private IP address?",
+      "options": [
+        "10.254.12.1",
+        "172.20.10.5",
+        "172.32.1.10",
+        "192.168.100.25"
+      ],
+      "answer": 2,
+      "explanation": "RFC 1918 private IPv4 ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16.0.0–172.31.255.255), and 192.168.0.0/16. 172.32.1.10 is a public IP address.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "private_ip",
+        "rfc1918",
+        "ipv4_trap"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "dbms_sql",
+      "question": "Which normal form primarily eliminates partial functional dependencies on a candidate key?",
+      "options": [
+        "First Normal Form (1NF)",
+        "Second Normal Form (2NF)",
+        "Third Normal Form (3NF)",
+        "Boyce-Codd Normal Form (BCNF)"
+      ],
+      "answer": 1,
+      "explanation": "Second Normal Form (2NF) removes partial functional dependencies. [Repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, CB SO IT May 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "normalization",
+        "2nf",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "dbms_sql",
+      "question": "Which normal form eliminates transitive dependencies of non-key attributes on candidate keys?",
+      "options": [
+        "First Normal Form (1NF)",
+        "Second Normal Form (2NF)",
+        "Third Normal Form (3NF)",
+        "Fourth Normal Form (4NF)"
+      ],
+      "answer": 2,
+      "explanation": "Third Normal Form (3NF) eliminates transitive dependencies.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "normalization",
+        "3nf",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "dbms_sql",
+      "question": "A to B transfer balance but not sent to B? Which property in ACID is responsible?",
+      "options": [
+        "Atomicity",
+        "Consistency",
+        "Isolation",
+        "Durability"
+      ],
+      "answer": 0,
+      "explanation": "Atomicity ensures a transaction is all-or-nothing; if a transfer debits A but fails before crediting B, the entire transaction is rolled back. [Repeated across BB AD ICT Feb 2025, CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, BCC AP 2023, Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "dbms",
+        "acid",
+        "atomicity",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "dbms_sql",
+      "question": "Which clause is executed first in an SQL query?",
+      "options": [
+        "WHERE",
+        "SELECT",
+        "FROM",
+        "ORDER BY"
+      ],
+      "answer": 2,
+      "explanation": "In SQL logical query processing, the FROM clause is executed first to identify and load the source table(s).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "sql",
+        "execution_order",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "dbms_sql",
+      "question": "Which SQL clause filters grouped results based on an aggregate condition?",
+      "options": [
+        "WHERE",
+        "ORDER BY",
+        "HAVING",
+        "DISTINCT"
+      ],
+      "answer": 2,
+      "explanation": "HAVING filters grouped rows after GROUP BY based on aggregate conditions. [Repeated in CB AP Oct 2026 & Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "having",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "dbms_sql",
+      "question": "The two phase locking protocol consists of ______",
+      "options": [
+        "growing & shrinking phase",
+        "shrinking & creation phase",
+        "creation & growing phase",
+        "destruction & creation phase"
+      ],
+      "answer": 0,
+      "explanation": "Two-Phase Locking (2PL) consists of a Growing phase (acquire locks) and a Shrinking phase (release locks). [Repeated verbatim in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "2pl",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "dbms_sql",
+      "question": "In database transaction scheduling, a schedule is conflict-serializable if and only if its precedence graph is:",
+      "options": [
+        "Complete",
+        "Connected",
+        "Acyclic",
+        "Strongly connected"
+      ],
+      "answer": 2,
+      "explanation": "A schedule is conflict-serializable if and only if its precedence graph contains no cycles (is acyclic).",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "serializability",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "dbms_sql",
+      "question": "What differentiates a Candidate Key from a Super Key?",
+      "options": [
+        "Candidate Key is a superset of Super Key",
+        "Candidate Key contains only numeric values",
+        "Candidate Key is a minimal Super Key",
+        "Candidate Key can have duplicate values"
+      ],
+      "answer": 2,
+      "explanation": "A Candidate Key is a minimal Super Key with no unnecessary attributes; removing any attribute breaks uniqueness.",
+      "difficulty": "medium",
+      "tags": [
+        "candidate_key",
+        "super_key",
+        "minimality",
+        "from_repo_curated",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "dbms_sql",
+      "question": "Which key difference distinguishes SQL TRUNCATE from DELETE?",
+      "options": [
+        "TRUNCATE is DML and supports a WHERE clause; DELETE is DDL",
+        "TRUNCATE is DDL, removes all rows without a WHERE clause, and resets identity counters; DELETE is DML and can filter rows with WHERE",
+        "TRUNCATE removes the table schema permanently like DROP",
+        "DELETE cannot be rolled back in any RDBMS"
+      ],
+      "answer": 1,
+      "explanation": "DELETE is DML (row-by-row, supports WHERE, fires triggers, logged per row). TRUNCATE is DDL (deallocates data pages, removes all rows fast, no WHERE). DROP removes both data and table structure.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "ddl_vs_dml",
+        "truncate_delete_drop"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "dbms_sql",
+      "question": "In SQL transaction isolation levels, a 'Phantom Read' occurs when:",
+      "options": [
+        "A transaction reads uncommitted data modified by another active transaction",
+        "A transaction re-reads the same row and sees modified column values from a committed UPDATE",
+        "A transaction re-executes a range query and sees newly inserted or deleted rows committed by another transaction",
+        "Two transactions deadlock while waiting for shared locks"
+      ],
+      "answer": 2,
+      "explanation": "Dirty Read = uncommitted data; Non-Repeatable Read = same row updated; Phantom Read = new rows matching a WHERE range appear/disappear (prevented by Serializable isolation).",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "isolation_levels",
+        "phantom_read"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "dbms_sql",
+      "question": "A relation is in Boyce-Codd Normal Form (BCNF) if and only if for every non-trivial functional dependency X -> Y:",
+      "options": [
+        "Y is a prime attribute",
+        "X is a super key",
+        "X is a non-prime attribute",
+        "There are no multivalued dependencies"
+      ],
+      "answer": 1,
+      "explanation": "BCNF strengthens 3NF by requiring the determinant X of every non-trivial FD (X -> Y) to be a super key. 3NF additionally allows Y to be a prime attribute.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "bcnf",
+        "normalization"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "dbms_sql",
+      "question": "Why do relational databases predominantly use B+ Trees rather than standard B-Trees for table indexing?",
+      "options": [
+        "B+ Trees require no balancing after insertions",
+        "B+ Trees store data pointers only at leaf nodes linked sequentially, enabling higher fan-out and fast range scans",
+        "B+ Trees offer O(1) lookup time for all equality and range queries",
+        "B+ Trees store keys in unsorted order"
+      ],
+      "answer": 1,
+      "explanation": "Keeping only routing keys in internal nodes increases branching factor (shallower tree, fewer disk I/Os), and linked leaf nodes make range queries (BETWEEN, >, <) extremely fast.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "dbms",
+        "indexing",
+        "b_plus_tree"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "dbms_sql",
+      "question": "Which SQL query reliably finds the second highest distinct salary from an Employee(emp_id, salary) table in standard SQL?",
+      "options": [
+        "SELECT MAX(salary) FROM Employee WHERE salary < (SELECT MAX(salary) FROM Employee);",
+        "SELECT salary FROM Employee ORDER BY salary ASC LIMIT 2;",
+        "SELECT MIN(salary) FROM Employee WHERE salary > (SELECT AVG(salary) FROM Employee);",
+        "SELECT DISTINCT salary FROM Employee GROUP BY salary HAVING COUNT(*) = 2;"
+      ],
+      "answer": 0,
+      "explanation": "Selecting MAX(salary) strictly less than the overall MAX(salary) handles duplicate top salaries cleanly and works across all ANSI SQL engines.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "subquery",
+        "second_highest"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "dbms_sql",
+      "question": "What is the primary difference between UNION and UNION ALL in SQL?",
+      "options": [
+        "UNION combines columns horizontally; UNION ALL combines rows vertically",
+        "UNION removes duplicate rows (requiring sorting/deduplication); UNION ALL retains all duplicate rows and is faster",
+        "UNION ALL requires primary keys on both tables",
+        "UNION can combine queries with different numbers of columns"
+      ],
+      "answer": 1,
+      "explanation": "Both require identical column counts and compatible types, but UNION eliminates duplicates whereas UNION ALL keeps every row without deduplication overhead.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "union",
+        "set_operations"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "operating_systems_linux",
+      "question": "Which page replacement algorithm can exhibit Belady's anomaly?",
+      "options": [
+        "LRU",
+        "Optimal",
+        "FIFO",
+        "LFU"
+      ],
+      "answer": 2,
+      "explanation": "FIFO can suffer from Belady's anomaly, where increasing the number of page frames can increase page faults.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "page_replacement",
+        "fifo",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "operating_systems_linux",
+      "question": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+      "options": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "Circular wait",
+        "Preemption is allowed"
+      ],
+      "answer": 3,
+      "explanation": "The four necessary conditions for deadlock are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. [Repeated across CB AP Oct 2026, CB SO IT Jul 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "deadlock",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "operating_systems_linux",
+      "question": "A computer system uses a 32-bit virtual address and a page size 4 KB. How many bits are required for the page offset?",
+      "options": [
+        "10 bits",
+        "12 bits",
+        "16 bits",
+        "20 bits"
+      ],
+      "answer": 1,
+      "explanation": "Page offset bits = log2(4 KB) = log2(4096) = 12 bits.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "paging",
+        "memory",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "operating_systems_linux",
+      "question": "Which CPU scheduling algorithm may cause starvation of low-priority processes?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Round Robin",
+        "Shortest Remaining Time First with aging",
+        "Priority Scheduling"
+      ],
+      "answer": 3,
+      "explanation": "Priority Scheduling can starve low-priority processes if high-priority processes continually arrive. [Repeated in CB AP Oct 2026, CB SO IT Jul 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "cpu_scheduling",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "operating_systems_linux",
+      "question": "Which of the following is private to each thread within a process?",
+      "options": [
+        "Heap",
+        "Global variables",
+        "Code segment",
+        "Stack"
+      ],
+      "answer": 3,
+      "explanation": "Each thread maintains its own private stack, while heap, global variables, and code are shared. [Repeated verbatim in CB AP Oct 2026 & Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "threads",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "operating_systems_linux",
+      "question": "Which of the following correctly describes thrashing in virtual memory?",
+      "options": [
+        "Fragmentation of files on disk",
+        "Paging activity so frequent that CPU utilization drops",
+        "Buffer overflow caused by memory leak",
+        "Cache misses in pipeline execution"
+      ],
+      "answer": 1,
+      "explanation": "Thrashing occurs when a system spends more time swapping pages between RAM and disk than executing instructions, causing CPU utilization to plummet.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "virtual_memory",
+        "thrashing",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "operating_systems_linux",
+      "question": "A process needs I/O operations, it switches to",
+      "options": [
+        "Ready",
+        "Running",
+        "Waiting (Blocked)",
+        "Terminated"
+      ],
+      "answer": 2,
+      "explanation": "When a running process requests an I/O operation, it transitions to the Waiting (Blocked) state until the I/O completes.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "operating_systems",
+        "process_states",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "operating_systems_linux",
+      "question": "If a C program executes fork() three times consecutively in a straight line (with no conditions), how many NEW child processes are created?",
+      "options": [
+        "3",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "n consecutive fork() calls produce 2^n total processes (2^3 = 8), which means 2^n - 1 = 7 newly created child processes plus the 1 original parent.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "fork",
+        "process_creation"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "operating_systems_linux",
+      "question": "In Unix/Linux operating systems, a process that has completed execution but still has an entry in the process table waiting for its parent to read its exit status is called a(n):",
+      "options": [
+        "Orphan process",
+        "Daemon process",
+        "Zombie process",
+        "Foreground process"
+      ],
+      "answer": 2,
+      "explanation": "A Zombie (defunct) process has terminated but awaits parent wait(). An Orphan process is still running after its parent terminated (adopted by init/systemd PID 1).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "linux",
+        "zombie_vs_orphan"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "operating_systems_linux",
+      "question": "In a paged memory system, TLB lookup takes 10 ns, main memory access takes 100 ns, and the TLB hit ratio is 90%. What is the Effective Access Time (EAT)?",
+      "options": [
+        "110 ns",
+        "120 ns",
+        "130 ns",
+        "190 ns"
+      ],
+      "answer": 1,
+      "explanation": "EAT = 0.90*(10 + 100) + 0.10*(10 + 100 + 100) = 0.90*110 + 0.10*210 = 99 + 21 = 120 ns.",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "tlb",
+        "effective_access_time"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "operating_systems_linux",
+      "question": "What permissions does the Linux command 'chmod 750 report.sh' grant?",
+      "options": [
+        "Owner: rwx, Group: r-x, Others: ---",
+        "Owner: rwx, Group: rw-, Others: r--",
+        "Owner: rw-, Group: r-x, Others: ---",
+        "Owner: rwx, Group: rwx, Others: r-x"
+      ],
+      "answer": 0,
+      "explanation": "Octal digits map r=4, w=2, x=1: 7 = rwx (4+2+1) for owner, 5 = r-x (4+1) for group, 0 = --- (no permissions) for others.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "linux",
+        "chmod",
+        "file_permissions"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "operating_systems_linux",
+      "question": "In modern Linux systems, which file stores the actual encrypted/hashed user passwords accessible only to root?",
+      "options": [
+        "/etc/passwd",
+        "/etc/shadow",
+        "/etc/hosts",
+        "/etc/fstab"
+      ],
+      "answer": 1,
+      "explanation": "/etc/passwd is world-readable and holds user account metadata (with 'x' in the password field); actual salted password hashes are protected in /etc/shadow.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "linux",
+        "security",
+        "etc_shadow"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "cyber_security_cryptography",
+      "question": "The most effective primary defense against SQL injection is:",
+      "options": [
+        "Parameterized queries",
+        "Longer passwords",
+        "Longer session timeouts",
+        "Disabling cookies"
+      ],
+      "answer": 0,
+      "explanation": "Parameterized queries (prepared statements) prevent user input from being interpreted as executable SQL code. [SQLi repeated in CB AP Oct 2026, CB SO IT Jul 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "security",
+        "sql_injection",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "cyber_security_cryptography",
+      "question": "Which technique is commonly used to protect stored passwords against offline guessing attacks?",
+      "options": [
+        "Store passwords in plaintext",
+        "Use reversible encryption alone",
+        "Use a unique salt and a password-hashing",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Using a unique random salt per password combined with a slow password-hashing algorithm (e.g., Argon2id, bcrypt, scrypt) protects against offline guessing and rainbow table attacks. [Salted password hashing repeated in CB SO ANE/ANSE Oct 2026, CB SO IT May 2026, CB SO IT Jul 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "password_hashing",
+        "salt",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "cyber_security_cryptography",
+      "question": "Digital signature uses which algorithm for encryption?",
+      "options": [
+        "Symmetric Key Algorithm",
+        "Asymmetric Key Algorithm",
+        "Hashing Algorithm only",
+        "Stream Cipher"
+      ],
+      "answer": 1,
+      "explanation": "Digital signatures use asymmetric (public-key) cryptography, signing with the sender's private key and verifying with the public key. [Digital signature asked twice in BB AD ICT Feb 2025 + Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cryptography",
+        "digital_signature",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "cyber_security_cryptography",
+      "question": "Which attack tricks a browser into sending an authenticated request?",
+      "options": [
+        "XSS",
+        "CSRF",
+        "DDoS",
+        "Brute force"
+      ],
+      "answer": 1,
+      "explanation": "CSRF (Cross-Site Request Forgery) tricks a user's browser into sending an unwanted authenticated request.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "csrf",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "cyber_security_cryptography",
+      "question": "What is the primary purpose of a \"Demilitarized Zone\" (DMZ)?",
+      "options": [
+        "To store the core database",
+        "To host public-facing services (Web, Email) separate from the Internal LAN",
+        "To connect the CEO's computer to the internet",
+        "To test viruses safely"
+      ],
+      "answer": 1,
+      "explanation": "A DMZ isolates public-facing services from the internal private network.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "dmz",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "cyber_security_cryptography",
+      "question": "When Alice creates a digital signature for a message sent to Bob, which key does Alice use to sign the message digest?",
+      "options": [
+        "Bob's public key",
+        "Bob's private key",
+        "Alice's private key",
+        "A shared symmetric AES key"
+      ],
+      "answer": 2,
+      "explanation": "For digital signatures (authenticity + non-repudiation), the sender signs the hash with the SENDER's private key, and anyone verifies it using the sender's public key. (For confidentiality/encryption, you encrypt with the receiver's public key.)",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cryptography",
+        "digital_signature",
+        "pki"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "cyber_security_cryptography",
+      "question": "Which cryptographic protocol allows two parties with no prior shared secret to establish a shared symmetric key over an insecure public channel?",
+      "options": [
+        "SHA-256",
+        "Diffie-Hellman Key Exchange",
+        "MD5",
+        "AES-CBC"
+      ],
+      "answer": 1,
+      "explanation": "Diffie-Hellman (and ECDH) relies on the discrete logarithm problem to negotiate a shared session secret over an untrusted network.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cryptography",
+        "diffie_hellman",
+        "key_exchange"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "cyber_security_cryptography",
+      "question": "What is the core guiding principle of Zero Trust security architecture?",
+      "options": [
+        "Trust all internal LAN traffic and inspect only external WAN traffic",
+        "Never trust, always verify — continuously authenticate and authorize every user, device, and request regardless of network location",
+        "Disable all encryption inside the corporate data center for speed",
+        "Rely solely on a perimeter firewall to block threats"
+      ],
+      "answer": 1,
+      "explanation": "Zero Trust eliminates implicit trust based on network perimeter; every access request is verified with least privilege and micro-segmentation.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cyber_security",
+        "zero_trust",
+        "enterprise_security"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "cyber_security_cryptography",
+      "question": "How does an Intrusion Prevention System (IPS) fundamentally differ from an Intrusion Detection System (IDS)?",
+      "options": [
+        "IPS works only at Layer 2 while IDS works at Layer 7",
+        "IPS sits inline and can actively block or drop malicious traffic in real time, whereas IDS passively monitors and alerts",
+        "IDS encrypts packets while IPS decrypts them",
+        "IPS replaces antivirus software on endpoints"
+      ],
+      "answer": 1,
+      "explanation": "IDS is passive (detect & alert, often via SPAN/TAP port); IPS is placed inline to actively drop packets, reset connections, or block offending IPs.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cyber_security",
+        "ids_vs_ips",
+        "network_security"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "cyber_security_cryptography",
+      "question": "In a bank's Security Operations Center (SOC), what is the primary role of a SIEM (Security Information and Event Management) platform?",
+      "options": [
+        "Providing high-voltage battery backup to server racks",
+        "Centralizing, correlating, and analyzing security logs and alerts from across infrastructure in real time",
+        "Compiling source code during CI/CD builds",
+        "Assigning dynamic IP addresses to branch computers"
+      ],
+      "answer": 1,
+      "explanation": "SIEM aggregates logs from firewalls, servers, databases, and endpoints to correlate anomalies, detect threats, and support incident response & regulatory compliance.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cyber_security",
+        "siem",
+        "soc",
+        "banking_security"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "data_structures_algorithms",
+      "question": "Which sorting algorithm guarantees O(n log n) time complexity in the worst case?",
+      "options": [
+        "Quick Sort",
+        "Bubble Sort",
+        "Merge Sort",
+        "Insertion Sort"
+      ],
+      "answer": 2,
+      "explanation": "Merge Sort uses divide-and-conquer to guarantee O(n log n) time complexity in best, average, and worst cases. [Repeated in BB AD ICT Feb 2025 & CB AP Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "algorithms",
+        "merge_sort",
+        "time_complexity",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "data_structures_algorithms",
+      "question": "Which data structure is preferred for Priority Queue?",
+      "options": [
+        "Heap Tree",
+        "Graph",
+        "Stack",
+        "Table"
+      ],
+      "answer": 0,
+      "explanation": "A Heap (specifically a binary heap tree) is the preferred and most efficient structure for implementing a priority queue. [Asked TWICE in BB AD ICT Feb 2025 + CB AP Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "data_structures",
+        "priority_queue",
+        "heap",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "data_structures_algorithms",
+      "question": "Which traversal of a binary search tree visits keys in ascending order?",
+      "options": [
+        "Preorder",
+        "Postorder",
+        "Inorder",
+        "Level order"
+      ],
+      "answer": 2,
+      "explanation": "Inorder traversal (Left -> Root -> Right) visits BST keys in ascending order. [Repeated in CB SO ANE/ANSE Oct 2026 & Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "bst",
+        "inorder",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "data_structures_algorithms",
+      "question": "Which algorithm finds the shortest paths from a single source in a graph with non-negative edge weights?",
+      "options": [
+        "Prim's algorithm",
+        "Kruskal's algorithm",
+        "Dijkstra's algorithm",
+        "Binary search"
+      ],
+      "answer": 2,
+      "explanation": "Dijkstra's algorithm computes single-source shortest paths for graphs with non-negative edge weights. [Repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "dijkstra",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "data_structures_algorithms",
+      "question": "Consider a sorted array containing 1024 elements. Approximately how many comparisons are required in the worst case for binary search?",
+      "options": [
+        "10",
+        "32",
+        "512",
+        "1024"
+      ],
+      "answer": 0,
+      "explanation": "Binary search requires at most log2(1024) = 10 comparisons.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "binary_search",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "data_structures_algorithms",
+      "question": "Which data structure is commonly used in Breadth-First Search (BFS)?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Heap",
+        "Hash table"
+      ],
+      "answer": 1,
+      "explanation": "BFS uses a Queue to track vertices to visit in FIFO order. [Repeated in CB AP Oct 2026 & Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "data_structures",
+        "bfs",
+        "queue",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "data_structures_algorithms",
+      "question": "The data structure required to check whether an expression contains a balanced parenthesis is?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Tree",
+        "Array"
+      ],
+      "answer": 0,
+      "explanation": "A Stack (LIFO) is used to match opening and closing parentheses. [Stack apps repeated across 6 past papers!]",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "data_structures",
+        "stack",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "data_structures_algorithms",
+      "question": "What is the worst case time complexity of inserting n elements into an empty linked list, if the linked list needs to be maintained in sorted order?",
+      "options": [
+        "Theta(n)",
+        "O(n log n)",
+        "n^2",
+        "O(1)"
+      ],
+      "answer": 2,
+      "explanation": "Inserting each element into a sorted linked list takes up to O(i) time for the i-th element, resulting in O(n^2) total worst-case time.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "data_structures",
+        "linked_list",
+        "time_complexity",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q061",
+      "topic": "data_structures_algorithms",
+      "question": "Which of the following standard sorting algorithms is NOT an in-place sorting algorithm (requires O(n) auxiliary space in its standard array implementation)?",
+      "options": [
+        "Insertion Sort",
+        "Heap Sort",
+        "Quick Sort",
+        "Merge Sort"
+      ],
+      "answer": 3,
+      "explanation": "Standard array Merge Sort requires O(n) auxiliary buffer space for merging, whereas Insertion Sort and Heap Sort use O(1) extra space and Quick Sort uses O(log n) stack space.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "algorithms",
+        "sorting",
+        "space_complexity"
+      ]
+    },
+    {
+      "id": "Q062",
+      "topic": "data_structures_algorithms",
+      "question": "What is the worst-case time complexity of searching for a key in an unbalanced Binary Search Tree (BST) containing n nodes, vs. an AVL tree containing n nodes?",
+      "options": [
+        "O(log n) and O(log n)",
+        "O(n) and O(log n)",
+        "O(n) and O(n)",
+        "O(n log n) and O(1)"
+      ],
+      "answer": 1,
+      "explanation": "Inserting sorted keys into an unbalanced BST produces a skewed chain of height n (worst-case O(n)). An AVL tree self-balances so its height stays O(log n).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "data_structures",
+        "bst",
+        "avl_tree",
+        "time_complexity"
+      ]
+    },
+    {
+      "id": "Q063",
+      "topic": "programming_oop",
+      "question": "Find Output: int fun(int *p) { *p = *p + 10; return *p; } int main() { int x = 5; cout << fun(&x); return 0; }",
+      "options": [
+        "15",
+        "10",
+        "25",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "The address of x (5) is passed to fun(). *p is updated to 5 + 10 = 15 and returned, printing 15.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "c_cpp",
+        "pointers",
+        "output",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q064",
+      "topic": "programming_oop",
+      "question": "Given: int a[] = { 10, 20, 30, 40 }; int *p = a; p++; *p = *p + 5; What is a[0] + a[1]?",
+      "options": [
+        "35",
+        "30",
+        "25",
+        "15"
+      ],
+      "answer": 0,
+      "explanation": "p points to a[1], so a[1] becomes 20 + 5 = 25. Thus a[0] + a[1] = 10 + 25 = 35.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "c_programming",
+        "pointers",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q065",
+      "topic": "programming_oop",
+      "question": "Which of the following does NOT achieve encapsulation?",
+      "options": [
+        "Using private access specifier",
+        "Using classes in object-oriented programming",
+        "Using getter and setter methods",
+        "Using global variables"
+      ],
+      "answer": 3,
+      "explanation": "Global variables bypass data hiding and allow unrestricted access/modification from anywhere in the code, violating encapsulation. [Exact concept repeated in BB AD ICT Feb 2025 & BCC AP 2023]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "oop",
+        "encapsulation",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q066",
+      "topic": "programming_oop",
+      "question": "Which OOP concept allows a subclass to provide its own implementation of a method inherited from a superclass?",
+      "options": [
+        "Encapsulation",
+        "Method overriding",
+        "Method overloading",
+        "Data abstraction"
+      ],
+      "answer": 1,
+      "explanation": "Method overriding allows a subclass to redefine a method already defined in its superclass.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "oop",
+        "overriding",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q067",
+      "topic": "programming_oop",
+      "question": "Which of the following operators should be preferred to overload as a global function rather than a member method?",
+      "options": [
+        "Postfix ++",
+        "Comparison Operator",
+        "Insertion Operator <<",
+        "Prefix ++"
+      ],
+      "answer": 2,
+      "explanation": "The stream insertion operator (<<) has an ostream object as its left operand, so it must be overloaded as a non-member (global/friend) function.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cpp",
+        "operator_overloading",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q068",
+      "topic": "programming_oop",
+      "question": "What is the output of the following C program?\nvoid f() { static int x = 1; x += 2; printf(\"%d \", x); }\nint main() { f(); f(); f(); return 0; }",
+      "options": [
+        "3 3 3",
+        "3 5 7",
+        "1 3 5",
+        "2 4 6"
+      ],
+      "answer": 1,
+      "explanation": "A static local variable is initialized once and retains its value across function calls: call 1 prints 3, call 2 prints 5, call 3 prints 7.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "c_programming",
+        "static_variable",
+        "code_tracing"
+      ]
+    },
+    {
+      "id": "Q069",
+      "topic": "programming_oop",
+      "question": "How does calloc() differ from malloc() in C dynamic memory allocation?",
+      "options": [
+        "calloc() allocates memory on the stack whereas malloc() uses the heap",
+        "calloc() initializes all allocated bytes to zero, whereas malloc() leaves memory uninitialized (garbage values)",
+        "malloc() automatically frees memory at function exit",
+        "calloc() takes only one argument"
+      ],
+      "answer": 1,
+      "explanation": "malloc(size) allocates uninitialized heap memory; calloc(num, size) allocates num*size bytes on the heap and zero-initializes every byte.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "c_programming",
+        "dynamic_memory",
+        "malloc_vs_calloc"
+      ]
+    },
+    {
+      "id": "Q070",
+      "topic": "programming_oop",
+      "question": "In C, if sizeof(int) = 4 bytes and sizeof(double) = 8 bytes (no padding between members), what is the size of a union containing an int, a double, and a char[5]?",
+      "options": [
+        "17 bytes",
+        "8 bytes",
+        "12 bytes",
+        "4 bytes"
+      ],
+      "answer": 1,
+      "explanation": "Unlike a struct (which sums all members + alignment), all members of a union share the same memory location, so sizeof(union) equals the size of its largest member (double = 8 bytes).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "c_programming",
+        "union_vs_struct",
+        "sizeof"
+      ]
+    },
+    {
+      "id": "Q071",
+      "topic": "programming_oop",
+      "question": "In C++, which mechanism enables runtime polymorphism (dynamic dispatch) when calling an overridden method through a base-class pointer?",
+      "options": [
+        "Inline function",
+        "Friend function",
+        "Virtual function (vtable dispatch)",
+        "Function overloading"
+      ],
+      "answer": 2,
+      "explanation": "Declaring a base-class method as 'virtual' causes the compiler to use a vtable/vptr for late binding (runtime polymorphism). Function overloading is compile-time polymorphism.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cpp",
+        "oop",
+        "virtual_function",
+        "polymorphism"
+      ]
+    },
+    {
+      "id": "Q072",
+      "topic": "architecture_digital_electronics",
+      "question": "Which one is a Universal logic gate?",
+      "options": [
+        "NAND",
+        "AND",
+        "OR",
+        "NOT"
+      ],
+      "answer": 0,
+      "explanation": "NAND (and NOR) is a universal logic gate because all other basic gates can be constructed from it. [Repeated in BB AD ICT Feb 2025 & Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "digital_logic",
+        "universal_gate",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q073",
+      "topic": "architecture_digital_electronics",
+      "question": "What is the work of a Rectifier?",
+      "options": [
+        "Converts DC to AC",
+        "Converts AC to DC",
+        "Stores Electrical Energy",
+        "Increases Voltage"
+      ],
+      "answer": 1,
+      "explanation": "A rectifier is an electrical device that converts alternating current (AC) into direct current (DC). [Asked TWICE in DU-set BB AD ICT Feb 2025!]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "rectifier",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q074",
+      "topic": "architecture_digital_electronics",
+      "question": "What should be true for a Zener Diode?",
+      "options": [
+        "Reverse bias for amplifying",
+        "Operates in forward bias only",
+        "Works in reverse breakdown region",
+        "Used for rectification"
+      ],
+      "answer": 2,
+      "explanation": "A Zener diode is designed to operate reliably in the reverse breakdown region for voltage regulation. [Asked TWICE in DU-set BB AD ICT Feb 2025!]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "zener_diode",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q075",
+      "topic": "architecture_digital_electronics",
+      "question": "What is the 2's complement of (65)_16 number?",
+      "options": [
+        "10011011",
+        "10011010",
+        "10001011",
+        "10011100"
+      ],
+      "answer": 0,
+      "explanation": "(65)_16 = 0110 0101 in 8-bit binary. 1's complement = 1001 1010. Adding 1 gives 2's complement = 10011011. [Number conversion & 2's complement repeated in 7 past papers!]",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "number_systems",
+        "twos_complement",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q076",
+      "topic": "architecture_digital_electronics",
+      "question": "Which of the following statements about SRAM and DRAM is correct?",
+      "options": [
+        "SRAM consumes less power than DRAM while idle",
+        "SRAM requires fewer transistors per bit than DRAM",
+        "SRAM does not need refreshing while DRAM does",
+        "SRAM stores data in capacitors while DRAM uses flip-flops"
+      ],
+      "answer": 2,
+      "explanation": "SRAM uses flip-flops and retains data without periodic refreshing, whereas DRAM stores bits in capacitors and requires periodic refresh cycles. [Repeated in BB SO IT BSCS 2025 & BB AD IT 2016]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "memory",
+        "sram_vs_dram",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q077",
+      "topic": "architecture_digital_electronics",
+      "question": "Which of the following is the technique that minimizes the number of write operations to main memory by updating data only in the cache memory and writing to main memory later?",
+      "options": [
+        "Overlay",
+        "Write back",
+        "Write protected",
+        "Write through"
+      ],
+      "answer": 1,
+      "explanation": "Write-back updates only the cache initially and writes modified blocks back to main memory only when they are replaced, reducing memory write traffic.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "cache_memory",
+        "write_back",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q078",
+      "topic": "architecture_digital_electronics",
+      "question": "Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?",
+      "options": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "answer": 2,
+      "explanation": "RAID 5 uses block-level striping with distributed parity and tolerates a single disk failure. [RAID repeated in BB SO IT BSCS 2025 (3x), CB AP Oct 2026, CB SO IT May 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "storage",
+        "raid",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q079",
+      "topic": "architecture_digital_electronics",
+      "question": "According to De Morgan's Laws in Boolean algebra, the expression (A + B)' is logically equivalent to:",
+      "options": [
+        "A' + B'",
+        "A' · B'",
+        "A · B",
+        "(A · B)'"
+      ],
+      "answer": 1,
+      "explanation": "De Morgan's two laws: (A + B)' = A' · B' (NOR = bubbled AND) and (A · B)' = A' + B' (NAND = bubbled OR).",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "digital_logic",
+        "de_morgan",
+        "boolean_algebra"
+      ]
+    },
+    {
+      "id": "Q080",
+      "topic": "architecture_digital_electronics",
+      "question": "How many select lines are required for a 16-to-1 Multiplexer (MUX)?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "A 2^n-to-1 multiplexer requires n select lines. Since 16 = 2^4, it requires 4 select lines.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "digital_logic",
+        "multiplexer",
+        "combinational_circuit"
+      ]
+    },
+    {
+      "id": "Q081",
+      "topic": "architecture_digital_electronics",
+      "question": "In CPU instruction pipelining, when an instruction depends on the result of a previous instruction that has not yet completed write-back, this is known as a:",
+      "options": [
+        "Structural hazard",
+        "Data hazard",
+        "Control hazard",
+        "Thermal hazard"
+      ],
+      "answer": 1,
+      "explanation": "Three pipeline hazards: Structural (hardware resource conflict), Data (RAW/WAR/WAW data dependency), and Control (branch/jump changing PC).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "computer_architecture",
+        "pipelining",
+        "hazards"
+      ]
+    },
+    {
+      "id": "Q082",
+      "topic": "software_engineering_web",
+      "question": "Integration testing is the process of testing the _____ between two software units or modules.",
+      "options": [
+        "Performance",
+        "Functionality",
+        "Interface",
+        "Security"
+      ],
+      "answer": 2,
+      "explanation": "Integration testing focuses on verifying the interfaces and communication between combined software modules. [Repeated across BB AD ICT Feb 2025, BB SO IT BSCS Oct 2025, CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "software_testing",
+        "integration_testing",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q083",
+      "topic": "software_engineering_web",
+      "question": "A distributed store keeps serving requests on both sides of a network partition. According to the CAP theorem, which property is sacrificed?",
+      "options": [
+        "Partition tolerance",
+        "Availability",
+        "Latency",
+        "Consistency"
+      ],
+      "answer": 3,
+      "explanation": "During a network partition (P), choosing to continue serving requests on both sides prioritizes Availability (A) over Consistency (C), so Consistency is sacrificed.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "distributed_systems",
+        "cap_theorem",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q084",
+      "topic": "software_engineering_web",
+      "question": "A well-modularized design typically shows:",
+      "options": [
+        "High cohesion and low coupling",
+        "Low cohesion and high coupling",
+        "High cohesion and high coupling",
+        "Low cohesion and low coupling"
+      ],
+      "answer": 0,
+      "explanation": "High cohesion (each module focuses on a single responsibility) and low coupling (minimal dependencies between modules) make software easier to maintain and reuse.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "cohesion_coupling",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q085",
+      "topic": "software_engineering_web",
+      "question": "\"A class should have only one reason to change\" describes:",
+      "options": [
+        "Single Responsibility Principle",
+        "Open/Closed Principle",
+        "Liskov Substitution Principle",
+        "Interface Segregation Principle"
+      ],
+      "answer": 0,
+      "explanation": "The Single Responsibility Principle (SRP) in SOLID states that a class should have only one reason to change.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "solid",
+        "srp",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q086",
+      "topic": "software_engineering_web",
+      "question": "What does HTTP Status Code 500 indicate?",
+      "options": [
+        "Bad Request",
+        "Unauthorized Access",
+        "Internal Server Error",
+        "Not Found"
+      ],
+      "answer": 2,
+      "explanation": "HTTP 500 indicates an Internal Server Error—a generic catch-all error when the server encounters an unexpected condition. [HTTP status codes repeated in BB AD ICT 2025, CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, CB SO IT May 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "http",
+        "status_codes",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q087",
+      "topic": "software_engineering_web",
+      "question": "Which HTTP status code indicates that authentication is required or failed, as opposed to 403 Forbidden (authenticated but lacking permission)?",
+      "options": [
+        "400 Bad Request",
+        "401 Unauthorized",
+        "404 Not Found",
+        "502 Bad Gateway"
+      ],
+      "answer": 1,
+      "explanation": "401 Unauthorized = unauthenticated (missing/invalid credentials). 403 Forbidden = authenticated, but not authorized for the resource.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "web",
+        "http_status",
+        "401_vs_403"
+      ]
+    },
+    {
+      "id": "Q088",
+      "topic": "software_engineering_web",
+      "question": "Which standard HTTP method is generally NOT idempotent (calling it multiple times may create multiple distinct resources)?",
+      "options": [
+        "GET",
+        "PUT",
+        "DELETE",
+        "POST"
+      ],
+      "answer": 3,
+      "explanation": "GET, PUT, and DELETE are idempotent (repeating the exact same request leaves server state identical). POST is not idempotent because repeated calls typically create duplicate records.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "web",
+        "rest_api",
+        "idempotency"
+      ]
+    },
+    {
+      "id": "Q089",
+      "topic": "banking_it_cloud_ai",
+      "question": "Renting virtual machines, storage, and networks while managing the OS and applications yourself is:",
+      "options": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "DBaaS"
+      ],
+      "answer": 2,
+      "explanation": "In Infrastructure as a Service (IaaS), the provider supplies virtualized compute, storage, and networking, while the user manages the OS and applications. [Repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "cloud",
+        "iaas",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q090",
+      "topic": "banking_it_cloud_ai",
+      "question": "Which neural network architecture is the foundation of most modern LLMs?",
+      "options": [
+        "Bayesian Network",
+        "Convolutional Neural Network (CNN)",
+        "Transformer",
+        "Auto encoder"
+      ],
+      "answer": 2,
+      "explanation": "The Transformer architecture forms the foundation of modern LLMs.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "ai_ml",
+        "transformer",
+        "from_past_paper",
+        "s_tier_core"
+      ]
+    },
+    {
+      "id": "Q091",
+      "topic": "banking_it_cloud_ai",
+      "question": "Which Bangladesh Bank payment system processes high-value interbank fund transfers instantaneously on an individual, gross, and irrevocable basis?",
+      "options": [
+        "BEFTN",
+        "BD-RTGS",
+        "BACPS",
+        "NPSB"
+      ],
+      "answer": 1,
+      "explanation": "BD-RTGS (Bangladesh Real-Time Gross Settlement) settles high-value interbank transfers in real time individually. BEFTN is batch-based EFT, BACPS clears cheques, and NPSB switches ATM/POS/IBFT card & instant retail transactions.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "bangladesh_bank",
+        "rtgs"
+      ]
+    },
+    {
+      "id": "Q092",
+      "topic": "banking_it_cloud_ai",
+      "question": "In Bangladesh Bank's payment ecosystem, what is the primary function of NPSB (National Payment Switch Bangladesh)?",
+      "options": [
+        "Clearing paper cheques using MICR imaging",
+        "Providing an interoperable switch for ATM, POS, and Internet Banking Fund Transfer (IBFT) transactions across local banks",
+        "Sending cross-border international wire messages between central banks",
+        "Printing national currency notes"
+      ],
+      "answer": 1,
+      "explanation": "NPSB connects commercial banks in Bangladesh for interoperable ATM withdrawals, POS payments, and instant Internet Banking Fund Transfers (IBFT).",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "bangladesh_bank",
+        "npsb"
+      ]
+    },
+    {
+      "id": "Q093",
+      "topic": "banking_it_cloud_ai",
+      "question": "What does BEFTN stand for in Bangladesh's electronic banking infrastructure?",
+      "options": [
+        "Bangladesh Electronic Financial Transfer Network",
+        "Bangladesh Electronic Funds Transfer Network",
+        "Banking Enterprise Fast Transaction Network",
+        "Bangladesh External Foreign Trade Network"
+      ],
+      "answer": 1,
+      "explanation": "BEFTN (Bangladesh Electronic Funds Transfer Network) operates under BACH for batch-based electronic credit/debit transfers such as salaries, dividends, and utility bills.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "bangladesh_bank",
+        "beftn"
+      ]
+    },
+    {
+      "id": "Q094",
+      "topic": "banking_it_cloud_ai",
+      "question": "Which global messaging network and messaging standard are used by banks (including Bangladesh Bank) for secure cross-border international financial messaging?",
+      "options": [
+        "SMTP with MIME",
+        "SWIFT with ISO 20022",
+        "SNMP with MIB",
+        "DHCP with BOOTP"
+      ],
+      "answer": 1,
+      "explanation": "SWIFT (Society for Worldwide Interbank Financial Telecommunication) provides standardized cross-border financial messaging, migrating globally to the XML-based ISO 20022 standard.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "banking_it",
+        "swift",
+        "iso20022"
+      ]
+    },
+    {
+      "id": "Q095",
+      "topic": "banking_it_cloud_ai",
+      "question": "In Disaster Recovery planning for banking data centers, what is the difference between RPO (Recovery Point Objective) and RTO (Recovery Time Objective)?",
+      "options": [
+        "RPO measures maximum acceptable data loss in time; RTO measures maximum acceptable downtime to restore service",
+        "RPO measures server cooling efficiency; RTO measures UPS battery runtime",
+        "RTO measures maximum data loss; RPO measures maximum downtime",
+        "Both measure peak network bandwidth"
+      ],
+      "answer": 0,
+      "explanation": "RPO = how much data (in time, e.g., 5 mins) you can afford to lose (dictates backup/replication frequency). RTO = how fast systems must be back online after a disaster.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "data_center",
+        "disaster_recovery",
+        "rpo_rto",
+        "banking_it"
+      ]
+    },
+    {
+      "id": "Q096",
+      "topic": "banking_it_cloud_ai",
+      "question": "What is the primary architectural difference between Docker containers and traditional Virtual Machines (VMs)?",
+      "options": [
+        "Containers require a separate full guest OS kernel for each container, whereas VMs share the host kernel",
+        "Containers share the host OS kernel and isolate processes in user space, making them much lighter and faster to start than VMs",
+        "VMs cannot run Linux applications",
+        "Docker containers require Type-1 bare-metal hypervisors only"
+      ],
+      "answer": 1,
+      "explanation": "VMs virtualize hardware and boot a full guest OS per VM via a hypervisor; containers share the host OS kernel using namespaces and cgroups.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "cloud_computing",
+        "docker",
+        "containers_vs_vm"
+      ]
+    },
+    {
+      "id": "Q097",
+      "topic": "quantitative_aptitude",
+      "question": "Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?",
+      "options": [
+        "30,000 taka",
+        "25,000 taka",
+        "32,000 taka",
+        "28,000 taka"
+      ],
+      "answer": 0,
+      "explanation": "Difference = P * (r/100)^2 => 192 = P * (0.08)^2 = 0.0064 P => P = 30,000 taka. [Exact formula CI - SI = P(r/100)^2 repeated in BOTH Oct 2026 Bank IT exams!]",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "compound_interest",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q098",
+      "topic": "quantitative_aptitude",
+      "question": "A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?",
+      "options": [
+        "25%",
+        "10%",
+        "30%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "Let CP = 100, MP = 150, SP = 150 * 0.8 = 120. Profit = 20%. [Exact Marked Price + Discount template repeated in BOTH Oct 2026 Bank IT exams!]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "profit_loss",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q099",
+      "topic": "quantitative_aptitude",
+      "question": "A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?",
+      "options": [
+        "10 years",
+        "12 years",
+        "14 years",
+        "16 years"
+      ],
+      "answer": 1,
+      "explanation": "3x + 12 = 2(x + 12) => x = 12 years. [Repeated verbatim in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026; same pattern in BB AD ICT Feb 2025!]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "age_problem",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q100",
+      "topic": "quantitative_aptitude",
+      "question": "A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?",
+      "options": [
+        "10 km/h",
+        "12 km/h",
+        "15 km/h",
+        "13 km/h"
+      ],
+      "answer": 3,
+      "explanation": "Downstream = 72/4 = 18 km/h; Upstream = 48/6 = 8 km/h. Still water = (18 + 8)/2 = 13 km/h. [Boats & Streams repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, CB SO IT Jul 2026!]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "boats_streams",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    }
+  ]
+}

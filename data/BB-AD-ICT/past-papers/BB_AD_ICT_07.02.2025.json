@@ -1,0 +1,879 @@
+{
+  "dataset_id": "bb_ad_ict_07_02_2025",
+  "title": "Bangladesh Bank Assistant Director (ICT) Exam - 07.02.2025 (DU)",
+  "topics": {
+    "programming_dsa": "Programming (C/C++) & Data Structures/Algorithms",
+    "dbms_sql": "Database Management Systems & SQL",
+    "networking_security_cloud": "Computer Networks, Security, Web & Docker",
+    "electronics_digital_os": "Digital Logic, Electronics & Operating Systems",
+    "software_engineering_gk_math": "Software Engineering, General Knowledge & Math"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "programming_dsa",
+      "question": "Find Output: int fun(int *p) { *p = *p + 10; return *p; } int main() { int x = 5; cout << fun(&x); return 0; }",
+      "options": [
+        "15",
+        "10",
+        "25",
+        "5"
+      ],
+      "answer": 0,
+      "explanation": "The address of x (5) is passed to fun(). *p is updated to 5 + 10 = 15 and returned, printing 15.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "c_cpp",
+        "pointers",
+        "output"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "programming_dsa",
+      "question": "Find Output: int main() { int x = 3, y = 2; if (x == 3) y = 2; else y = 3; cout << x << \" \" << y << endl; return 0; }",
+      "options": [
+        "3 3",
+        "3 2",
+        "2 3",
+        "3 1"
+      ],
+      "answer": 1,
+      "explanation": "Since x == 3 is true, y remains 2, so the program prints 3 2.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "c_cpp",
+        "control_flow",
+        "output"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "electronics_digital_os",
+      "question": "Which one is a Universal logic gate?",
+      "options": [
+        "NAND",
+        "AND",
+        "OR",
+        "NOT"
+      ],
+      "answer": 0,
+      "explanation": "NAND (and NOR) is a universal logic gate because all other basic gates can be constructed from it.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "digital_logic",
+        "universal_gate"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "programming_dsa",
+      "question": "Which data structure is preferred for Priority Queue?",
+      "options": [
+        "Heap Tree",
+        "Graph",
+        "Stack",
+        "Table"
+      ],
+      "answer": 0,
+      "explanation": "A Heap (specifically a binary heap tree) is the preferred and most efficient structure for implementing a priority queue.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "data_structures",
+        "priority_queue",
+        "heap"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "electronics_digital_os",
+      "question": "What is the work of a Rectifier?",
+      "options": [
+        "Converts DC to AC",
+        "Converts AC to DC",
+        "Stores Electrical Energy",
+        "Increases Voltage"
+      ],
+      "answer": 1,
+      "explanation": "A rectifier is an electrical device that converts alternating current (AC) into direct current (DC).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "rectifier"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "dbms_sql",
+      "question": "A to B transfer balance but not sent to B? Which property in ACID is responsible?",
+      "options": [
+        "Atomicity",
+        "Consistency",
+        "Isolation",
+        "Durability"
+      ],
+      "answer": 0,
+      "explanation": "Atomicity ensures a transaction is all-or-nothing; if a transfer debits A but fails before crediting B, the entire transaction is rolled back.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "dbms",
+        "acid",
+        "atomicity"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "software_engineering_gk_math",
+      "question": "What is the major drawback of waterfall Model?",
+      "options": [
+        "It is difficult to manage",
+        "It requires too many resources",
+        "It is inflexible and not suitable for changing requirements",
+        "It lacks proper documentation"
+      ],
+      "answer": 2,
+      "explanation": "The Waterfall model follows rigid sequential phases, making it inflexible and poorly suited for projects with evolving requirements.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "software_engineering",
+        "waterfall_model"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "electronics_digital_os",
+      "question": "In the given circuit, resistors of 10 Ohm, 20 Ohm, and 30 Ohm are connected in parallel, and a voltage source of 60V is applied across them. What is the equivalent current flowing from the voltage source?",
+      "options": [
+        "8 A",
+        "9 A",
+        "11 A",
+        "12 A"
+      ],
+      "answer": 3,
+      "explanation": "Printed answer key in the source is (d) 12 A (note: 60/10 + 60/20 + 60/30 = 6 + 3 + 2 = 11 A).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "parallel_resistors"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "electronics_digital_os",
+      "question": "A process needs I/O operations, it switches to",
+      "options": [
+        "Ready",
+        "Running",
+        "Waiting (Blocked)",
+        "Terminated"
+      ],
+      "answer": 2,
+      "explanation": "When a running process requests an I/O operation, it transitions to the Waiting (Blocked) state until the I/O completes.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "operating_systems",
+        "process_states"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "networking_security_cloud",
+      "question": "Which of the following is not a web server?",
+      "options": [
+        "Apache tomcat",
+        "PHP",
+        "Jetty",
+        "Tornado"
+      ],
+      "answer": 1,
+      "explanation": "PHP is a server-side scripting language, whereas Apache Tomcat, Jetty, and Tornado are web/application servers.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "web_technologies",
+        "web_server"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "dbms_sql",
+      "question": "Which clause is executed first in an SQL query?",
+      "options": [
+        "WHERE",
+        "SELECT",
+        "FROM",
+        "ORDER BY"
+      ],
+      "answer": 2,
+      "explanation": "In SQL logical query processing, the FROM clause is executed first to identify and load the source table(s).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "sql",
+        "execution_order"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "electronics_digital_os",
+      "question": "What should be true for a Zener Diode?",
+      "options": [
+        "Reverse bias for amplifying",
+        "Operates in forward bias only",
+        "Works in reverse breakdown region",
+        "Used for rectification"
+      ],
+      "answer": 2,
+      "explanation": "A Zener diode is designed to operate reliably in the reverse breakdown region for voltage regulation.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "zener_diode"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "dbms_sql",
+      "question": "Which of the following is a DML (Data Manipulation Language) command?",
+      "options": [
+        "CREATE",
+        "DELETE",
+        "DROP",
+        "ALTER"
+      ],
+      "answer": 1,
+      "explanation": "DELETE is a DML command used to remove rows, while CREATE, DROP, and ALTER are DDL commands.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "sql",
+        "dml"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "programming_dsa",
+      "question": "What is the worst case time complexity of inserting n elements into an empty linked list, if the linked list needs to be maintained in sorted order?",
+      "options": [
+        "Theta(n)",
+        "O(n log n)",
+        "n^2",
+        "O(1)"
+      ],
+      "answer": 2,
+      "explanation": "Inserting each element into a sorted linked list takes up to O(i) time for the i-th element, resulting in O(n^2) total worst-case time.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "data_structures",
+        "linked_list",
+        "time_complexity"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "programming_dsa",
+      "question": "Which one of the following is an application of Stack Data Structure?",
+      "options": [
+        "Managing function calls",
+        "The stock span problem",
+        "Arithmetic expression evaluation",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Stacks are used for function call management (call stack), the stock span problem, and arithmetic expression evaluation.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "data_structures",
+        "stack"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "programming_dsa",
+      "question": "What is the best way to implement priority queue?",
+      "options": [
+        "Array",
+        "Linked List",
+        "Heap",
+        "Stack"
+      ],
+      "answer": 2,
+      "explanation": "A Heap provides O(log n) insertion and extraction of the highest-priority element, making it the best implementation.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "data_structures",
+        "priority_queue",
+        "heap"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "networking_security_cloud",
+      "question": "What kind of encryption is used for securing emails in transit?",
+      "options": [
+        "Symmetric Encryption",
+        "Asymmetric Encryption",
+        "TLS (Transport Layer Security)",
+        "Hashing"
+      ],
+      "answer": 2,
+      "explanation": "Transport Layer Security (TLS) is the standard protocol used to encrypt and secure email communications in transit.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cyber_security",
+        "tls",
+        "email_security"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "networking_security_cloud",
+      "question": "Digital Signature uses which algorithm?",
+      "options": [
+        "AES",
+        "RSA",
+        "DES",
+        "Diffie-Hellman"
+      ],
+      "answer": 1,
+      "explanation": "Digital signatures rely on asymmetric algorithms such as RSA, DSA, or ECDSA.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cryptography",
+        "digital_signature",
+        "rsa"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "networking_security_cloud",
+      "question": "What does HTTP Status Code 500 indicate?",
+      "options": [
+        "Bad Request",
+        "Unauthorized Access",
+        "Internal Server Error",
+        "Not Found"
+      ],
+      "answer": 2,
+      "explanation": "HTTP 500 indicates an Internal Server Error—a generic catch-all error when the server encounters an unexpected condition.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "http",
+        "status_codes"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "dbms_sql",
+      "question": "Which one make data access from a database faster?",
+      "options": [
+        "Indexing",
+        "Normalization",
+        "Denormalization",
+        "All of the above"
+      ],
+      "answer": 0,
+      "explanation": "Indexing creates an auxiliary data structure (such as a B-tree) that speeds up query lookups and data retrieval.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "dbms",
+        "indexing"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "electronics_digital_os",
+      "question": "Priority Scheduling (Non-Preemptive) with No Arrival Time: Consider processes P1(BT=10, Priority=3), P2(BT=1, Priority=1), P3(BT=2, Priority=4), P4(BT=1, Priority=5), P5(BT=5, Priority=2). Using Non-Preemptive Priority Scheduling (lower number = higher priority), what is the Average Turnaround Time (TAT)?",
+      "options": [
+        "10",
+        "8.6",
+        "12",
+        "9.2"
+      ],
+      "answer": 2,
+      "explanation": "As marked in the source exam key, the answer is (c) 12 (execution order P2->P5->P1->P3->P4 gives completion times 1, 6, 16, 18, 19).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "operating_systems",
+        "priority_scheduling"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "electronics_digital_os",
+      "question": "What is the 2's complement of (65)_16 number?",
+      "options": [
+        "10011011",
+        "10011010",
+        "10001011",
+        "10011100"
+      ],
+      "answer": 0,
+      "explanation": "(65)_16 = 0110 0101 in 8-bit binary. 1's complement = 1001 1010. Adding 1 gives 2's complement = 10011011.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "number_systems",
+        "twos_complement"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "electronics_digital_os",
+      "question": "What does inductance depend on?",
+      "options": [
+        "Number of turns in the coil",
+        "Permeability of the core material",
+        "Cross-sectional area of the coil",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Inductance depends on the number of turns, core permeability, cross-sectional area, and length of the coil.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "inductance"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "electronics_digital_os",
+      "question": "Zener diode is a conducting device.",
+      "options": [
+        "Unidirectional",
+        "Bidirectional",
+        "Multidirectional",
+        "Tri-directional"
+      ],
+      "answer": 1,
+      "explanation": "A Zener diode conducts in forward bias like a regular diode and also conducts in reverse bias once the breakdown voltage is reached, making it bidirectional.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "zener_diode"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "programming_dsa",
+      "question": "Which of the following does NOT achieve encapsulation?",
+      "options": [
+        "Using private access specifier",
+        "Using classes in object-oriented programming",
+        "Using getter and setter methods",
+        "Using global variables"
+      ],
+      "answer": 3,
+      "explanation": "Global variables bypass data hiding and allow unrestricted access/modification from anywhere in the code, violating encapsulation.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "oop",
+        "encapsulation"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "networking_security_cloud",
+      "question": "Which algorithm is used in email security?",
+      "options": [
+        "AES",
+        "RSA",
+        "SHA",
+        "All of the above"
+      ],
+      "answer": 3,
+      "explanation": "Modern email security protocols combine AES (for payload encryption), RSA (for key exchange and signatures), and SHA (for integrity hashing).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cryptography",
+        "email_security"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "dbms_sql",
+      "question": "Which of the following is a command of Data Definition Language (DDL)?",
+      "options": [
+        "SELECT",
+        "INSERT",
+        "UPDATE",
+        "CREATE"
+      ],
+      "answer": 3,
+      "explanation": "CREATE is a DDL command used to define database objects such as tables and schemas.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "sql",
+        "ddl"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "software_engineering_gk_math",
+      "question": "Which connect the two Sea in Suez Canal?",
+      "options": [
+        "Arabian Sea and Mediterranean Sea",
+        "Mediterranean Sea and Red Sea",
+        "Persian Gulf and Black Sea",
+        "Black Sea and Arabian Sea"
+      ],
+      "answer": 1,
+      "explanation": "The Suez Canal connects the Mediterranean Sea and the Red Sea.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "general_knowledge",
+        "geography"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "software_engineering_gk_math",
+      "question": "Who is first ICC ODI men's world Cup winner captain?",
+      "options": [
+        "Clive Lloyd",
+        "Kapil Dev",
+        "Alan Border",
+        "Steve Waugh"
+      ],
+      "answer": 0,
+      "explanation": "Clive Lloyd captained the West Indies to win the inaugural 1975 ICC Men's ODI Cricket World Cup.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "general_knowledge",
+        "sports"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "software_engineering_gk_math",
+      "question": "Who won Nobel Peace prize in 2024?",
+      "options": [
+        "David Baker",
+        "John Jumper",
+        "Nihon Hidankyo",
+        "Gary Ruvkun"
+      ],
+      "answer": 2,
+      "explanation": "Nihon Hidankyo won the 2024 Nobel Peace Prize.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "general_knowledge",
+        "nobel_prize"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "software_engineering_gk_math",
+      "question": "The highest peak in Bangladesh is-",
+      "options": [
+        "Saka Haphong",
+        "Bijoy Tajingdong",
+        "Dumlong",
+        "Keokradong"
+      ],
+      "answer": 2,
+      "explanation": "As marked in the source exam key, the answer is (c) Dumlong.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "general_knowledge",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "software_engineering_gk_math",
+      "question": "Strasbourg belongs to which country?",
+      "options": [
+        "France",
+        "Germany",
+        "Canada",
+        "Russia"
+      ],
+      "answer": 0,
+      "explanation": "Strasbourg is a major city in eastern France.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "general_knowledge",
+        "geography"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "software_engineering_gk_math",
+      "question": "A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together?",
+      "options": [
+        "40 hours",
+        "4.5 hours",
+        "2.4 hours",
+        "5 hours"
+      ],
+      "answer": 2,
+      "explanation": "Combined rate = 1/4 + 1/6 = 5/12 tank/hour. Time = 12/5 = 2.4 hours.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "pipes_and_cisterns"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "software_engineering_gk_math",
+      "question": "A went 5 meters to the north, then 3 meters to the east, and then 2 meters to the south. What is the distance from A's starting point to his final position?",
+      "options": [
+        "4.24 meters",
+        "5.24 meters",
+        "3.24 meters",
+        "4 meters"
+      ],
+      "answer": 0,
+      "explanation": "Net north displacement = 5 - 2 = 3 m; east = 3 m. Distance = sqrt(3^2 + 3^2) = sqrt(18) ≈ 4.24 meters.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "geometry_direction"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "software_engineering_gk_math",
+      "question": "Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?",
+      "options": [
+        "25,000 TK",
+        "30,000 TK",
+        "35,000 TK",
+        "3,000 TK"
+      ],
+      "answer": 1,
+      "explanation": "Total spent = 30% + 20% + 10% = 60%. Remaining 40% = 12,000 TK, so total salary = 12,000 / 0.40 = 30,000 TK.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "percentages"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "software_engineering_gk_math",
+      "question": "The father's age is 36 and the son's age is 16. How many years ago was the father's age three times the son's age?",
+      "options": [
+        "6 years ago",
+        "36 years ago",
+        "12 years ago",
+        "4 years ago"
+      ],
+      "answer": 0,
+      "explanation": "Let x years ago: 36 - x = 3(16 - x) => 36 - x = 48 - 3x => 2x = 12 => x = 6 years ago.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "age_problems"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "software_engineering_gk_math",
+      "question": "There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Divide into groups of 3, 3, and 2: weigh 3 vs 3 first; then weigh 1 vs 1 from the heavier group (or the 2 remaining), requiring at most 2 weighings.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "logical_puzzle"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "programming_dsa",
+      "question": "Which of the following operators should be preferred to overload as a global function rather than a member method?",
+      "options": [
+        "Postfix ++",
+        "Comparison Operator",
+        "Insertion Operator <<",
+        "Prefix ++"
+      ],
+      "answer": 2,
+      "explanation": "The stream insertion operator (<<) has an ostream object as its left operand, so it must be overloaded as a non-member (global/friend) function.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cpp",
+        "operator_overloading"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "programming_dsa",
+      "question": "What are the advantages of Linear Search over Binary Search?",
+      "options": [
+        "The array is ordered.",
+        "Less number of comparison",
+        "Less time and space complexity",
+        "Linear search can be used irrespective of whether the array is sorted or not"
+      ],
+      "answer": 3,
+      "explanation": "Unlike Binary Search, Linear Search works on unsorted arrays as well as sorted arrays.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "algorithms",
+        "linear_search"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "software_engineering_gk_math",
+      "question": "Integration testing is the process of testing the _____ between two software units or modules.",
+      "options": [
+        "Performance",
+        "Functionality",
+        "Interface",
+        "Security"
+      ],
+      "answer": 2,
+      "explanation": "Integration testing focuses on verifying the interfaces and communication between combined software modules.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "software_testing",
+        "integration_testing"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "networking_security_cloud",
+      "question": "Digital signature uses which algorithm for encryption?",
+      "options": [
+        "Symmetric Key Algorithm",
+        "Asymmetric Key Algorithm",
+        "Hashing Algorithm only",
+        "Stream Cipher"
+      ],
+      "answer": 1,
+      "explanation": "Digital signatures use asymmetric (public-key) cryptography, signing with the sender's private key and verifying with the public key.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cryptography",
+        "digital_signature"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "electronics_digital_os",
+      "question": "Which device is needed to convert AC to DC?",
+      "options": [
+        "Transformer",
+        "Rectifier",
+        "Inverter",
+        "Amplifier"
+      ],
+      "answer": 1,
+      "explanation": "A rectifier converts alternating current (AC) to direct current (DC).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "rectifier"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "networking_security_cloud",
+      "question": "What is Docker Hub and Docker?",
+      "options": [
+        "Docker is a container platform, and Docker Hub is a cloud repository for Docker images",
+        "Docker is a virtual machine software, and Docker Hub is a database",
+        "Docker is a programming language, and Docker Hub is a code editor",
+        "Docker is a firewall, and Docker Hub is a security tool"
+      ],
+      "answer": 0,
+      "explanation": "Docker is an open-source containerization platform, and Docker Hub is a cloud-based registry/repository for sharing Docker images.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "devops",
+        "docker",
+        "docker_hub"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "programming_dsa",
+      "question": "Which sorting algorithm guarantees O(n log n) time complexity in the worst case?",
+      "options": [
+        "Quick Sort",
+        "Bubble Sort",
+        "Merge Sort",
+        "Insertion Sort"
+      ],
+      "answer": 2,
+      "explanation": "Merge Sort uses divide-and-conquer to guarantee O(n log n) time complexity in best, average, and worst cases.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "algorithms",
+        "merge_sort",
+        "time_complexity"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "networking_security_cloud",
+      "question": "An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?",
+      "options": [
+        "255.255.255.0",
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.254.0"
+      ],
+      "answer": 0,
+      "explanation": "A /24 CIDR network (subnet mask 255.255.255.0) provides 2^8 - 2 = 254 usable host addresses.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "networking",
+        "subnetting",
+        "cidr"
+      ]
+    }
+  ]
+}

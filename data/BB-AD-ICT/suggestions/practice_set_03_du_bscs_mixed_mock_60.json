@@ -1,0 +1,1238 @@
+{
+  "dataset_id": "bb_ad_ict_practice_simulation_mock_60",
+  "title": "Practice Set 03 | Dec 11 BB AD (ICT) Full Simulation Mock — DU + BSCS Blend (60 Qs)",
+  "description": "60-question timed dress rehearsal combining DU-style (BB AD ICT 2025) and BSCS-style (BB SO IT 2025 / Oct 2026) exam patterns. 100% disjoint from S-Tier Master Set and Practice Set 02.",
+  "topics": {
+    "networking_protocols": "Computer Networks & Protocols",
+    "dbms_sql": "DBMS & SQL",
+    "os_architecture_electronics": "OS, COA, Digital Logic & Electronics",
+    "dsa_programming_oop": "DSA, Programming & OOP",
+    "security_cloud_ai": "Cyber Security, Cloud & AI/ML",
+    "se_web_modern": "Software Engineering & Web Technologies",
+    "quant_banking_gk": "Bank IT Quant Math & Banking/IT GK"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "networking_protocols",
+      "question": "During a packet analysis using Wireshark, a sequence shows an ICMP packet with Type 3, Code 3. What does this message represent?",
+      "options": [
+        "Echo Request",
+        "Echo Reply",
+        "Time Exceeded: TIL expired in transit",
+        "Destination Unreachable: Port Unreachable"
+      ],
+      "answer": 3,
+      "explanation": "ICMP Type 3 indicates Destination Unreachable, and Code 3 specifies Port Unreachable.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "icmp",
+        "wireshark",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "networking_protocols",
+      "question": "An enterprise network experiences high jitter and packet drops on VoIP calls over a WAN link. Which Quality of Service (QoS) mechanism should be deployed so prioritize voice traffic into a strict priority queue?",
+      "options": [
+        "Weighted Random Early Detection (WRED)",
+        "Low Latency Queuing (LLQ)",
+        "Class-Based Weighted Fair Queuing (CBWFQ) without priority",
+        "Traffic Shaping with Leaky Bucket"
+      ],
+      "answer": 1,
+      "explanation": "Low Latency Queuing (LLQ) provides a strict priority queue for delay-sensitive traffic such as VoIP.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "qos",
+        "llq",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "networking_protocols",
+      "question": "Which protocol is used by network management applications to query and collect monitoring data from routers, switches, and servers?",
+      "options": [
+        "SMTP",
+        "SNMP",
+        "NTP",
+        "TFTP"
+      ],
+      "answer": 1,
+      "explanation": "SNMP (Simple Network Management Protocol) is an application-layer protocol (default UDP port 161) used to monitor and manage network devices.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "snmp",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "networking_protocols",
+      "question": "When using the command tcpdump -i eth0 -n \"tcp port 80 and host 192.168.1.100\" on a Linux server, what packet stream is captured?",
+      "options": [
+        "All UDP and TCP traffic originating from host 192.168.1.100",
+        "Only HTTP (TCP port 80) traffic involving host 192.168.1.100 on interface eth0, with IP resolution disabled",
+        "ICMP and TCP port 80 broadcast frames targeting interface eth0.",
+        "All traffic from 192.168.1.100 except port 80 HTTP requests."
+      ],
+      "answer": 1,
+      "explanation": "-i eth0 selects interface eth0, -n disables DNS/port name resolution, and the filter captures TCP port 80 traffic involving host 192.168.1.100.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "linux",
+        "tcpdump",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "networking_protocols",
+      "question": "Which layer of the TCP/IP model corresponds to the combined Data Link and Physical layers of the OSI model?",
+      "options": [
+        "Internet Layer",
+        "Network Access Layer",
+        "Transport Layer",
+        "Application Layer"
+      ],
+      "answer": 1,
+      "explanation": "The Network Access Layer in TCP/IP corresponds to OSI Layers 1 and 2.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "tcp_ip",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "networking_protocols",
+      "question": "Which IPv6 address type is equivalent to the IPv4 private addresses defined in RFC 1918?",
+      "options": [
+        "Global Unicast (2000::/3)",
+        "Unique Local (FC00::/7)",
+        "Link-Local (FE80::/10)",
+        "Multicast (FF00::/8)"
+      ],
+      "answer": 1,
+      "explanation": "IPv6 Unique Local Addresses (FC00::/7) are used for private internal networks like RFC 1918 IPv4 addresses.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ipv6",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "networking_protocols",
+      "question": "An engineer needs to configure an access list (ACL) to block standard web traffic (HTTP) targeting a specific web server host at 172.16.1.50. Which statement represents a valid extended ACL rule syntax?",
+      "options": [
+        "access-list 10 deny host 172.16.1.50 eq 80",
+        "access-list 101 deny tcp any host 172.16.1.50 eq 80",
+        "access-list 101 block http host 172.16.1.50",
+        "access-list 10 deny tcp host 172.16.1.50 any port 80"
+      ],
+      "answer": 1,
+      "explanation": "Extended ACLs use numbers 100-199 and specify protocol, source, destination, and port: access-list 101 deny tcp any host 172.16.1.50 eq 80.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "acl",
+        "cisco",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "networking_protocols",
+      "question": "An administrator is troubleshooting network connectivity and would like to view the path that packets are taking from workstation A to server 1. Which of the following command line tools is MOST appropriate to use?",
+      "options": [
+        "traceroute",
+        "dig",
+        "ping",
+        "route"
+      ],
+      "answer": 0,
+      "explanation": "traceroute (tracert on Windows) displays the hop-by-hop path packets take to a destination.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "traceroute",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "networking_protocols",
+      "question": "Which access control protocol is primarily implemented in legacy half-duplex wired Ethernet (IEEE 802.3)?",
+      "options": [
+        "CSMA/CD",
+        "CSMA/CA",
+        "Token Ring",
+        "TDMA"
+      ],
+      "answer": 0,
+      "explanation": "Classic Ethernet uses Carrier Sense Multiple Access with Collision Detection (CSMA/CD) to detect and abort collided transmissions.",
+      "difficulty": "easy",
+      "tags": [
+        "multiple_access",
+        "csma_cd",
+        "ethernet",
+        "ieee_802_3",
+        "from_repo_curated"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "networking_protocols",
+      "question": "How many duplicate ACKs must a TCP sender receive to trigger Fast Retransmit without waiting for the retransmission timer to expire?",
+      "options": [
+        "3 duplicate ACKs (4 identical ACKs total)",
+        "1 duplicate ACK",
+        "5 duplicate ACKs",
+        "10 duplicate ACKs"
+      ],
+      "answer": 0,
+      "explanation": "Receipt of 3 duplicate ACKs indicates that a specific segment was lost while later segments arrived safely, triggering immediate Fast Retransmit.",
+      "difficulty": "medium",
+      "tags": [
+        "congestion_control",
+        "fast_retransmit",
+        "duplicate_acks",
+        "tcp",
+        "from_repo_curated"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "dbms_sql",
+      "question": "Which of the following is a DML (Data Manipulation Language) command?",
+      "options": [
+        "CREATE",
+        "DELETE",
+        "DROP",
+        "ALTER"
+      ],
+      "answer": 1,
+      "explanation": "DELETE is a DML command used to remove rows, while CREATE, DROP, and ALTER are DDL commands.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "sql",
+        "dml",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "dbms_sql",
+      "question": "Which one make data access from a database faster?",
+      "options": [
+        "Indexing",
+        "Normalization",
+        "Denormalization",
+        "All of the above"
+      ],
+      "answer": 0,
+      "explanation": "Indexing creates an auxiliary data structure (such as a B-tree) that speeds up query lookups and data retrieval.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "dbms",
+        "indexing",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "dbms_sql",
+      "question": "Two transactions execute concurrently. One transaction updates an account balance, while another reads the balance before the first transaction commits. Which anomaly may occur if the second transaction reads the uncommitted value?",
+      "options": [
+        "Lost update",
+        "Dirty read",
+        "Phantom read",
+        "Deadlock"
+      ],
+      "answer": 1,
+      "explanation": "A Dirty Read occurs when a transaction reads data modified by another uncommitted transaction.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "concurrency",
+        "dirty_read",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "dbms_sql",
+      "question": "Which SQL statement removes all rows from a table while retaining the table structure?",
+      "options": [
+        "DROP TABLE",
+        "TRUNCATE TABLE",
+        "ALTER TABLE",
+        "CREATE TABLE"
+      ],
+      "answer": 1,
+      "explanation": "TRUNCATE TABLE removes all rows from a table while keeping the table schema intact.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "truncate",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "dbms_sql",
+      "question": "Which SQL command is used to give user permission to access a table?",
+      "options": [
+        "GRANT",
+        "REVOKE",
+        "COMMIT",
+        "CREATE"
+      ],
+      "answer": 0,
+      "explanation": "GRANT gives user privileges/permissions on database objects.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "sql",
+        "grant",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "dbms_sql",
+      "question": "What is the degree of a relation?",
+      "options": [
+        "The number of rows (tuples) in the given table",
+        "The number of attributes (columns) in the given table",
+        "The number of foreign keys in the database",
+        "The number of tables in the schema"
+      ],
+      "answer": 1,
+      "explanation": "In a relational database, the degree of a relation (table) is the total number of attributes (columns) in that table.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "dbms",
+        "relation_degree",
+        "attributes",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "dbms_sql",
+      "question": "When converting a 1:N binary relationship into relational tables, where should the foreign key be placed?",
+      "options": [
+        "In the 'many' side table",
+        "In the 'one' side table",
+        "In both tables simultaneously",
+        "In a newly created separate table"
+      ],
+      "answer": 0,
+      "explanation": "In a 1:N relationship mapping, the primary key of the 'one' side entity is placed as a foreign key inside the table representing the 'many' side.",
+      "difficulty": "medium",
+      "tags": [
+        "relational_mapping",
+        "foreign_key",
+        "one_to_many",
+        "from_repo_curated"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "dbms_sql",
+      "question": "Which of the following is not true about a Foreign Key?",
+      "options": [
+        "It enforces referential integrity",
+        "It can accept null values",
+        "It must be unique",
+        "It references a primary key in another table"
+      ],
+      "answer": 2,
+      "explanation": "A Foreign Key does not have to be unique; it can contain duplicate values to establish one-to-many relationships.",
+      "difficulty": "medium",
+      "tags": [
+        "foreign_key",
+        "referential_integrity",
+        "constraints",
+        "from_repo_curated"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "os_architecture_electronics",
+      "question": "Which of the following is classified as an internal interrupt?",
+      "options": [
+        "Interrupt caused by abnormal power condition",
+        "Interrupt caused by performing a divide-by-zero operation",
+        "Interrupt caused by completion of I/O",
+        "Interrupt caused by memory parity error"
+      ],
+      "answer": 1,
+      "explanation": "Divide-by-zero is an internal interrupt (software/CPU exception), whereas power failure, I/O completion, and memory parity error are external hardware interrupts.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "interrupts",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "os_architecture_electronics",
+      "question": "In a CPU, which of the following is a special register that contains the address of the next instruction to be fetched?",
+      "options": [
+        "Accumulator",
+        "Index register",
+        "Instruction register",
+        "Program counter"
+      ],
+      "answer": 3,
+      "explanation": "The Program Counter (PC) holds the memory address of the next instruction to be fetched.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "cpu_registers",
+        "program_counter",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "os_architecture_electronics",
+      "question": "Which of the following is a computer architecture in which a processor executes the same instruction on multiple data?",
+      "options": [
+        "MIMD",
+        "MISD",
+        "SIMD",
+        "SISD"
+      ],
+      "answer": 2,
+      "explanation": "SIMD (Single Instruction, Multiple Data) executes a single instruction simultaneously across multiple data elements.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "flynn_taxonomy",
+        "simd",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "os_architecture_electronics",
+      "question": "Which of the following is a computer architecture where multiple instruction stages execute in parallel by slightly offsetting the execution of different instructions?",
+      "options": [
+        "Multicore",
+        "Pipeline",
+        "RISC",
+        "VLIW"
+      ],
+      "answer": 1,
+      "explanation": "Pipelining overlaps the execution stages of multiple instructions like an assembly line to increase instruction throughput.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "computer_architecture",
+        "pipelining",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "os_architecture_electronics",
+      "question": "There are minor and major page faults in an Operating System (OS). Which of the following is an appropriate action of the OS when a major page fault occurs?",
+      "options": [
+        "Asking the user to input the instruction corresponding to the page",
+        "Looking for a page in CPU cache",
+        "Looking for a page in virtual memory on the hard disk",
+        "Looking for the missed block corresponding to the page"
+      ],
+      "answer": 2,
+      "explanation": "In a major page fault, the requested page is not in RAM, so the OS must retrieve it from secondary storage (virtual memory/swap space on disk).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "page_fault",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "os_architecture_electronics",
+      "question": "A real-time OS performs pre-emptive priority scheduling for tasks A and B, with A having higher priority. Which of the following is the action that the OS takes?",
+      "options": [
+        "When A is launched during B's execution, B is put into a ready state and A executes.",
+        "When A is launched during B's execution, B is put into a waiting state and A executes.",
+        "When B is launched during A's execution, A is put into a ready state and B executes.",
+        "When B is launched during A's execution, A is put into a waiting state and B executes."
+      ],
+      "answer": 0,
+      "explanation": "Because A has higher priority under preemptive scheduling, launching A preempts B: B returns to the ready state and A begins executing.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "operating_systems",
+        "priority_scheduling",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "os_architecture_electronics",
+      "question": "Which cache mapping technique allows a main-memory block to be placed in any cache line?",
+      "options": [
+        "Direct mapping",
+        "Set-associative mapping",
+        "Fully associative map",
+        "Fixed mapping"
+      ],
+      "answer": 2,
+      "explanation": "In fully associative mapping, any block of main memory can be placed in any available cache line.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "architecture",
+        "cache_mapping",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "os_architecture_electronics",
+      "question": "Requiring a process to request all its resources before execution begins prevents which deadlock condition?",
+      "options": [
+        "Mutual Exclusion",
+        "No preemption",
+        "Hold and wait",
+        "Circular wait"
+      ],
+      "answer": 2,
+      "explanation": "Requesting all required resources at once before execution begins prevents the Hold and Wait condition.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "deadlock",
+        "hold_and_wait",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "os_architecture_electronics",
+      "question": "In Linux system administration, which file contains the local host-to-IP address static mappings?",
+      "options": [
+        "/etc/resolv.conf",
+        "/etc/hosts",
+        "/etc/network/interfaces",
+        "/etc/nsswitch.conf"
+      ],
+      "answer": 1,
+      "explanation": "The /etc/hosts file stores static mappings between IP addresses and hostnames on a Linux system.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "linux",
+        "etc_hosts",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "os_architecture_electronics",
+      "question": "The dirty bit (d) is set, before which operation is carried out",
+      "options": [
+        "write",
+        "read",
+        "initialization",
+        "none of the mentioned"
+      ],
+      "answer": 0,
+      "explanation": "The dirty bit is set before a write operation is carried out on a page.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "os",
+        "virtual_memory",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "os_architecture_electronics",
+      "question": "In J-K Flip Flop, when J = 1 K = 1 which mode is used?",
+      "options": [
+        "Set Mode",
+        "Reset Mode",
+        "Toggle Mode",
+        "No Change Mode"
+      ],
+      "answer": 2,
+      "explanation": "When J=1 and K=1, the JK flip-flop operates in Toggle Mode.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "digital_logic",
+        "flip_flop",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "os_architecture_electronics",
+      "question": "A + AB = A; What type of theorem is this?",
+      "options": [
+        "Associative Theorem",
+        "Absorption Theorem",
+        "Distributive Theorem",
+        "Complement Theorem"
+      ],
+      "answer": 1,
+      "explanation": "A + AB = A is the Absorption Law/Theorem in Boolean algebra.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "digital_logic",
+        "boolean_algebra",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "dsa_programming_oop",
+      "question": "When sorting an array using randomized quicksort (pivot chosen randomly), what are its average-case and worst-case time complexities?",
+      "options": [
+        "O(n log n), O(n)",
+        "O(n log n), O(n)",
+        "O(n log n), O(n)",
+        "O(n log n), O(n^2)"
+      ],
+      "answer": 3,
+      "explanation": "Randomized Quicksort has an average-case time complexity of O(n log n) and a worst-case time complexity of O(n^2).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "algorithms",
+        "quicksort",
+        "time_complexity",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "dsa_programming_oop",
+      "question": "What are the advantages of Linear Search over Binary Search?",
+      "options": [
+        "The array is ordered.",
+        "Less number of comparison",
+        "Less time and space complexity",
+        "Linear search can be used irrespective of whether the array is sorted or not"
+      ],
+      "answer": 3,
+      "explanation": "Unlike Binary Search, Linear Search works on unsorted arrays as well as sorted arrays.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "algorithms",
+        "linear_search",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "dsa_programming_oop",
+      "question": "Which C function releases dynamically allocated memory?",
+      "options": [
+        "malloc()",
+        "calloc()",
+        "realloc()",
+        "free()"
+      ],
+      "answer": 3,
+      "explanation": "free() deallocates dynamically allocated memory in C.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "c_programming",
+        "memory",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "dsa_programming_oop",
+      "question": "Which algorithm is most suitable for finding the shortest path between two vertices in an unweighted graph?",
+      "options": [
+        "Prim's algorithm",
+        "Depth-First Search (DFS)",
+        "Breadth-First Search (BFS)",
+        "Kruskal's algorithm"
+      ],
+      "answer": 2,
+      "explanation": "BFS explores vertices level by level, guaranteeing the shortest path in an unweighted graph.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "bfs",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "dsa_programming_oop",
+      "question": "Which algorithmic technique is commonly used to solve the 0/1 Knapsack problem optimally when the capacity is a manageable integer?",
+      "options": [
+        "Greedy selection by value-to-weight ratio",
+        "Dynamic programming",
+        "Depth-first search without pruning",
+        "Binary search"
+      ],
+      "answer": 1,
+      "explanation": "Dynamic programming solves the 0/1 Knapsack problem optimally in pseudo-polynomial time.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "dynamic_programming",
+        "knapsack",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "dsa_programming_oop",
+      "question": "Which algorithm is commonly used to find strongly connected components in a directed graph?",
+      "options": [
+        "Prim's algorithm",
+        "Kruskal's algorithm",
+        "Tarjan's algorithm",
+        "A* search"
+      ],
+      "answer": 2,
+      "explanation": "Tarjan's algorithm finds Strongly Connected Components (SCCs) in a directed graph in linear time.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "tarjan",
+        "scc",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "dsa_programming_oop",
+      "question": "Which types of members can't be accessed in derived classes of a base class?",
+      "options": [
+        "Private Member",
+        "Public Member",
+        "Protected Member",
+        "Static Public Member"
+      ],
+      "answer": 0,
+      "explanation": "Private members of a base class are accessible only within that base class itself and cannot be directly accessed in derived classes.",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "oop",
+        "inheritance",
+        "private_member",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "dsa_programming_oop",
+      "question": "What is the minimum number of nodes for a binary tree of height h?",
+      "options": [
+        "2^h",
+        "2^(h+1) - 1",
+        "h + 1",
+        "2h"
+      ],
+      "answer": 2,
+      "explanation": "For a binary tree of height h (counting edges from root to deepest leaf), the minimum number of nodes is h + 1 (a skewed tree).",
+      "difficulty": "medium",
+      "tags": [
+        "BCC_AP_2023",
+        "data_structures",
+        "binary_tree",
+        "minimum_nodes",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "dsa_programming_oop",
+      "question": "What data structure is often results in a time-space tradeoff by using extra memory to speed up operations?",
+      "options": [
+        "Arrays",
+        "Hash tables",
+        "Stacks",
+        "Queues"
+      ],
+      "answer": 1,
+      "explanation": "Hash tables trade extra memory for O(1) average lookup/insert/delete.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "data_structures",
+        "hash_table",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "dsa_programming_oop",
+      "question": "Which shortest-path algorithm can handle negative edge weights (without negative cycles)?",
+      "options": [
+        "Dijkstra",
+        "BFS",
+        "Bellman-Ford",
+        "Prim"
+      ],
+      "answer": 2,
+      "explanation": "The Bellman-Ford dynamic programming algorithm calculates single-source shortest paths on graphs with negative edge weights and can detect negative cycles.",
+      "difficulty": "easy",
+      "tags": [
+        "algorithms",
+        "shortest_path",
+        "bellman_ford",
+        "negative_weights",
+        "from_repo_curated"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "security_cloud_ai",
+      "question": "What kind of encryption is used for securing emails in transit?",
+      "options": [
+        "Symmetric Encryption",
+        "Asymmetric Encryption",
+        "TLS (Transport Layer Security)",
+        "Hashing"
+      ],
+      "answer": 2,
+      "explanation": "Transport Layer Security (TLS) is the standard protocol used to encrypt and secure email communications in transit.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "cyber_security",
+        "tls",
+        "email_security",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "security_cloud_ai",
+      "question": "Which of the following is the appropriate description of a hot site in a backup configuration?",
+      "options": [
+        "A shared site prepared for loading backup data and programs after failure",
+        "A standby site updated in real time via network, allowing immediate resumption",
+        "A spare site prepared beforehand where hardware and backups are loaded manually",
+        "A spare site with hardware only, backups restored when failure occurs"
+      ],
+      "answer": 1,
+      "explanation": "A hot site is a fully operational standby backup facility with hardware, software, and real-time synchronized data allowing immediate failover.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "disaster_recovery",
+        "hot_site",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "security_cloud_ai",
+      "question": "In an LLM, a token is:",
+      "options": [
+        "A password for API access",
+        "A unit of text the model processes",
+        "A neural network layer",
+        "A GPU instruction"
+      ],
+      "answer": 1,
+      "explanation": "In Large Language Models (LLMs), a token is a small unit of text (such as a word or subword) processed by the model.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "ai",
+        "llm",
+        "token",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "security_cloud_ai",
+      "question": "In the Model Context Protocol, the component that exposes tools, resources, and prompts to an AI application is the:",
+      "options": [
+        "MCP server",
+        "Vector database",
+        "Tokenizer",
+        "Reranker"
+      ],
+      "answer": 0,
+      "explanation": "In the Model Context Protocol (MCP), the MCP Server exposes tools, resources, and prompts to an AI application (MCP Client).",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "ai",
+        "mcp",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "security_cloud_ai",
+      "question": "What is the principle of least privilege?",
+      "options": [
+        "Every user receives administrator access",
+        "All services must run as root",
+        "Users and processes receive only the permissions necessary for their tasks",
+        "Passwords should never expire"
+      ],
+      "answer": 2,
+      "explanation": "The Principle of Least Privilege grants only the minimum permissions required to perform a task.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "least_privilege",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "security_cloud_ai",
+      "question": "An administrator executes a packet capture using Wireshark and notices TCP flags set to SYN followed by SYN-ACK, but the client repeatedly sends RST instead of ACK. What condition does this pattern most strongly indicate?",
+      "options": [
+        "Normal 3-way TCP handshake completion",
+        "Port scanning or host discovery activity",
+        "DNS cache poisoning attack",
+        "Maximum Transmission Unit (MTU) path discovery"
+      ],
+      "answer": 1,
+      "explanation": "Sending RST instead of completing the 3-way handshake with ACK after receiving SYN-ACK is characteristic of half-open (SYN) port scanning or host discovery.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "wireshark",
+        "port_scanning",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "security_cloud_ai",
+      "question": "Which Wireless LAN (WLAN) security standard introduced Counter Mode CBC-MAC Protocol (CCMP) with AES encryption?",
+      "options": [
+        "WEP",
+        "WPA",
+        "WPA2",
+        "WPS"
+      ],
+      "answer": 2,
+      "explanation": "WPA2 introduced AES-CCMP for stronger wireless encryption.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "wpa2",
+        "wireless",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "security_cloud_ai",
+      "question": "Which concept ensures that a sender cannot deny having sent a message?",
+      "options": [
+        "Confidentiality",
+        "Integrity",
+        "Non-repudiation",
+        "Availability"
+      ],
+      "answer": 2,
+      "explanation": "Non-repudiation ensures a sender cannot deny sending a message.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "security",
+        "non_repudiation",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "se_web_modern",
+      "question": "Testing performed to decide whether a system meets the customer's requirements and can be accepted is:",
+      "options": [
+        "Unit testing",
+        "Integration testing",
+        "Acceptance testing",
+        "Regression testing"
+      ],
+      "answer": 2,
+      "explanation": "Acceptance Testing verifies customer requirements and determines whether the software system meets business needs and is ready for acceptance.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "testing",
+        "acceptance_testing",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "se_web_modern",
+      "question": "Which pattern ensures a class has only one instance with a global access point?",
+      "options": [
+        "Factory Method",
+        "Builder",
+        "Singleton",
+        "Decorator"
+      ],
+      "answer": 2,
+      "explanation": "The Singleton design pattern ensures a class has only one instance and provides a global point of access to it.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "design_patterns",
+        "singleton",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "se_web_modern",
+      "question": "Each time a new discount type is added, developers edit an existing if-else chain in Pricing Service. Which principle is mainly violated?",
+      "options": [
+        "Liskov Substitution",
+        "Interface Segregation",
+        "DRY",
+        "Open/Closed"
+      ],
+      "answer": 3,
+      "explanation": "The Open/Closed Principle (OCP) states that software entities should be open for extension but closed for modification.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "solid",
+        "ocp",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "se_web_modern",
+      "question": "A REST API successfully creates a new resource in response to a POST request. The most appropriate status code is:",
+      "options": [
+        "200",
+        "201",
+        "301",
+        "401"
+      ],
+      "answer": 1,
+      "explanation": "HTTP 201 Created indicates that a request has succeeded and led to the creation of a new resource.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "web",
+        "rest_api",
+        "http_status",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "se_web_modern",
+      "question": "What does a WebSocket connection support?",
+      "options": [
+        "One-way file storage",
+        "Persistent two-way communication",
+        "Static HTML only",
+        "IP address allocation"
+      ],
+      "answer": 1,
+      "explanation": "WebSocket provides persistent, full-duplex two-way communication over a single connection.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "websocket",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "se_web_modern",
+      "question": "Which REST constraint requires each request to contain the information needed to process it?",
+      "options": [
+        "Layered system",
+        "Statelessness",
+        "Code on demand",
+        "Uniform interface"
+      ],
+      "answer": 1,
+      "explanation": "Statelessness requires each client request to carry all information needed to process it.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "web",
+        "rest",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "quant_banking_gk",
+      "question": "What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?",
+      "options": [
+        "1/4",
+        "5/16",
+        "3/8",
+        "5/8"
+      ],
+      "answer": 1,
+      "explanation": "Total outcomes = 2^4 = 16. Favorable outcomes for at least 3 heads: C(4,3) + C(4,4) = 4 + 1 = 5. Probability = 5/16.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "probability",
+        "math",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "quant_banking_gk",
+      "question": "P, Q, and R are propositions. It is known that P is true and both '(not P) or Q' and '(not Q) or R' are true. Which combination of truth values of Q and R is correct?",
+      "options": [
+        "False False",
+        "False True",
+        "True False",
+        "True True"
+      ],
+      "answer": 3,
+      "explanation": "Since P is True, (not P) is False, so Q must be True for '(not P) or Q' to hold. Since Q is True, (not Q) is False, so R must be True.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "discrete_math",
+        "propositional_logic",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "quant_banking_gk",
+      "question": "The ratio of milk to water in a mixture is 7:4. If 18 liters of water are added, the ratio becomes 7:10. The original quantity of milk was:",
+      "options": [
+        "21 liters",
+        "28 liters",
+        "35 liters",
+        "42 liters"
+      ],
+      "answer": 0,
+      "explanation": "Water increases from 4x to 10x (+6x = 18 => x = 3). Milk = 7x = 21 liters.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "ratio",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "quant_banking_gk",
+      "question": "A job can be finished in 40 days by either 3 men or 5 boys. How long will 6 men and 10 boys take to finish it together?",
+      "options": [
+        "10 days",
+        "8 days",
+        "12 days",
+        "15 days"
+      ],
+      "answer": 0,
+      "explanation": "6 men = 2*(3 men) and 10 boys = 2*(5 boys), so together they equal 4 times the work rate: 40 / 4 = 10 days.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "time_work",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "quant_banking_gk",
+      "question": "The previous name of Bangladesh Bank was-",
+      "options": [
+        "Federal Bank of Pakistan",
+        "Reserve Bank of Pakistan",
+        "State Bank of Pakistan",
+        "National Bank of Pakistan"
+      ],
+      "answer": 2,
+      "explanation": "Before independence, the central bank operating in East Pakistan was the State Bank of Pakistan.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "gk",
+        "banking",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "quant_banking_gk",
+      "question": "Which index is primarily used to measure the inflation rate in a country?",
+      "options": [
+        "GDP",
+        "CPI",
+        "FDI",
+        "HDI"
+      ],
+      "answer": 1,
+      "explanation": "Consumer Price Index (CPI) is used to measure inflation.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "economy",
+        "from_past_paper"
+      ]
+    }
+  ]
+}

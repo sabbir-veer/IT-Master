@@ -1,0 +1,1290 @@
+{
+  "dataset_id": "bb_ad_ict_repeated_goldmine_60",
+  "title": "Repeated Questions Goldmine | Most Recurring Bank IT Concepts (60 Qs)",
+  "description": "60 canonical, deduplicated questions representing every concept that repeated across multiple Bangladesh Bank & Combined Bank IT past papers (2016–2026) and your study bank, with exact exam citations.",
+  "topics": {
+    "tier1_3plus_exams": "Ultra-High Repeats (Appeared in 3–7 Past Exams)",
+    "tier2_2_exams_core": "Direct 2-Exam Past-Paper Repeats (Core CS & IT)",
+    "tier3_repo_hotspots": "Cross-Dataset Hotspots (Past Papers + Mocks + Study Banks)",
+    "tier4_math_repeats": "Repeated Bank IT Quantitative Math Templates"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "tier1_3plus_exams",
+      "question": "What is the default port number for HTTPS?",
+      "options": [
+        "21",
+        "25",
+        "80",
+        "443"
+      ],
+      "answer": 3,
+      "explanation": "HTTPS uses TCP port 443 by default. [4 Past Exams: CB AP Oct 2026, CB SO IT May 2026, CB SO IT Jul 2026, Officer IT 2026 (HTTP/HTTPS ports)]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "ports",
+        "https",
+        "s_tier_repeat",
+        "repeat_4_exams"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "tier1_3plus_exams",
+      "question": "Port number for HTTP is:",
+      "options": [
+        "21",
+        "25",
+        "80",
+        "443"
+      ],
+      "answer": 2,
+      "explanation": "HTTP uses port 80 by default. [HTTP/HTTPS port pair tested across 4 past papers]",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "http",
+        "ports",
+        "s_tier_repeat",
+        "repeat_4_exams"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "tier1_3plus_exams",
+      "question": "What is the standard port number used by Secure Shell (SSH) for encrypted remote access?",
+      "options": [
+        "Port 20",
+        "Port 22",
+        "Port 25",
+        "Port 443"
+      ],
+      "answer": 1,
+      "explanation": "SSH uses TCP port 22 by default. [SSH/Port 22 tested in CB SO ANE/ANSE Oct 2026 (2x) & Officer IT 2026 (2x)]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ssh",
+        "ports",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "tier1_3plus_exams",
+      "question": "What is the function of a firewall?",
+      "options": [
+        "Assigning dynamic IP addresses to hosts",
+        "Compiling source code into machine code",
+        "Network monitoring, filtering, and controlling of incoming and outgoing traffic",
+        "Translating domain names to IP addresses"
+      ],
+      "answer": 2,
+      "explanation": "A firewall monitors, filters, and controls incoming and outgoing network traffic based on predetermined security rules. [5 Past Exams: BCC AP 2023, CB SO ANE/ANSE Oct 2026, CB SO IT May 2026, CB SO IT Jul 2026, Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "cyber_security",
+        "firewall",
+        "traffic_filtering",
+        "s_tier_repeat",
+        "repeat_5_exams"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "tier1_3plus_exams",
+      "question": "Which OSI layer is responsible for routing packets between networks?",
+      "options": [
+        "Physical layer",
+        "Data Link layer",
+        "Network layer",
+        "Presentation layer"
+      ],
+      "answer": 2,
+      "explanation": "The Network layer (Layer 3) handles logical addressing and routing packets between different networks. [4 Past Exams: CB AP Oct 2026, CB SO IT May 2026, Officer IT 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "osi_model",
+        "s_tier_repeat",
+        "repeat_4_exams"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "tier1_3plus_exams",
+      "question": "Which normal form primarily eliminates partial functional dependencies on a candidate key?",
+      "options": [
+        "First Normal Form (1NF)",
+        "Second Normal Form (2NF)",
+        "Third Normal Form (3NF)",
+        "Boyce-Codd Normal Form (BCNF)"
+      ],
+      "answer": 1,
+      "explanation": "Second Normal Form (2NF) removes partial functional dependencies. [4 Past Exams: CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, CB SO IT May 2026, BCC AP 2023 + Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "normalization",
+        "2nf",
+        "s_tier_repeat",
+        "repeat_4_exams"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "tier1_3plus_exams",
+      "question": "A to B transfer balance but not sent to B? Which property in ACID is responsible?",
+      "options": [
+        "Atomicity",
+        "Consistency",
+        "Isolation",
+        "Durability"
+      ],
+      "answer": 0,
+      "explanation": "Atomicity ensures a transaction is all-or-nothing; if a transfer debits A but fails before crediting B, the entire transaction is rolled back. [5 Past Exams: BB AD ICT Feb 2025, CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, BCC AP 2023, Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "dbms",
+        "acid",
+        "atomicity",
+        "s_tier_repeat",
+        "repeat_5_exams"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "tier1_3plus_exams",
+      "question": "What is the 'D' in ACID property in database?",
+      "options": [
+        "Distribution",
+        "Durability",
+        "Dependency",
+        "Deadlock"
+      ],
+      "answer": 1,
+      "explanation": "In ACID (Atomicity, Consistency, Isolation, Durability), 'D' stands for Durability, guaranteeing that committed transactions persist even after system crashes. [ACID Durability/Full form repeated in BCC AP 2023, Officer IT 2026, Practice Set 388]",
+      "difficulty": "easy",
+      "tags": [
+        "BCC_AP_2023",
+        "dbms",
+        "acid",
+        "durability",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "tier1_3plus_exams",
+      "question": "What is the full form of DHCP?",
+      "options": [
+        "Dynamic Host Configuration Protocol",
+        "Digital Host Configuration Protocol",
+        "Dynamic Hardware Communication Protocol",
+        "Data Host Communication Process"
+      ],
+      "answer": 0,
+      "explanation": "DHCP stands for Dynamic Host Configuration Protocol. [DHCP tested in CB SO ANE/ANSE Oct 2026 (2x), CB SO IT May 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "dhcp",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "tier1_3plus_exams",
+      "question": "How many usable host addresses are there in a /26 IPv4 subnet?",
+      "options": [
+        "30",
+        "64",
+        "126",
+        "62"
+      ],
+      "answer": 3,
+      "explanation": "A /26 IPv4 subnet has 32 - 26 = 6 host bits, giving 2^6 - 2 = 62 usable host addresses. [IPv4 CIDR usable hosts tested across BB AD ICT Feb 2025, CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, CB SO IT May 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "networking",
+        "subnetting",
+        "cidr",
+        "s_tier_repeat",
+        "repeat_4_exams"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "tier1_3plus_exams",
+      "question": "What is the maximum number of usable host addresses in IPv4 subnet with a mask of /27?",
+      "options": [
+        "14",
+        "30",
+        "32",
+        "62"
+      ],
+      "answer": 1,
+      "explanation": "A /27 subnet has 32 - 27 = 5 host bits, yielding 2^5 - 2 = 30 usable host addresses. [/27 = 30 usable hosts tested in CB SO ANE/ANSE Oct 2026, Mock 01, Networking Batch 2/3]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "subnetting",
+        "cidr",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "tier1_3plus_exams",
+      "question": "Which technique is commonly used to protect stored passwords against offline guessing attacks?",
+      "options": [
+        "Store passwords in plaintext",
+        "Use reversible encryption alone",
+        "Use a unique salt and a password-hashing",
+        "None"
+      ],
+      "answer": 2,
+      "explanation": "Using a unique random salt per password combined with a slow password-hashing algorithm (e.g., Argon2id, bcrypt, scrypt) protects against offline guessing and rainbow table attacks. [Salted password hashing repeated in 3 2026 exams: CB SO ANE/ANSE Oct 2026, CB SO IT May 2026, CB SO IT Jul 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "security",
+        "password_hashing",
+        "salt",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "tier1_3plus_exams",
+      "question": "Integration testing is the process of testing the _____ between two software units or modules.",
+      "options": [
+        "Performance",
+        "Functionality",
+        "Interface",
+        "Security"
+      ],
+      "answer": 2,
+      "explanation": "Integration testing focuses on verifying the interfaces and communication between combined software modules. [Integration Testing repeated in BB AD ICT Feb 2025, BB SO IT BSCS Oct 2025, CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "software_testing",
+        "integration_testing",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "tier1_3plus_exams",
+      "question": "Which CPU scheduling algorithm may cause starvation of low-priority processes?",
+      "options": [
+        "First-Come, First-Served (FCFS)",
+        "Round Robin",
+        "Shortest Remaining Time First with aging",
+        "Priority Scheduling"
+      ],
+      "answer": 3,
+      "explanation": "Priority Scheduling can starve low-priority processes if high-priority processes continually arrive. [Priority scheduling starvation repeated in CB AP Oct 2026, CB SO IT Jul 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "cpu_scheduling",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "tier1_3plus_exams",
+      "question": "Which RAID level uses block-level striping with distributed parity and can tolerate one disk failure?",
+      "options": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "answer": 2,
+      "explanation": "RAID 5 uses block-level striping with distributed parity and tolerates a single disk failure. [RAID levels tested in BB SO IT BSCS Oct 2025 (3x), CB AP Oct 2026, CB SO IT May 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "storage",
+        "raid",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "tier1_3plus_exams",
+      "question": "Which data structure follows the LIFO principle?",
+      "options": [
+        "Queue",
+        "Stack",
+        "Linked list",
+        "Tree"
+      ],
+      "answer": 1,
+      "explanation": "A Stack follows the Last-In, First-Out (LIFO) principle (note: the source prints 'Ans: a' as a typo, whereas Queue is FIFO). [Stack LIFO/Recursion/Parentheses tested across 6 past papers!]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dsa",
+        "stack",
+        "lifo",
+        "s_tier_repeat",
+        "repeat_6_exams"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "tier1_3plus_exams",
+      "question": "Which data structure is generally used for implementing recursion?",
+      "options": [
+        "Stack",
+        "Queue",
+        "List",
+        "Array"
+      ],
+      "answer": 0,
+      "explanation": "The call stack stores activation records/return addresses for recursion. [Stack for recursion repeated in CB AP Oct 2026, Officer IT 2026, BCC AP 2023, BB AD ICT 2025]",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "data_structures",
+        "stack",
+        "recursion",
+        "s_tier_repeat",
+        "repeat_4_exams"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "tier1_3plus_exams",
+      "question": "What is the decimal equivalent of the binary number 101101?",
+      "options": [
+        "35",
+        "43",
+        "45",
+        "53"
+      ],
+      "answer": 2,
+      "explanation": "101101_2 = 32 + 8 + 4 + 1 = 45. [Binary/Hex/Octal conversion appeared in 7 of 10 past papers (13 questions total)!]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "number_system",
+        "binary",
+        "s_tier_repeat",
+        "repeat_7_exams"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "tier1_3plus_exams",
+      "question": "Renting virtual machines, storage, and networks while managing the OS and applications yourself is:",
+      "options": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "DBaaS"
+      ],
+      "answer": 2,
+      "explanation": "In Infrastructure as a Service (IaaS), the provider supplies virtualized compute, storage, and networking, while the user manages the OS and applications. [IaaS repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "cloud",
+        "iaas",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "tier1_3plus_exams",
+      "question": "Supervised learning means training a model on:",
+      "options": [
+        "Unlabelled data to find clusters",
+        "Rewards only, with no examples",
+        "Labelled input-output examples",
+        "Data with no target at all"
+      ],
+      "answer": 2,
+      "explanation": "Supervised learning trains models using labelled datasets containing both inputs and their corresponding target outputs. [Supervised Learning repeated in BB SO IT BSCS Oct 2025, CB AP Oct 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "ai",
+        "machine_learning",
+        "supervised_learning",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "tier2_2_exams_core",
+      "question": "Which data structure is preferred for Priority Queue?",
+      "options": [
+        "Heap Tree",
+        "Graph",
+        "Stack",
+        "Table"
+      ],
+      "answer": 0,
+      "explanation": "A Heap (specifically a binary heap tree) is the preferred and most efficient structure for implementing a priority queue. [Repeated in BB AD ICT Feb 2025 (2x!) & CB AP Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "data_structures",
+        "priority_queue",
+        "heap",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "tier2_2_exams_core",
+      "question": "Which sorting algorithm guarantees O(n log n) time complexity in the worst case?",
+      "options": [
+        "Quick Sort",
+        "Bubble Sort",
+        "Merge Sort",
+        "Insertion Sort"
+      ],
+      "answer": 2,
+      "explanation": "Merge Sort uses divide-and-conquer to guarantee O(n log n) time complexity in best, average, and worst cases. [Repeated in BB AD ICT Feb 2025 & CB AP Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "algorithms",
+        "merge_sort",
+        "time_complexity",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "tier2_2_exams_core",
+      "question": "Which of the following does NOT achieve encapsulation?",
+      "options": [
+        "Using private access specifier",
+        "Using classes in object-oriented programming",
+        "Using getter and setter methods",
+        "Using global variables"
+      ],
+      "answer": 3,
+      "explanation": "Global variables bypass data hiding and allow unrestricted access/modification from anywhere in the code, violating encapsulation. [Global variables violating encapsulation repeated in BB AD ICT Feb 2025 & BCC AP 2023]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "oop",
+        "encapsulation",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "tier2_2_exams_core",
+      "question": "Which of the following is not a web server?",
+      "options": [
+        "Apache tomcat",
+        "PHP",
+        "Jetty",
+        "Tornado"
+      ],
+      "answer": 1,
+      "explanation": "PHP is a server-side scripting language, whereas Apache Tomcat, Jetty, and Tornado are web/application servers. [Not a web server / browser trap repeated in BB AD ICT Feb 2025 & CB SO IT May 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "web_technologies",
+        "web_server",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "tier2_2_exams_core",
+      "question": "What is the work of a Rectifier?",
+      "options": [
+        "Converts DC to AC",
+        "Converts AC to DC",
+        "Stores Electrical Energy",
+        "Increases Voltage"
+      ],
+      "answer": 1,
+      "explanation": "A rectifier is an electrical device that converts alternating current (AC) into direct current (DC). [Asked TWICE in BB AD ICT Feb 2025 (Q005 & Q042)]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "rectifier",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "tier2_2_exams_core",
+      "question": "Which of the following is a database key used to link one table to another?",
+      "options": [
+        "Primary key",
+        "Candidate key",
+        "Foreign key",
+        "Composite key"
+      ],
+      "answer": 2,
+      "explanation": "A foreign key links tables by referencing the primary key of another table. [Foreign Key repeated in BB SO IT BSCS Oct 2025 (2x), CB AP Oct 2026, db-keys, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "dbms",
+        "foreign_key",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "tier2_2_exams_core",
+      "question": "The two phase locking protocol consists of ______",
+      "options": [
+        "growing & shrinking phase",
+        "shrinking & creation phase",
+        "creation & growing phase",
+        "destruction & creation phase"
+      ],
+      "answer": 0,
+      "explanation": "Two-Phase Locking (2PL) consists of a Growing phase (acquire locks) and a Shrinking phase (release locks). [2PL Growing & Shrinking Phase repeated verbatim in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "dbms",
+        "2pl",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "tier2_2_exams_core",
+      "question": "Which algorithm finds the shortest paths from a single source in a graph with non-negative edge weights?",
+      "options": [
+        "Prim's algorithm",
+        "Kruskal's algorithm",
+        "Dijkstra's algorithm",
+        "Binary search"
+      ],
+      "answer": 2,
+      "explanation": "Dijkstra's algorithm computes single-source shortest paths for graphs with non-negative edge weights. [Dijkstra repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "dijkstra",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "tier2_2_exams_core",
+      "question": "Which SQL command retrieves data from a database?",
+      "options": [
+        "UPDATE",
+        "DELETE",
+        "SELECT",
+        "INSERT"
+      ],
+      "answer": 2,
+      "explanation": "SELECT retrieves rows from database tables. [SQL SELECT repeated in CB AP Oct 2026 & CB SO IT May 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "select",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "tier2_2_exams_core",
+      "question": "Which SQL clause filters grouped results based on an aggregate condition?",
+      "options": [
+        "WHERE",
+        "ORDER BY",
+        "HAVING",
+        "DISTINCT"
+      ],
+      "answer": 2,
+      "explanation": "HAVING filters grouped rows after GROUP BY based on aggregate conditions. [SQL HAVING repeated in CB AP Oct 2026 & Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "having",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "tier2_2_exams_core",
+      "question": "Which of the following is private to each thread within a process?",
+      "options": [
+        "Heap",
+        "Global variables",
+        "Code segment",
+        "Stack"
+      ],
+      "answer": 3,
+      "explanation": "Each thread maintains its own private stack, while heap, global variables, and code are shared. [Thread private Stack repeated verbatim in CB AP Oct 2026 & Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "threads",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "tier2_2_exams_core",
+      "question": "Which command-line tool provides active socket connections, listening ports, and routing tables on Linux/Windows hosts?",
+      "options": [
+        "dig",
+        "ipconfig",
+        "netstat",
+        "arp"
+      ],
+      "answer": 2,
+      "explanation": "netstat displays active network connections, listening ports, and routing tables on Linux and Windows hosts. [netstat repeated in CB SO ANE/ANSE Oct 2026, Officer IT 2026, Networking Batch 6]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "netstat",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "tier2_2_exams_core",
+      "question": "Which of the following is the fastest storage location?",
+      "options": [
+        "L2 cache",
+        "CPU register",
+        "RAM",
+        "Hard disk"
+      ],
+      "answer": 1,
+      "explanation": "CPU registers are built inside the CPU core and provide the fastest access speed. [CPU Registers fastest memory repeated in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "architecture",
+        "memory_hierarchy",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "tier2_2_exams_core",
+      "question": "The expression A + A' B simplifies to:",
+      "options": [
+        "A",
+        "A'B",
+        "AB",
+        "A + B"
+      ],
+      "answer": 3,
+      "explanation": "A + A'B = (A + A')(A + B) = 1(A + B) = A + B. [Boolean simplification A + A'B = A + B repeated in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "digital_logic",
+        "boolean_algebra",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "tier2_2_exams_core",
+      "question": "In Scrum, a fixed-length iteration that produces a potentially shippable increment is called a:",
+      "options": [
+        "Backlog",
+        "Sprint",
+        "Epic",
+        "Burndown"
+      ],
+      "answer": 1,
+      "explanation": "In Scrum, a Sprint is a fixed-length development cycle (usually 1-4 weeks) that produces a potentially shippable product increment. [Scrum Sprint repeated in BB SO IT BSCS Oct 2025 & CB AP Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "scrum",
+        "sprint",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "tier2_2_exams_core",
+      "question": "Which architecture decomposes an application into small, independently deployable services?",
+      "options": [
+        "Microservices",
+        "Monolithic",
+        "Layered",
+        "Peer-to-peer"
+      ],
+      "answer": 0,
+      "explanation": "Microservices architecture decomposes an application into small, independently deployable services. [Microservices independent deployment repeated in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "microservices",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "tier2_2_exams_core",
+      "question": "Which OOP concept allows the same interface or method call to exhibit different behavior depending on the actual object?",
+      "options": [
+        "Encapsulation only",
+        "Serialization",
+        "Polymorphism",
+        "Tokenization"
+      ],
+      "answer": 2,
+      "explanation": "Polymorphism allows the same interface or method call to behave differently depending on the object. [Polymorphism repeated in BCC AP 2023 & CB SO ANE/ANSE Oct 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "oop",
+        "polymorphism",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "tier2_2_exams_core",
+      "question": "Which development model emphasizes short iterations and frequent feedback?",
+      "options": [
+        "Waterfall",
+        "Agile",
+        "Big bang",
+        "Pure maintenance"
+      ],
+      "answer": 1,
+      "explanation": "Agile emphasizes short iterations, continuous feedback, and adaptability. [Agile iterative development repeated in CB SO ANE/ANSE Oct 2026 & Officer IT 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "software_engineering",
+        "agile",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "tier2_2_exams_core",
+      "question": "Which of the following statements about SRAM and DRAM is correct?",
+      "options": [
+        "SRAM consumes less power than DRAM while idle",
+        "SRAM requires fewer transistors per bit than DRAM",
+        "SRAM does not need refreshing while DRAM does",
+        "SRAM stores data in capacitors while DRAM uses flip-flops"
+      ],
+      "answer": 2,
+      "explanation": "SRAM uses flip-flops and retains data without periodic refreshing, whereas DRAM stores bits in capacitors and requires periodic refresh cycles. [SRAM vs DRAM refreshing repeated in BB SO IT BSCS Oct 2025 & BB AD IT 2016]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "memory",
+        "sram_vs_dram",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "tier2_2_exams_core",
+      "question": "In a JK flip-flop, if J = 0, K = 1 and the current state is Q = 1, what will be the next output after one clock pulse?",
+      "options": [
+        "Q will remain 1; Q' will remain 0",
+        "Q will toggle to 0; Q' will toggle to 1",
+        "Q will be reset to 0; Q' will be set to 1",
+        "The output will be undefined"
+      ],
+      "answer": 2,
+      "explanation": "J=0, K=1 triggers the Reset operation, setting Q = 0 and Q' = 1. [JK Flip-Flop modes repeated in CB SO ANE/ANSE Oct 2026 & CB SO IT Jul 2026]",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "digital_logic",
+        "flip_flop",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "tier2_2_exams_core",
+      "question": "What does RTGS stand for in banking?",
+      "options": [
+        "Real-Time Gross Settlement",
+        "Ready Transaction Gross System",
+        "Reserve Transfer Gross System",
+        "Real-Time General Settlement"
+      ],
+      "answer": 0,
+      "explanation": "RTGS stands for Real-Time Gross Settlement. [RTGS full form asked TWICE in CB SO IT Jul 2026 (Q029 & Q045)!]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "banking",
+        "rtgs",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "tier2_2_exams_core",
+      "question": "What is the full form of QR Code?",
+      "options": [
+        "Quick Response Code",
+        "Quick Read Code",
+        "Quality Response Code",
+        "Quick Record Code"
+      ],
+      "answer": 0,
+      "explanation": "QR Code stands for Quick Response Code. [QR Code full form repeated in CB SO ANE/ANSE Oct 2026 & Practice Set 388]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "it_fundamentals",
+        "qr_code",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which of the following is NOT one of the four necessary conditions for deadlock?",
+      "options": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "Circular wait",
+        "Preemption is allowed"
+      ],
+      "answer": 3,
+      "explanation": "The four necessary conditions for deadlock are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. [Deadlock Coffman conditions repeated in CB AP Oct 2026 & Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "deadlock",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "tier3_repo_hotspots",
+      "question": "The most effective primary defense against SQL injection is:",
+      "options": [
+        "Parameterized queries",
+        "Longer passwords",
+        "Longer session timeouts",
+        "Disabling cookies"
+      ],
+      "answer": 0,
+      "explanation": "Parameterized queries (prepared statements) prevent user input from being interpreted as executable SQL code. [SQL Injection repeated in CB AP Oct 2026, CB SO IT Jul 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "security",
+        "sql_injection",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which data structure is commonly used in Breadth-First Search (BFS)?",
+      "options": [
+        "Stack",
+        "Queue",
+        "Heap",
+        "Hash table"
+      ],
+      "answer": 1,
+      "explanation": "BFS uses a Queue to track vertices to visit in FIFO order. [BFS uses Queue repeated in CB AP Oct 2026, CB SO IT May 2026, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "data_structures",
+        "bfs",
+        "queue",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which traversal of a binary search tree visits keys in ascending order?",
+      "options": [
+        "Preorder",
+        "Postorder",
+        "Inorder",
+        "Level order"
+      ],
+      "answer": 2,
+      "explanation": "Inorder traversal (Left -> Root -> Right) visits BST keys in ascending order. [BST Inorder ascending repeated in CB SO ANE/ANSE Oct 2026 & Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "bst",
+        "inorder",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which routing protocol uses link-state information?",
+      "options": [
+        "RIP",
+        "OSPF",
+        "ARP",
+        "DHCP"
+      ],
+      "answer": 1,
+      "explanation": "OSPF (Open Shortest Path First) is a link-state routing protocol. [OSPF Link-State repeated in CB SO ANE/ANSE Oct 2026 & Networking Batch 4]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "ospf",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which routing algorithm is associated with RIP?",
+      "options": [
+        "Link-state",
+        "Distance-vector",
+        "Path-vector",
+        "Flooding only"
+      ],
+      "answer": 1,
+      "explanation": "Routing Information Protocol (RIP) is a distance-vector routing protocol. [RIP Distance-Vector / Hop Count repeated in CB SO ANE/ANSE Oct 2026, CB SO IT May 2026, Networking Batch 4]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "rip",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "tier3_repo_hotspots",
+      "question": "What is the main purpose of Network Address Translation (NAT) in modern networking?",
+      "options": [
+        "Encrypting data packets in transit",
+        "Conserving public IPv4 addresses by mapping private IPs to public IPs",
+        "Automatically assigning IP addresses to end devices",
+        "Translating domain names into IP addresses"
+      ],
+      "answer": 1,
+      "explanation": "NAT translates private IP addresses into public IP addresses, conserving public IPv4 space. [NAT repeated in CB SO ANE/ANSE Oct 2026, Mock 01, Networking Batch 3]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "nat",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which command in Linux is used to change the permissions of a file?",
+      "options": [
+        "chown",
+        "chmod",
+        "chgrp",
+        "umask"
+      ],
+      "answer": 1,
+      "explanation": "chmod changes file permissions in Linux. [chmod repeated in Officer IT 2026 & Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "linux",
+        "chmod",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which SQL join returns only rows that satisfy the join condition in both tables?",
+      "options": [
+        "LEFT JOIN",
+        "RIGHT JOIN",
+        "FULL OUTER JOIN",
+        "INNER JOIN"
+      ],
+      "answer": 3,
+      "explanation": "INNER JOIN returns only matching rows that satisfy the join condition. [INNER JOIN repeated in CB AP Oct 2026, BB SO IT BSCS 2025, Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "sql",
+        "inner_join",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "tier3_repo_hotspots",
+      "question": "Which one is a Universal logic gate?",
+      "options": [
+        "NAND",
+        "AND",
+        "OR",
+        "NOT"
+      ],
+      "answer": 0,
+      "explanation": "NAND (and NOR) is a universal logic gate because all other basic gates can be constructed from it. [NAND Universal Gate repeated in BB AD ICT Feb 2025 & Mock 01]",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "digital_logic",
+        "universal_gate",
+        "s_tier_repeat",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "tier4_math_repeats",
+      "question": "If log x = 2 and log y = 3 then log(x^2 y) is:",
+      "options": [
+        "7",
+        "8",
+        "10",
+        "12"
+      ],
+      "answer": 0,
+      "explanation": "log(x^2 y) = 2 log x + log y = 2(2) + 3 = 7. [Repeated verbatim in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026!]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "logarithm",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "tier4_math_repeats",
+      "question": "A father is three times as old as his son. After 12 years, he will be twice as old as his son. What is the son's present age?",
+      "options": [
+        "10 years",
+        "12 years",
+        "14 years",
+        "16 years"
+      ],
+      "answer": 1,
+      "explanation": "3x + 12 = 2(x + 12) => x = 12 years. [Repeated verbatim in CB AP Oct 2026 & CB SO ANE/ANSE Oct 2026; same pattern in BB AD ICT Feb 2025]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "age_problem",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "tier4_math_repeats",
+      "question": "Mr. Hasan kept some money in a Bank for 2 years at 8% per annum. The compound interest, compounded annually, exceeds the simple interest by 192 taka. How much did he deposit?",
+      "options": [
+        "30,000 taka",
+        "25,000 taka",
+        "32,000 taka",
+        "28,000 taka"
+      ],
+      "answer": 0,
+      "explanation": "Difference = P * (r/100)^2 => 192 = P * (0.08)^2 = 0.0064 P => P = 30,000 taka. [CI-SI 2-year difference formula repeated in BOTH Oct 2026 exams]",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "compound_interest",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "tier4_math_repeats",
+      "question": "A trader at New Market prices a saree 50% above its cost and then gives a 20% discount on that marked price. Find the profit percentage?",
+      "options": [
+        "25%",
+        "10%",
+        "30%",
+        "20%"
+      ],
+      "answer": 3,
+      "explanation": "Let CP = 100, MP = 150, SP = 150 * 0.8 = 120. Profit = 20%. [Marked price + discount profit % repeated in BOTH Oct 2026 exams]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "profit_loss",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "tier4_math_repeats",
+      "question": "Out of 50 students in a class, 32 passed in Bangla, 28 passed in English, and 6 failed in both. How many passed in both subjects?",
+      "options": [
+        "14",
+        "18",
+        "16",
+        "20"
+      ],
+      "answer": 2,
+      "explanation": "Passed at least one = 50 - 6 = 44. Passed both = 32 + 28 - 44 = 16. [2-Set Venn Diagram passed-both template repeated in BOTH Oct 2026 exams]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "sets",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "tier4_math_repeats",
+      "question": "Given that a + b = 12 and a^2 + b^2 = 74. Find the value of (a - b)^2?",
+      "options": [
+        "4",
+        "2",
+        "8",
+        "16"
+      ],
+      "answer": 0,
+      "explanation": "2ab = (a+b)^2 - (a^2+b^2) = 144 - 74 = 70. (a-b)^2 = (a^2+b^2) - 2ab = 74 - 70 = 4. [Algebraic identity (a+b, a^2+b^2) repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, CB SO IT Jul 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "algebra",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "tier4_math_repeats",
+      "question": "For which value of k does the equation x^2 - 6x + k = 0 have two equal roots?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Discriminant b^2 - 4ac = 36 - 4k = 0 => k = 9. [Quadratic discriminant k value repeated in BOTH Oct 2026 exams]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "quadratic",
+        "s_tier_repeat",
+        "repeat_2_exams"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "tier4_math_repeats",
+      "question": "A trawler on the Meghna River covers 72 km downstream in 4 hours and 48 km upstream in 6 hours. What is its speed in still water?",
+      "options": [
+        "10 km/h",
+        "12 km/h",
+        "15 km/h",
+        "13 km/h"
+      ],
+      "answer": 3,
+      "explanation": "Downstream = 72/4 = 18 km/h; Upstream = 48/6 = 8 km/h. Still water = (18 + 8)/2 = 13 km/h. [Boats & Streams repeated in CB AP Oct 2026, CB SO ANE/ANSE Oct 2026, CB SO IT Jul 2026]",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "boats_streams",
+        "s_tier_repeat",
+        "repeat_3_exams"
+      ]
+    }
+  ]
+}

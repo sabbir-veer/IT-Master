@@ -1,0 +1,944 @@
+{
+  "dataset_id": "cb_so_it_25_07_2026",
+  "title": "Combined Bank Senior Officer (IT) - 25.07.2026",
+  "topics": {
+    "bangla": "Bangla Language & Literature",
+    "english": "English Grammar & Vocabulary",
+    "math": "Quantitative Aptitude",
+    "gk_banking": "General Knowledge & Banking",
+    "it_cs": "Information Technology & Computer Science"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "bangla",
+      "question": "সংশয় এর বিপরীত শব্দ কী?",
+      "options": [
+        "সন্দেহ",
+        "প্রত্যয়",
+        "দ্বিধা",
+        "ভয়"
+      ],
+      "answer": 1,
+      "explanation": "সংশয় শব্দের বিপরীত শব্দ হলো প্রত্যয়।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "antonym"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "bangla",
+      "question": "কাজী নজরুল ইসলাম এর প্রথম কাব্যগ্রন্থ কোনটি?",
+      "options": [
+        "অগ্নিবীণা",
+        "বিষের বাঁশী",
+        "ভাঙার গান",
+        "দোলনচাঁপা"
+      ],
+      "answer": 0,
+      "explanation": "কাজী নজরুল ইসলামের প্রথম কাব্যগ্রন্থ 'অগ্নিবীণা' (১৯২২)।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "literature"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "bangla",
+      "question": "কবর কবিতাটির রচয়িতা কে?",
+      "options": [
+        "জসীমউদ্দীন",
+        "কাজী নজরুল ইসলাম",
+        "রবীন্দ্রনাথ ঠাকুর",
+        "জীবনানন্দ দাশ"
+      ],
+      "answer": 0,
+      "explanation": "'কবর' কবিতার রচয়িতা পল্লীকবি জসীমউদ্দীন।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "literature"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "bangla",
+      "question": "ভাষার মূল উপাদান কোনটি?",
+      "options": [
+        "ধ্বনি",
+        "শব্দ",
+        "বাক্য",
+        "বর্ণ"
+      ],
+      "answer": 0,
+      "explanation": "ভাষার মূল উপাদান হলো ধ্বনি।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "grammar"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "bangla",
+      "question": "রত্নাকর শব্দের সন্ধি বিচ্ছেদ কোনটি?",
+      "options": [
+        "রত্ন + আকর",
+        "রত্ন নাকর",
+        "রত্ন + কর",
+        "রত আকার"
+      ],
+      "answer": 0,
+      "explanation": "রত্ন + আকর = রত্নাকর।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "sandhi"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "bangla",
+      "question": "যার ক্লান্তি নেই, এক কথায় কি বলে?",
+      "options": [
+        "কর্মঠ",
+        "পরিশ্রমী",
+        "অক্লান্ত",
+        "উদ্যমী"
+      ],
+      "answer": 2,
+      "explanation": "যার ক্লান্তি নেই তাকে এক কথায় 'অক্লান্ত' বলে।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "one_word"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "bangla",
+      "question": "সমাস শব্দের অর্থ নিচের কোনটি?",
+      "options": [
+        "মিলন",
+        "সংক্ষেপণ",
+        "পদের মিলন",
+        "বিস্তৃতি"
+      ],
+      "answer": 1,
+      "explanation": "সমাস শব্দের অর্থ সংক্ষেপণ বা মিলন; উৎস অনুযায়ী উত্তর (b) সংক্ষেপণ।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "samas"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "bangla",
+      "question": "নিচের কোন বানানটি শুদ্ধ?",
+      "options": [
+        "মুহুরমুহু",
+        "মুহুর্মুহ",
+        "মুহুর্মুহু",
+        "মুহুর মুহু"
+      ],
+      "answer": 1,
+      "explanation": "উৎস অনুযায়ী প্রদত্ত উত্তর (b)।",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "spelling"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "bangla",
+      "question": "নদী শব্দের বিপরীত শব্দ কি?",
+      "options": [
+        "খাল",
+        "সাগর",
+        "পাহাড়",
+        "হ্রদ"
+      ],
+      "answer": 2,
+      "explanation": "উৎস অনুযায়ী নদী শব্দের বিপরীত শব্দ (c) পাহাড়।",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "antonym"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "bangla",
+      "question": "অর্ধচন্দ্র বাগধারা মানে কি?",
+      "options": [
+        "অল্প চাঁদ",
+        "গলাধাক্কা দিয়ে বের করে দেয়া",
+        "অর্ধেক কাজ করা",
+        "চাঁদের মতো সুন্দর"
+      ],
+      "answer": 1,
+      "explanation": "'অর্ধচন্দ্র' বাগধারার অর্থ গলাধাক্কা দিয়ে বের করে দেওয়া।",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "bangla",
+        "idiom"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "english",
+      "question": "Identify the correct synonym for \"Resilient\":",
+      "options": [
+        "Vulnerable",
+        "Elastic",
+        "Rigid",
+        "Lazy"
+      ],
+      "answer": 1,
+      "explanation": "Resilient means able to recover quickly or spring back, synonymous with Elastic.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "synonym"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "english",
+      "question": "Fill in the blank: \"Fifty miles ___ a long distance.\"",
+      "options": [
+        "are",
+        "is",
+        "has",
+        "have"
+      ],
+      "answer": 1,
+      "explanation": "Plural quantities representing a single unit of distance take a singular verb ('is').",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "grammar"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "english",
+      "question": "Choose the correctly spelled word:",
+      "options": [
+        "Bureaucracy (variant)",
+        "Bureaucracy",
+        "Bureaucracy (variant 2)",
+        "Bureaucracy (variant 3)"
+      ],
+      "answer": 1,
+      "explanation": "The correct spelling is Bureaucracy (marked as option b in the source).",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "spelling"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "english",
+      "question": "Choose the appropriate preposition: \"He parted ___ his friends in tears.\"",
+      "options": [
+        "with",
+        "from",
+        "by",
+        "of"
+      ],
+      "answer": 1,
+      "explanation": "'Part from' is used when separating from a person.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "preposition"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "english",
+      "question": "Change the voice: \"Shut the door.\"",
+      "options": [
+        "Let the door be shut.",
+        "The door should be shut.",
+        "Let the door shut.",
+        "Shut the door."
+      ],
+      "answer": 0,
+      "explanation": "Passive form of an imperative sentence is 'Let + object + be + past participle': Let the door be shut.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "voice"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "english",
+      "question": "\"A piece of cake\" means-",
+      "options": [
+        "A difficult task",
+        "A sweet dessert",
+        "An easy task",
+        "A small portion"
+      ],
+      "answer": 2,
+      "explanation": "The idiom 'a piece of cake' means an easy task.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "idiom"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "english",
+      "question": "Which one is a correct sentence?",
+      "options": [
+        "One of my friend is going.",
+        "One of my friends are going.",
+        "One of my friend are going.",
+        "One of my friends is going."
+      ],
+      "answer": 3,
+      "explanation": "'One of + plural noun + singular verb': One of my friends is going.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "grammar"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "english",
+      "question": "The adjective form of \"Sun\" is:",
+      "options": [
+        "Sunny",
+        "Solat",
+        "Sol",
+        "Sunday"
+      ],
+      "answer": 0,
+      "explanation": "Sunny is the adjective form of Sun.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "parts_of_speech"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "english",
+      "question": "Fill in the blank: \"I prefer tea ___ coffee.\"",
+      "options": [
+        "than",
+        "to",
+        "over",
+        "for"
+      ],
+      "answer": 1,
+      "explanation": "The verb 'prefer' takes the preposition 'to'.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "preposition"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "english",
+      "question": "What is the plural form of \"Datum\"?",
+      "options": [
+        "Datums",
+        "Data",
+        "Datae",
+        "Dati"
+      ],
+      "answer": 1,
+      "explanation": "The plural of Datum is Data.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "english",
+        "number"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "math",
+      "question": "If a sum of money doubles itself in 8 years at simple interest, what is the rate of interest?",
+      "options": [
+        "10%",
+        "12.5%",
+        "15%",
+        "20%"
+      ],
+      "answer": 1,
+      "explanation": "R = 100 / 8 = 12.5%.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "math",
+        "simple_interest"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "math",
+      "question": "If x + y = 12 and xy = 32, what is the value of x^2 + y^2?",
+      "options": [
+        "80",
+        "100",
+        "144",
+        "64"
+      ],
+      "answer": 0,
+      "explanation": "x^2 + y^2 = (x + y)^2 - 2xy = 144 - 64 = 80.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "math",
+        "algebra"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "math",
+      "question": "A boat goes 24 km upstream and 28 km downstream in 6 hours. It goes 30 km upstream and 21 km downstream in 6 hours. What is the speed of the boat in still water?",
+      "options": [
+        "5 km/h",
+        "4 km/h",
+        "8 km/h",
+        "6 km/h"
+      ],
+      "answer": 2,
+      "explanation": "As keyed in the source, the answer is (c) 8 km/h.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "math",
+        "boats_streams"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "math",
+      "question": "The perimeter of a rectangle is 40 cm and its length is 12 cm. What is its area?",
+      "options": [
+        "120 sq cm",
+        "144 sq cm",
+        "100 sq cm",
+        "96 sq cm"
+      ],
+      "answer": 3,
+      "explanation": "2(12 + breadth) = 40 => breadth = 8 cm. Area = 12 * 8 = 96 sq cm.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "math",
+        "geometry"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "gk_banking",
+      "question": "Where is the headquarters of the World Bank located?",
+      "options": [
+        "New York",
+        "Washington D.C.",
+        "Geneva",
+        "London"
+      ],
+      "answer": 1,
+      "explanation": "The World Bank headquarters is in Washington, D.C.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "international"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "gk_banking",
+      "question": "Which country is the largest trading partner of Bangladesh?",
+      "options": [
+        "India",
+        "USA",
+        "China",
+        "Japan"
+      ],
+      "answer": 2,
+      "explanation": "China is Bangladesh's largest trading partner.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "economy"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "gk_banking",
+      "question": "Which year did Bangladesh become a member of the United Nations?",
+      "options": [
+        "1972",
+        "1973",
+        "1974",
+        "1975"
+      ],
+      "answer": 2,
+      "explanation": "Bangladesh joined the United Nations in 1974.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "gk_banking",
+      "question": "Which of the following countries is NOT a neighbor of Bangladesh?",
+      "options": [
+        "Afghanistan",
+        "Nepal",
+        "Myanmar",
+        "Bhutan"
+      ],
+      "answer": 0,
+      "explanation": "Afghanistan is not a neighboring country of Bangladesh.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "geography"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "gk_banking",
+      "question": "What does RTGS stand for in banking?",
+      "options": [
+        "Real-Time Gross Settlement",
+        "Ready Transaction Gross System",
+        "Reserve Transfer Gross System",
+        "Real-Time General Settlement"
+      ],
+      "answer": 0,
+      "explanation": "RTGS stands for Real-Time Gross Settlement.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "banking",
+        "rtgs"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "gk_banking",
+      "question": "Which river separates Bangladesh from Myanmar?",
+      "options": [
+        "Naf",
+        "Karnaphuli",
+        "Teesta",
+        "Halda"
+      ],
+      "answer": 0,
+      "explanation": "The Naf River forms part of the border between Bangladesh and Myanmar.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "gk_banking",
+      "question": "Which index is primarily used to measure the inflation rate in a country?",
+      "options": [
+        "GDP",
+        "CPI",
+        "FDI",
+        "HDI"
+      ],
+      "answer": 1,
+      "explanation": "Consumer Price Index (CPI) is used to measure inflation.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "economy"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "gk_banking",
+      "question": "Which organization regulates the stock market in Bangladesh?",
+      "options": [
+        "Bangladesh Bank",
+        "BSEC",
+        "NBR",
+        "DSE"
+      ],
+      "answer": 1,
+      "explanation": "BSEC (Bangladesh Securities and Exchange Commission) regulates the capital/stock market.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "banking"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "gk_banking",
+      "question": "The Padma Multipurpose Bridge is how many kilometers long?",
+      "options": [
+        "4.8 km",
+        "5.8 km",
+        "6.15 km",
+        "7.15 km"
+      ],
+      "answer": 2,
+      "explanation": "The Padma Multipurpose Bridge is 6.15 km long.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "gk",
+        "bangladesh"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "it_cs",
+      "question": "A deadlock avoidance algorithm dynamically examines ______ to ensure that a circular wait condition can never exist.",
+      "options": [
+        "Operating system",
+        "Resource allocation",
+        "System storage state",
+        "CPU resources"
+      ],
+      "answer": 1,
+      "explanation": "A deadlock avoidance algorithm dynamically examines the resource-allocation state.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "os",
+        "deadlock"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "it_cs",
+      "question": "Which scheduling algorithm may cause starvation?",
+      "options": [
+        "Round Robin",
+        "FCFS",
+        "Priority",
+        "Multilevel Queue"
+      ],
+      "answer": 2,
+      "explanation": "Priority Scheduling can cause starvation of low-priority processes.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "os",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "it_cs",
+      "question": "If data is stored in a SQL database, which attack is possible to hack the data?",
+      "options": [
+        "Phishing Attack",
+        "SQL Injection Attack",
+        "DDoS Attack",
+        "Man-in-the-Middle Attack"
+      ],
+      "answer": 1,
+      "explanation": "SQL Injection (SQLi) targets SQL databases via unsanitized input.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "security",
+        "sqli"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "it_cs",
+      "question": "What is the Port number of HTTPS?",
+      "options": [
+        "21",
+        "25",
+        "80",
+        "443"
+      ],
+      "answer": 3,
+      "explanation": "HTTPS uses port 443.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "networking",
+        "https"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "it_cs",
+      "question": "CBS full form:",
+      "options": [
+        "Central Banking System",
+        "Core Banking Solution",
+        "Computer Banking Service",
+        "Central Bank Software"
+      ],
+      "answer": 1,
+      "explanation": "CBS stands for Core Banking Solution.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "banking_it",
+        "cbs"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "it_cs",
+      "question": "In J-K Flip Flop, when J = 1 K = 1 which mode is used?",
+      "options": [
+        "Set Mode",
+        "Reset Mode",
+        "Toggle Mode",
+        "No Change Mode"
+      ],
+      "answer": 2,
+      "explanation": "When J=1 and K=1, the JK flip-flop operates in Toggle Mode.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "digital_logic",
+        "flip_flop"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "it_cs",
+      "question": "Which Algorithm is used in Artificial neural network?",
+      "options": [
+        "Dijkstra Algorithm",
+        "Backpropagation Algorithm",
+        "Kruskal Algorithm",
+        "Prim's Algorithm"
+      ],
+      "answer": 1,
+      "explanation": "Backpropagation is used to train artificial neural networks.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "ai_ml",
+        "ann"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "it_cs",
+      "question": "Which Git command is used in file local repository?",
+      "options": [
+        "git clone",
+        "git init",
+        "git push",
+        "git pull"
+      ],
+      "answer": 1,
+      "explanation": "git init initializes a new local Git repository.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "git",
+        "vcs"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "it_cs",
+      "question": "What is the useful technique of Password security?",
+      "options": [
+        "Storing passwords in a text file",
+        "Encryption",
+        "Salted Hash",
+        "Plain text storage"
+      ],
+      "answer": 2,
+      "explanation": "Salted hashing adds random salt before hashing passwords to prevent rainbow table attacks.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "security",
+        "password"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "it_cs",
+      "question": "Convert: (1E.53)_16 = (?)_8",
+      "options": [
+        "(35.246)_8",
+        "(46.246)_8",
+        "(26.246)_8",
+        "(36.246)_8"
+      ],
+      "answer": 3,
+      "explanation": "(1E.53)_16 = (0001 1110 . 0101 0011)_2 = (011 110 . 010 100 110)_2 = (36.246)_8.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "number_system",
+        "conversion"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "it_cs",
+      "question": "What is Firewall?",
+      "options": [
+        "A device used for printing documents",
+        "A network security system that filters network traffic",
+        "A software used for creating presentations",
+        "A device used for storing data"
+      ],
+      "answer": 1,
+      "explanation": "A firewall monitors and filters incoming and outgoing network traffic based on security rules.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "security",
+        "firewall"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "it_cs",
+      "question": "What is the full meaning of RTGS?",
+      "options": [
+        "Real Time Gross Settlement",
+        "Real Transfer Global System",
+        "Rapid Transaction Guarantee Service",
+        "Real Time Gateway System"
+      ],
+      "answer": 0,
+      "explanation": "RTGS stands for Real Time Gross Settlement.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "banking_it",
+        "rtgs"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "it_cs",
+      "question": "What is the use of Client-side scripting?",
+      "options": [
+        "PHP",
+        "Java Servlet",
+        "JavaScript",
+        "ASP.NET"
+      ],
+      "answer": 2,
+      "explanation": "JavaScript is the primary client-side scripting language executed in the browser.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "web",
+        "javascript"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "it_cs",
+      "question": "A + AB = A; What type of theorem is this?",
+      "options": [
+        "Associative Theorem",
+        "Absorption Theorem",
+        "Distributive Theorem",
+        "Complement Theorem"
+      ],
+      "answer": 1,
+      "explanation": "A + AB = A is the Absorption Law/Theorem in Boolean algebra.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "digital_logic",
+        "boolean_algebra"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "it_cs",
+      "question": "Which are not performance characteristics of hard disk?",
+      "options": [
+        "data transfer time",
+        "response time",
+        "power consumption",
+        "shelf life"
+      ],
+      "answer": 3,
+      "explanation": "Shelf life is not a runtime performance characteristic of a hard disk.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "hardware",
+        "storage"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "it_cs",
+      "question": "What are the physical security measures in a data center to prevent data hacking?",
+      "options": [
+        "Encryption and Firewall",
+        "Data backup and RAID configuration",
+        "Antivirus and Password policy",
+        "Fingerprint-based access control and CCTV surveillance"
+      ],
+      "answer": 3,
+      "explanation": "Biometric/fingerprint access control and CCTV surveillance are physical security measures.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "security",
+        "data_center"
+      ]
+    }
+  ]
+}

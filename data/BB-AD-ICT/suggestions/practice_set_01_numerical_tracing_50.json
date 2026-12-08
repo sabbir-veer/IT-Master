@@ -1,0 +1,1035 @@
+{
+  "dataset_id": "bb_ad_ict_practice_numerical_tracing_50",
+  "title": "Practice Set 01 | Subnetting, Conversions, Scheduling, Code & SQL Tracing (50 Qs)",
+  "description": "High-scoring numerical, calculation, and code/SQL output tracing drill (~23% of Direct Bangladesh Bank IT papers). Combines verified past-paper problems with targeted 'new_predicted_gap' drills.",
+  "topics": {
+    "subnetting_networking_math": "IPv4 Subnetting, CIDR & Networking Math",
+    "number_systems_bitwise": "Number Systems, 2's Complement & Bitwise Ops",
+    "os_memory_scheduling_math": "CPU Scheduling, Paging & Memory Math",
+    "dsa_trees_complexity_math": "DSA Traversals, Graph Math & Complexity",
+    "code_sql_tracing": "C/C++ Output Tracing & SQL Logic",
+    "electronics_se_quant": "Electronics, Cyclomatic & Bank Quant Math"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "subnetting_networking_math",
+      "question": "An IP address is given 192.168.3.0, need to 254 useable host. What is the CIDR value and subnet mask?",
+      "options": [
+        "255.255.255.0",
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.254.0"
+      ],
+      "answer": 0,
+      "explanation": "A /24 CIDR network (subnet mask 255.255.255.0) provides 2^8 - 2 = 254 usable host addresses.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "networking",
+        "subnetting",
+        "cidr",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "subnetting_networking_math",
+      "question": "You need to subnet the 10.1.0.0/16 network into small subnets that can support at least 5 host interfaces per point-to-point link or small segment with minimal wasted IP addresses. Which subnet mask offers the maximum efficiency?",
+      "options": [
+        "/28",
+        "/29",
+        "/30",
+        "/31"
+      ],
+      "answer": 1,
+      "explanation": "To support at least 5 usable hosts, we need 2^h - 2 >= 5, so h = 3 host bits (2^3 - 2 = 6 usable hosts). Prefix length = 32 - 3 = /29.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "subnetting",
+        "vlsm",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "subnetting_networking_math",
+      "question": "A network administrator splits the network 172.16.0.0/24 into subnets of /28. How many total subnets are created, and how many usable hosts?",
+      "options": [
+        "Total subnets: 16, Usable hosts per subnet: 14",
+        "Total subnets: 32, Usable hosts per subnet: 30",
+        "Total subnets: 8, Usable hosts per subnet: 6",
+        "Total subnets: 64, Usable hosts per subnet: 62"
+      ],
+      "answer": 0,
+      "explanation": "Subnets = 2^(28-24) = 16; Host bits = 32-28 = 4 => Usable hosts = 2^4 - 2 = 14.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "subnetting",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "subnetting_networking_math",
+      "question": "If a channel has a bandwidth of 3 MHz and a Signal-to-Noise Ratio (SNR) of 31 (or approximately 15 dB), what is the theoretical maximum channel capacity according to Shannon's Capacity Theorem?",
+      "options": [
+        "3 Mbps",
+        "12 Mbps",
+        "15 Mbps",
+        "30 Mbps"
+      ],
+      "answer": 2,
+      "explanation": "By Shannon's Capacity Theorem, C = B * log2(1 + SNR) = 3 MHz * log2(1 + 31) = 3 * 5 = 15 Mbps.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "shannon_capacity",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "subnetting_networking_math",
+      "question": "An analog speech signal has a maximum frequency component of 3.4 kHz. If the signal is sampled at 8 kHz and quantized using 8 bits per sample, what is the resulting PCM bit rate?",
+      "options": [
+        "27.2 kbps",
+        "56.0 kbps",
+        "64.0 kbps",
+        "128.0 kbps"
+      ],
+      "answer": 2,
+      "explanation": "PCM Bit Rate = Sampling Rate * Bits per Sample = 8000 * 8 = 64,000 bps = 64 kbps.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "pcm",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "subnetting_networking_math",
+      "question": "In an optical fiber communication link, if the input power to a 20 km optical fiber is 10 mW and the fiber attenuation coefficient is 0.5 dB/km, what is the output optical power at the end of the link?",
+      "options": [
+        "0.1mW",
+        "1.0 mW",
+        "2.5 mW",
+        "5.0 mW"
+      ],
+      "answer": 1,
+      "explanation": "Total attenuation = 0.5 dB/km * 20 km = 10 dB. Since 10 * log10(10 / P_out) = 10, P_out = 10 / 10 = 1.0 mW.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_ANEANSE_16_10_2026",
+        "networking",
+        "optical_fiber",
+        "attenuation",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "subnetting_networking_math",
+      "question": "What is the correct binary representation of the IP address 192.168.1.1?",
+      "options": [
+        "11000000.10101000.00000001.00000001",
+        "10100000.10101000.00000001.00000001",
+        "11000000.10001000.00000001.00000001",
+        "11000000.10101000.00000011.00000001"
+      ],
+      "answer": 0,
+      "explanation": "192=11000000, 168=10101000, 1=00000001.",
+      "difficulty": "easy",
+      "tags": [
+        "Officer_IT_2026",
+        "networking",
+        "binary",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "subnetting_networking_math",
+      "question": "What is the subnet mask (in dotted-decimal notation) corresponding to the CIDR prefix /26?",
+      "options": [
+        "255.255.255.128",
+        "255.255.255.192",
+        "255.255.255.224",
+        "255.255.255.240"
+      ],
+      "answer": 1,
+      "explanation": "/26 means 26 ones: 24 in the first three octets (255.255.255) + 2 ones in the fourth octet (128 + 64 = 192) -> 255.255.255.192.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "subnetting",
+        "cidr"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "subnetting_networking_math",
+      "question": "Which subnet does the IPv4 host 192.168.50.137/27 belong to, and what is its broadcast address?",
+      "options": [
+        "Network: 192.168.50.128, Broadcast: 192.168.50.159",
+        "Network: 192.168.50.128, Broadcast: 192.168.50.191",
+        "Network: 192.168.50.120, Broadcast: 192.168.50.151",
+        "Network: 192.168.50.136, Broadcast: 192.168.50.143"
+      ],
+      "answer": 0,
+      "explanation": "/27 has block size 2^(32-27) = 32. Multiples of 32: 0, 32, 64, 96, 128, 160. Since 137 falls in [128, 159], Network = .128 and Broadcast = .159.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "subnetting",
+        "broadcast_address",
+        "cidr"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "subnetting_networking_math",
+      "question": "A branch office needs a single IPv4 subnet supporting at least 110 usable host devices with minimal wasted addresses. Which CIDR prefix should be chosen?",
+      "options": [
+        "/24",
+        "/25",
+        "/26",
+        "/27"
+      ],
+      "answer": 1,
+      "explanation": "/26 yields only 2^6 - 2 = 62 usable hosts (too small). /25 yields 2^7 - 2 = 126 usable hosts, which satisfies 110 hosts with minimal waste.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "subnetting",
+        "vlsm",
+        "cidr"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "number_systems_bitwise",
+      "question": "When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal?",
+      "options": [
+        "2AF3",
+        "6AF3",
+        "AF34",
+        "EAF3"
+      ],
+      "answer": 0,
+      "explanation": "ABCD in binary is 1010 1011 1100 1101. Logical right shift by 2 bits fills the left with 0s, yielding 0010 1010 1111 0011, which is 2AF3 in hexadecimal.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "computer_architecture",
+        "bitwise_shift",
+        "hexadecimal",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "number_systems_bitwise",
+      "question": "For two 8-bit signed integers A and B in 2's complement format, which of the following will cause an overflow when A and B are added?",
+      "options": [
+        "0111 1111 and 1111 1110",
+        "0111 1111 and 0111 1110",
+        "1000 0000 and 0111 0000",
+        "1111 1111 and 1111 1111"
+      ],
+      "answer": 1,
+      "explanation": "0111 1111 (+127) + 0111 1110 (+126) = +253, which exceeds the 8-bit signed 2's complement range (-128 to +127), causing overflow.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "twos_complement",
+        "overflow",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "number_systems_bitwise",
+      "question": "Which of the following is the octal equivalent of the hexadecimal number 7B5?",
+      "options": [
+        "735",
+        "3665",
+        "7551",
+        "7561"
+      ],
+      "answer": 1,
+      "explanation": "7B5 in binary is 0111 1011 0101. Grouping into 3-bit chunks from right: 011 110 110 101 = 3665 in octal.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "number_systems",
+        "hex_to_octal",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "number_systems_bitwise",
+      "question": "For a non-negative integer x, which of the following operations gives the remainder after division of x by 8?",
+      "options": [
+        "Bitwise AND with 7",
+        "Bitwise AND with 248",
+        "Bitwise OR with 8",
+        "Bitwise OR with 15"
+      ],
+      "answer": 0,
+      "explanation": "Dividing by 8 leaves a remainder in the lowest 3 bits. Performing bitwise AND with 7 (0111 in binary) extracts those 3 bits (x mod 8).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "bitwise_operations",
+        "modulo",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "number_systems_bitwise",
+      "question": "For an 8-bit binary integer, which operation extracts the most significant 4 bits while making the others zero?",
+      "options": [
+        "Bitwise AND with 11110000",
+        "Bitwise NAND with 11110000",
+        "Bitwise OR with 00001111",
+        "Bitwise XOR with 00001111"
+      ],
+      "answer": 0,
+      "explanation": "Bitwise AND with mask 11110000 preserves the upper 4 bits and zeroes out the lower 4 bits.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "bitwise_operations",
+        "bitmask",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "number_systems_bitwise",
+      "question": "What is the decimal equivalent of the 8-bit two's complement number 11111101?",
+      "options": [
+        "-5",
+        "-3",
+        "3",
+        "-2"
+      ],
+      "answer": 1,
+      "explanation": "Inverting bits gives 00000010, adding 1 gives 00000011 (3), so the signed value is -3.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "number_system",
+        "twos_complement",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "number_systems_bitwise",
+      "question": "The decimal value of binary 10110110 is:",
+      "options": [
+        "172",
+        "180",
+        "182",
+        "190"
+      ],
+      "answer": 2,
+      "explanation": "10110110_2 = 128 + 32 + 16 + 4 + 2 = 182.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "number_system",
+        "binary",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "number_systems_bitwise",
+      "question": "Convert: (1E.53)_16 = (?)_8",
+      "options": [
+        "(35.246)_8",
+        "(46.246)_8",
+        "(26.246)_8",
+        "(36.246)_8"
+      ],
+      "answer": 3,
+      "explanation": "(1E.53)_16 = (0001 1110 . 0101 0011)_2 = (011 110 . 010 100 110)_2 = (36.246)_8.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_25.07.2026",
+        "number_system",
+        "conversion",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "number_systems_bitwise",
+      "question": "What is the 8-bit 2's complement representation of the decimal integer -25?",
+      "options": [
+        "11100110",
+        "11100111",
+        "00011001",
+        "11101000"
+      ],
+      "answer": 1,
+      "explanation": "+25 in 8-bit binary = 00011001. 1's complement = 11100110. Add 1 -> 11100111 (-128 + 64 + 32 + 4 + 2 + 1 = -25).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "number_systems",
+        "twos_complement"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "os_memory_scheduling_math",
+      "question": "Priority Scheduling (Non-Preemptive) with No Arrival Time: Consider processes P1(BT=10, Priority=3), P2(BT=1, Priority=1), P3(BT=2, Priority=4), P4(BT=1, Priority=5), P5(BT=5, Priority=2). Using Non-Preemptive Priority Scheduling (lower number = higher priority), what is the Average Turnaround Time (TAT)?",
+      "options": [
+        "10",
+        "8.6",
+        "12",
+        "9.2"
+      ],
+      "answer": 2,
+      "explanation": "As marked in the source exam key, the answer is (c) 12 (execution order P2->P5->P1->P3->P4 gives completion times 1, 6, 16, 18, 19).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "operating_systems",
+        "priority_scheduling",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "os_memory_scheduling_math",
+      "question": "Processes P1, P2 and P3 arrive at time 0 with burst times 6, 8, and 3 ms and run in FCFS order. The average waiting time is:",
+      "options": [
+        "14/3 ms",
+        "23/3 ms",
+        "17/3 ms",
+        "20/3 ms"
+      ],
+      "answer": 3,
+      "explanation": "Waiting times are P1=0, P2=6, P3=14. Average = (0 + 6 + 14) / 3 = 20/3 ms.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "os",
+        "fcfs",
+        "scheduling",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "os_memory_scheduling_math",
+      "question": "A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? (Other overheads may be ignored.)",
+      "options": [
+        "98%",
+        "96%",
+        "4%",
+        "2%"
+      ],
+      "answer": 0,
+      "explanation": "Interrupt time per second = 400 * 50 us = 20,000 us = 0.02 s (2% CPU usage). Remaining free CPU = 100% - 2% = 98%.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "io_interrupt",
+        "cpu_utilization",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "os_memory_scheduling_math",
+      "question": "ECC is used for error detection and correction in memory. When n + 2 redundant bits are required for a data bus having a width of 2^n bits, what is the number of redundant bits required for a data bus having a width of 128 bits?",
+      "options": [
+        "3",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "128 = 2^7, so n = 7. Number of redundant bits = n + 2 = 7 + 2 = 9.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "ecc",
+        "memory",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "os_memory_scheduling_math",
+      "question": "Three processes arrive at time 0 with burst times: P1 = 5 ms, P2 = 3 ms, P3 = 4 ms. Using Round Robin scheduling with time quantum = 2 ms (order P1, P2, P3), what is the completion time of P2?",
+      "options": [
+        "7 ms",
+        "8 ms",
+        "9 ms",
+        "10 ms"
+      ],
+      "answer": 2,
+      "explanation": "Gantt: P1[0–2] (3 left), P2[2–4] (1 left), P3[4–6] (2 left), P1[6–8] (1 left), P2[8–9] (done!). So P2 completes at 9 ms.",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "round_robin",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "os_memory_scheduling_math",
+      "question": "A system uses 32-bit virtual addresses and 8 KB pages. How many bits are used for the Virtual Page Number (VPN) and how many for the Page Offset?",
+      "options": [
+        "VPN = 19 bits, Offset = 13 bits",
+        "VPN = 20 bits, Offset = 12 bits",
+        "VPN = 18 bits, Offset = 14 bits",
+        "VPN = 22 bits, Offset = 10 bits"
+      ],
+      "answer": 0,
+      "explanation": "8 KB = 2^13 bytes -> Page Offset = 13 bits. Remaining VPN bits = 32 - 13 = 19 bits.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "paging",
+        "virtual_memory"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "os_memory_scheduling_math",
+      "question": "Given 3 page frames (initially empty) and the page reference string: 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5. How many page faults occur under FIFO page replacement?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "Trace FIFO (3 frames): 1(F)[1], 2(F)[1,2], 3(F)[1,2,3], 4(F)[2,3,4], 1(F)[3,4,1], 2(F)[4,1,2], 5(F)[1,2,5], 1(H), 2(H), 3(F)[2,5,3], 4(F)[5,3,4], 5(H) -> 9 page faults! (Famous Belady's anomaly string: with 4 frames it causes 10 faults!)",
+      "difficulty": "hard",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "page_replacement",
+        "fifo",
+        "belady"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "os_memory_scheduling_math",
+      "question": "Four processes arrive at time 0 with burst times P1=7, P2=4, P3=1, P4=4. Using Non-Preemptive Shortest Job First (SJF), what is the Average Waiting Time?",
+      "options": [
+        "3.0 ms",
+        "3.75 ms",
+        "4.25 ms",
+        "5.0 ms"
+      ],
+      "answer": 1,
+      "explanation": "SJF order: P3(1), P2(4), P4(4), P1(7). Waiting times: P3=0, P2=1, P4=5, P1=9. Average WT = (0 + 1 + 5 + 9) / 4 = 15 / 4 = 3.75 ms.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "os",
+        "sjf",
+        "scheduling"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "dsa_trees_complexity_math",
+      "question": "The following postfix expression is evaluated where A=4, B=3, C=5, and D=6. What is its result? A B 2 * + D B - C * -",
+      "options": [
+        "-3",
+        "0",
+        "-5",
+        "403"
+      ],
+      "answer": 2,
+      "explanation": "Substituting values: 4 3 2 * + 6 3 - 5 * - -> (4 + 6) - ((6 - 3) * 5) = 10 - 15 = -5.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "postfix_evaluation",
+        "stack",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "dsa_trees_complexity_math",
+      "question": "What is the prefix conversion of the expression A + (B - C) * D?",
+      "options": [
+        "+*A-BCD",
+        "+A*-BCD",
+        "ABC-*D+",
+        "*+A-BCD"
+      ],
+      "answer": 1,
+      "explanation": "Converting A + (B - C) * D to prefix: (B - C) -> -BC, then (-BC) * D -> *-BCD, then A + (*-BCD) -> +A*-BCD.",
+      "difficulty": "medium",
+      "tags": [
+        "BCC_AP_2023",
+        "data_structures",
+        "prefix_expression",
+        "expression_conversion",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "dsa_trees_complexity_math",
+      "question": "How many values does f(3) print? void f(int n) { if (n>0) { f(n-1); print n; f(n-1); } }",
+      "options": [
+        "3",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 2,
+      "explanation": "Using T(n) = 2T(n-1) + 1 with T(0) = 0: T(1)=1, T(2)=3, T(3)=7.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "recursion",
+        "algorithms",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "dsa_trees_complexity_math",
+      "question": "Keys 8, 3, 10, 1, 6, 14 are inserted in this order into an initially empty BST. The preorder traversal is:",
+      "options": [
+        "1, 3, 6, 8, 10, 14",
+        "8, 3, 1, 6, 10, 14",
+        "1, 6, 3, 14, 10, 8",
+        "8, 3, 10, 1, 6, 14"
+      ],
+      "answer": 1,
+      "explanation": "Preorder traversal visits Root -> Left -> Right, yielding 8, 3, 1, 6, 10, 14.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "bst",
+        "tree_traversal",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "dsa_trees_complexity_math",
+      "question": "For coin denominations (1, 3, 4) and a target of 6, which statement is correct?",
+      "options": [
+        "The greedy method and the optimal solution both use 2 coins",
+        "The greedy method uses 3 coins, but the optimal solution uses 2 coins",
+        "The greedy method uses 2 coins, but the optimal solution uses 3 coins",
+        "The greedy method and the optimal solution both use 3 coins"
+      ],
+      "answer": 1,
+      "explanation": "Greedy chooses 4 + 1 + 1 (3 coins), whereas optimal chooses 3 + 3 (2 coins).",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "algorithms",
+        "greedy",
+        "dp",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "dsa_trees_complexity_math",
+      "question": "A tree has exactly three vertices of degree 3, and every other vertex is a leaf (degree 1). The total number of vertices is:",
+      "options": [
+        "8",
+        "6",
+        "7",
+        "9"
+      ],
+      "answer": 0,
+      "explanation": "Sum of degrees = 2(n - 1). With 3 vertices of degree 3 and x leaves: 9 + x = 2(3 + x - 1) => x = 5, so n = 3 + 5 = 8.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "graph_theory",
+        "tree",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "dsa_trees_complexity_math",
+      "question": "What is the maximum number of edges in a simple undirected graph with n vertices?",
+      "options": [
+        "n^2",
+        "n(n - 1) / 2",
+        "n(n + 1) / 2",
+        "2n"
+      ],
+      "answer": 1,
+      "explanation": "A complete simple undirected graph on n vertices has n(n - 1)/2 edges.",
+      "difficulty": "easy",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "graph_theory",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "dsa_trees_complexity_math",
+      "question": "How many swaps are required in bubble sort when N elements are sorted in reverse order?",
+      "options": [
+        "N(N-1)/2",
+        "N^2/2",
+        "N(N-1)",
+        "N"
+      ],
+      "answer": 0,
+      "explanation": "In the worst case (reverse-sorted array), Bubble Sort performs N(N-1)/2 comparisons and swaps.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_SO_IT_BSCS_23.10.2025",
+        "sorting",
+        "bubble_sort",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "code_sql_tracing",
+      "question": "Find Output: int main() { int x = 3, y = 2; if (x == 3) y = 2; else y = 3; cout << x << \" \" << y << endl; return 0; }",
+      "options": [
+        "3 3",
+        "3 2",
+        "2 3",
+        "3 1"
+      ],
+      "answer": 1,
+      "explanation": "Since x == 3 is true, y remains 2, so the program prints 3 2.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "c_cpp",
+        "control_flow",
+        "output",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "code_sql_tracing",
+      "question": "What is the output for the following C code segment? int i; if (printf(\"0\")) i = 5; else i = 3; printf(\"%d\", i);",
+      "options": [
+        "3",
+        "5",
+        "03",
+        "05"
+      ],
+      "answer": 3,
+      "explanation": "printf(\"0\") prints '0' and returns 1 (truthy), so i becomes 5 and printf(\"%d\", i) prints '5', giving '05'.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_SO_IT_22.05.2026",
+        "c_programming",
+        "output",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "code_sql_tracing",
+      "question": "The statement printf(\"%d\", 10 ? 0 ? 5 : 1 : 12); will print?",
+      "options": [
+        "10",
+        "0",
+        "12",
+        "1"
+      ],
+      "answer": 3,
+      "explanation": "10 is true, so the inner ternary (0 ? 5 : 1) is evaluated; 0 is false, so it evaluates to 1.",
+      "difficulty": "medium",
+      "tags": [
+        "practice_set_1-99",
+        "c_programming",
+        "ternary_operator",
+        "from_repo_curated"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "code_sql_tracing",
+      "question": "What is the final value of x after executing this C loop?\nint x = 0;\nfor (int i = 1; i <= 5; i++) {\n    if (i % 2 == 0) continue;\n    x = x + 1;\n}",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "9"
+      ],
+      "answer": 1,
+      "explanation": "For i = 2 and i = 4, continue skips x = x + 1. The increment runs for odd i = 1, 3, 5 -> x = 3. (Fixed clean version of CB AP 31.10.2026 Q019!)",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "c_programming",
+        "loops",
+        "code_tracing"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "code_sql_tracing",
+      "question": "What is the output of the following C code?\nint a = 5, b = 10;\nif (a > 10 && ++b > 10)\n    printf(\"Yes \");\nprintf(\"%d\", b);",
+      "options": [
+        "Yes 11",
+        "11",
+        "10",
+        "Yes 10"
+      ],
+      "answer": 2,
+      "explanation": "Because of short-circuit evaluation of &&, since (a > 10) is false, ++b is NEVER evaluated. Thus b remains 10.",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "c_programming",
+        "short_circuit",
+        "code_tracing"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "code_sql_tracing",
+      "question": "What is the output of this recursive C function call f(4)?\nint f(int n) { if (n <= 1) return 1; return n + f(n - 2); }",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "f(4) = 4 + f(2) = 4 + (2 + f(0)) = 4 + 2 + 1 = 7.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "c_programming",
+        "recursion",
+        "code_tracing"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "code_sql_tracing",
+      "question": "Table Orders(order_id, cust_id, amount) has 5 rows: (1,10,100), (2,10,200), (3,20,50), (4,20,NULL), (5,30,300). What does SELECT COUNT(*), COUNT(amount) FROM Orders; return?",
+      "options": [
+        "5 and 5",
+        "5 and 4",
+        "4 and 4",
+        "3 and 4"
+      ],
+      "answer": 1,
+      "explanation": "COUNT(*) counts all rows including NULLs (5). COUNT(column) ignores NULL values in that column (4).",
+      "difficulty": "medium",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "count_null_trap",
+        "sql_tracing"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "code_sql_tracing",
+      "question": "Table A has 4 rows and Table B has 3 rows. If there is NO WHERE clause, how many rows are returned by SELECT * FROM A CROSS JOIN B;",
+      "options": [
+        "7",
+        "12",
+        "4",
+        "3"
+      ],
+      "answer": 1,
+      "explanation": "A CROSS JOIN produces the Cartesian product of both tables: 4 × 3 = 12 rows.",
+      "difficulty": "easy",
+      "tags": [
+        "new_predicted_gap",
+        "ai_suggested",
+        "sql",
+        "cross_join",
+        "cartesian_product"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "electronics_se_quant",
+      "question": "In the given circuit, resistors of 10 Ohm, 20 Ohm, and 30 Ohm are connected in parallel, and a voltage source of 60V is applied across them. What is the equivalent current flowing from the voltage source?",
+      "options": [
+        "8 A",
+        "9 A",
+        "11 A",
+        "12 A"
+      ],
+      "answer": 3,
+      "explanation": "Printed answer key in the source is (d) 12 A (note: 60/10 + 60/20 + 60/30 = 6 + 3 + 2 = 11 A).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "electronics",
+        "parallel_resistors",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "electronics_se_quant",
+      "question": "A control-flow graph (one connected component) has 14 edges and 11 nodes. Its cyclomatic complexity is:",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answer": 2,
+      "explanation": "Cyclomatic Complexity V(G) = E - N + 2P = 14 - 11 + 2(1) = 5.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "software_engineering",
+        "cyclomatic_complexity",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "electronics_se_quant",
+      "question": "The cosine similarity between vectors (1, 2, 2) and (2, 1, 2) is:",
+      "options": [
+        "8/9",
+        "2/3",
+        "1/3",
+        "1"
+      ],
+      "answer": 0,
+      "explanation": "Dot product = 1*2 + 2*1 + 2*2 = 8. Magnitude of each vector = sqrt(1^2 + 2^2 + 2^2) = 3. Cosine similarity = 8 / (3 * 3) = 8/9.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "ai",
+        "cosine_similarity",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "electronics_se_quant",
+      "question": "A pipe can fill a tank in 4 hours, and another pipe can fill it in 6 hours. How much time will they take to fill the tank together?",
+      "options": [
+        "40 hours",
+        "4.5 hours",
+        "2.4 hours",
+        "5 hours"
+      ],
+      "answer": 2,
+      "explanation": "Combined rate = 1/4 + 1/6 = 5/12 tank/hour. Time = 12/5 = 2.4 hours.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "pipes_and_cisterns",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "electronics_se_quant",
+      "question": "Mr. X uses 30% of his salary for one expense, 20% for another, and 10% for another. His remaining amount is 12,000 Taka. What is his total salary?",
+      "options": [
+        "25,000 TK",
+        "30,000 TK",
+        "35,000 TK",
+        "3,000 TK"
+      ],
+      "answer": 1,
+      "explanation": "Total spent = 30% + 20% + 10% = 60%. Remaining 40% = 12,000 TK, so total salary = 12,000 / 0.40 = 30,000 TK.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "percentages",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "electronics_se_quant",
+      "question": "There are 8 balls, and one of them is heavier than the other 7, which are of the same weight. How many weighings are required to guarantee finding the heavier ball?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "explanation": "Divide into groups of 3, 3, and 2: weigh 3 vs 3 first; then weigh 1 vs 1 from the heavier group (or the 2 remaining), requiring at most 2 weighings.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_07.02.2025",
+        "math",
+        "logical_puzzle",
+        "from_past_paper"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "electronics_se_quant",
+      "question": "What is the smaller angle between the hour hand and the minute hand at 8:25?",
+      "options": [
+        "97.5°",
+        "100°",
+        "102.5°",
+        "107.5°"
+      ],
+      "answer": 2,
+      "explanation": "|30*8 - 5.5*25| = |240 - 137.5| = 102.5°.",
+      "difficulty": "medium",
+      "tags": [
+        "CB_AP_31_10_2026",
+        "math",
+        "clock_angle",
+        "from_past_paper"
+      ]
+    }
+  ]
+}
