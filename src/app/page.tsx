@@ -20,6 +20,7 @@ import {
   Zap,
   ShieldAlert,
   Target,
+  ClipboardList,
 } from 'lucide-react';
 import StatCard from '@/components/StatCard';
 import { DatasetScanResult } from '@/types/dataset';
@@ -100,6 +101,14 @@ export default function HomePage() {
               <Sparkles className="h-4 w-4" />
               Custom Quiz Setup
               <ArrowRight className="h-4 w-4" />
+            </Link>
+
+            <Link
+              href="/bhtpa"
+              className="inline-flex items-center gap-2 rounded-xl border border-indigo-500/45 bg-indigo-500/20 px-5 py-3.5 text-sm font-bold text-indigo-200 transition-colors hover:bg-indigo-500/30 hover:text-white"
+            >
+              <ClipboardList className="h-4 w-4 text-indigo-300" />
+              BHTPA AP Plan (Jan 2)
             </Link>
 
             <Link

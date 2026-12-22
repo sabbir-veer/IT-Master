@@ -13,6 +13,7 @@ import {
   Sparkles,
   Layers,
   Target,
+  ClipboardList,
 } from 'lucide-react';
 
 export default function Navbar() {
@@ -21,6 +22,7 @@ export default function Navbar() {
 
   const navLinks = [
     { href: '/', label: 'Overview', icon: BookOpenCheck },
+    { href: '/bhtpa', label: 'BHTPA Plan', icon: ClipboardList },
     { href: '/suggestions', label: 'Suggestions', icon: Target },
     { href: '/reading', label: 'Reading Mode', icon: BookOpen },
     { href: '/quiz', label: 'Take Quiz', icon: Sparkles },
@@ -29,7 +31,7 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md no-print">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         {/* Brand / Logo */}
         <Link
@@ -65,7 +67,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`flex items-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+                className={`flex items-center gap-1.5 rounded-lg px-2.5 lg:px-3 py-2 text-xs lg:text-sm font-medium whitespace-nowrap transition-colors ${
                   isActive
                     ? 'bg-emerald-500/15 text-emerald-400 ring-1 ring-emerald-500/30'
                     : 'text-slate-300 hover:bg-slate-800/60 hover:text-white'

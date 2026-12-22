@@ -3,7 +3,7 @@ import { Database, ShieldCheck, Cpu, Code2, Network } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="mt-auto border-t border-slate-800/80 bg-slate-950/60 py-8 text-slate-400">
+    <footer className="mt-auto border-t border-slate-800/80 bg-slate-950/60 py-8 text-slate-400 no-print">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
           <div className="flex items-center gap-2 text-sm">

@@ -67,3 +67,44 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #475569;
 }
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  html {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  section,
+  div,
+  pre,
+  table {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  p,
+  li,
+  td,
+  th,
+  span,
+  strong,
+  code {
+    color: #0f172a !important;
+  }
+}
