@@ -1,0 +1,1849 @@
+{
+  "dataset_id": "bb_ad_ict_11_12_2026",
+  "title": "Bangladesh Bank Assistant Director (ICT) Exam - 11.12.2026",
+  "description": "92 recalled questions from the Bangladesh Bank Assistant Director (ICT) Preliminary Exam held on 11 December 2026 (covering CSE/IT, GK & ICT Affairs, and Mathematics/Analytical Ability).",
+  "topics": {
+    "oop_programming_se": "OOP, Programming, Software Engineering & HTTP/APIs",
+    "dsa": "Data Structures & Algorithms",
+    "os_virt_linux_dr": "Operating Systems, Virtualization, RAID, Linux & Backup/DR",
+    "dbms_sql": "Database Management Systems",
+    "networking_security_tools": "Computer Networking, Cyber Security & Network Tools",
+    "devops_arch_ai": "Containerization, DevOps, Architecture/Electronics & AI/ML",
+    "gk_ict_affairs": "General Knowledge & ICT Affairs",
+    "math_analytical_reasoning": "Mathematics, Analytical Ability & Logical Reasoning"
+  },
+  "questions": [
+    {
+      "id": "Q001",
+      "topic": "oop_programming_se",
+      "question": "Which type of inheritance is NOT supported directly through classes in Java?",
+      "options": [
+        "Single inheritance",
+        "Multilevel inheritance",
+        "Hierarchical inheritance",
+        "Multiple inheritance"
+      ],
+      "answer": 3,
+      "explanation": "Java does not support multiple inheritance through classes (to avoid the diamond problem), though a class can implement multiple interfaces.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "java",
+        "oop",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "Q002",
+      "topic": "oop_programming_se",
+      "question": "Which OOP feature is primarily used for code reusability?",
+      "options": [
+        "Encapsulation",
+        "Inheritance",
+        "Abstraction",
+        "Dynamic binding"
+      ],
+      "answer": 1,
+      "explanation": "Inheritance allows a subclass to reuse fields and methods of an existing superclass without rewriting them.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "oop",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "Q003",
+      "topic": "oop_programming_se",
+      "question": "Which members of a superclass cannot be accessed directly by its subclass?",
+      "options": [
+        "Public members",
+        "Protected members",
+        "Private members",
+        "Default package members"
+      ],
+      "answer": 2,
+      "explanation": "Private members are restricted strictly to the declaring class and cannot be accessed directly by subclasses.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "oop",
+        "access_modifiers",
+        "inheritance"
+      ]
+    },
+    {
+      "id": "Q004",
+      "topic": "oop_programming_se",
+      "question": "Function overloading is an example of which type of polymorphism?",
+      "options": [
+        "Compile-time (static) polymorphism",
+        "Runtime (dynamic) polymorphism",
+        "Parametric inheritance",
+        "Operator delegation"
+      ],
+      "answer": 0,
+      "explanation": "Function overloading is resolved by the compiler based on parameter signatures, making it compile-time (static) polymorphism.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "oop",
+        "polymorphism",
+        "overloading"
+      ]
+    },
+    {
+      "id": "Q005",
+      "topic": "oop_programming_se",
+      "question": "Swapping a superclass object with a subclass object without breaking how the program works describes which SOLID principle?",
+      "options": [
+        "Single Responsibility Principle (SRP)",
+        "Open/Closed Principle (OCP)",
+        "Liskov Substitution Principle (LSP)",
+        "Dependency Inversion Principle (DIP)"
+      ],
+      "answer": 2,
+      "explanation": "The Liskov Substitution Principle (LSP) states that objects of a subclass should be substitutable for objects of their superclass without altering program correctness.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "solid",
+        "lsp",
+        "software_engineering"
+      ]
+    },
+    {
+      "id": "Q006",
+      "topic": "oop_programming_se",
+      "question": "Which one of the following is a Behavioral design pattern?",
+      "options": [
+        "Singleton",
+        "Factory Method",
+        "Adapter",
+        "Observer"
+      ],
+      "answer": 3,
+      "explanation": "Observer is a Behavioral design pattern (defines a one-to-many event notification dependency). Singleton and Factory Method are Creational; Adapter is Structural.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "design_patterns",
+        "observer",
+        "software_engineering"
+      ]
+    },
+    {
+      "id": "Q007",
+      "topic": "oop_programming_se",
+      "question": "In exception handling, in which block is code that may throw an exception placed?",
+      "options": [
+        "try block",
+        "catch block",
+        "finally block",
+        "throw block"
+      ],
+      "answer": 0,
+      "explanation": "Code that might raise an exception is enclosed in a try block; catch handles the exception and finally executes cleanup code.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "programming",
+        "exception_handling"
+      ]
+    },
+    {
+      "id": "Q008",
+      "topic": "oop_programming_se",
+      "question": "In C/C++, which expression increments the pointer itself (after yielding its dereferenced value) rather than incrementing the value it points to?",
+      "options": [
+        "(*p)++",
+        "*p++",
+        "++*p",
+        "++(*p)"
+      ],
+      "answer": 1,
+      "explanation": "Because postfix ++ has higher precedence than unary *, *p++ parses as *(p++), incrementing the pointer p rather than the value (*p).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "c_cpp",
+        "pointers",
+        "operator_precedence"
+      ]
+    },
+    {
+      "id": "Q009",
+      "topic": "oop_programming_se",
+      "question": "What does the term 'code smell' refer to in software engineering?",
+      "options": [
+        "A syntax error that prevents compilation",
+        "A surface indicator in source code (e.g., duplicated code or long method) hinting at a deeper design problem",
+        "A runtime memory leak caught by the OS",
+        "An encrypted source file"
+      ],
+      "answer": 1,
+      "explanation": "A code smell is a maintainable-code warning sign indicating potential design flaws that may need refactoring (reconstructed from examinee recall of a code smell question).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "software_engineering",
+        "code_smell",
+        "refactoring"
+      ]
+    },
+    {
+      "id": "Q010",
+      "topic": "oop_programming_se",
+      "question": "A software system is modified after release to fix discovered bugs or defects. Which type of software maintenance is this?",
+      "options": [
+        "Adaptive maintenance",
+        "Perfective maintenance",
+        "Corrective maintenance",
+        "Preventive maintenance"
+      ],
+      "answer": 2,
+      "explanation": "Corrective maintenance fixes bugs/defects discovered after delivery. Adaptive adapts to environment changes; Perfective adds/improves features; Preventive reduces future risk.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "software_engineering",
+        "maintenance"
+      ]
+    },
+    {
+      "id": "Q011",
+      "topic": "oop_programming_se",
+      "question": "Which SDLC model is explicitly risk-driven?",
+      "options": [
+        "Waterfall Model",
+        "Spiral Model",
+        "V-Model",
+        "Big Bang Model"
+      ],
+      "answer": 1,
+      "explanation": "Boehm's Spiral Model combines iterative prototyping with systematic risk analysis at every loop.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "sdlc",
+        "spiral_model",
+        "software_engineering"
+      ]
+    },
+    {
+      "id": "Q012",
+      "topic": "oop_programming_se",
+      "question": "The question 'Are we building the right product?' refers to which software quality activity?",
+      "options": [
+        "Verification",
+        "Validation",
+        "Unit testing",
+        "Code profiling"
+      ],
+      "answer": 1,
+      "explanation": "Validation asks 'Are we building the right product?' (meets user needs). Verification asks 'Are we building the product right?' (meets specifications).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "software_testing",
+        "validation",
+        "verification"
+      ]
+    },
+    {
+      "id": "Q013",
+      "topic": "oop_programming_se",
+      "question": "Which type of software testing is performed by real end-users in a real-world environment before final release?",
+      "options": [
+        "Unit testing",
+        "Alpha testing",
+        "Beta testing",
+        "White-box testing"
+      ],
+      "answer": 2,
+      "explanation": "Beta testing is external user acceptance testing conducted by real users outside the development organization; Alpha testing is performed internally.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "software_testing",
+        "beta_testing"
+      ]
+    },
+    {
+      "id": "Q014",
+      "topic": "oop_programming_se",
+      "question": "A temporary dummy module that imitates a lower-level (called) module during top-down integration testing is called a:",
+      "options": [
+        "Driver",
+        "Stub",
+        "Proxy",
+        "Wrapper"
+      ],
+      "answer": 1,
+      "explanation": "A Stub simulates a called lower-level module in top-down integration testing, whereas a Driver simulates a calling upper-level module in bottom-up testing.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "software_testing",
+        "integration_testing",
+        "stub"
+      ]
+    },
+    {
+      "id": "Q015",
+      "topic": "oop_programming_se",
+      "question": "In a software project, 24 defects were found before release and 6 defects were found after release. What is the Defect Removal Efficiency (DRE)?",
+      "options": [
+        "75%",
+        "80%",
+        "85%",
+        "25%"
+      ],
+      "answer": 1,
+      "explanation": "DRE = (Defects found before release) / (Defects before + Defects after) × 100 = 24 / (24 + 6) × 100 = 24 / 30 × 100 = 80%.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "software_engineering",
+        "dre",
+        "metrics"
+      ]
+    },
+    {
+      "id": "Q016",
+      "topic": "oop_programming_se",
+      "question": "When is a variable's data type checked in a dynamically typed programming language (such as Python or JavaScript)?",
+      "options": [
+        "Compile time",
+        "Link time",
+        "Run time",
+        "Preprocess time"
+      ],
+      "answer": 2,
+      "explanation": "Dynamically typed languages perform type checking at run time as values are assigned and operations execute.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "programming",
+        "dynamic_typing"
+      ]
+    },
+    {
+      "id": "Q017",
+      "topic": "oop_programming_se",
+      "question": "Which HTTP method is primarily used to update/replace an existing resource on a server (with PATCH used for partial updates)?",
+      "options": [
+        "GET",
+        "PUT",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "answer": 1,
+      "explanation": "PUT updates/replaces a target resource completely (idempotent), whereas PATCH applies partial modifications.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "web",
+        "http_methods",
+        "rest_api"
+      ]
+    },
+    {
+      "id": "Q018",
+      "topic": "oop_programming_se",
+      "question": "Which HTTP status code is specifically used to indicate API rate limiting (Too Many Requests)?",
+      "options": [
+        "403",
+        "408",
+        "429",
+        "503"
+      ],
+      "answer": 2,
+      "explanation": "HTTP 429 Too Many Requests indicates the client has sent too many requests in a given amount of time (rate limiting).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "web",
+        "http_status",
+        "rate_limiting"
+      ]
+    },
+    {
+      "id": "Q019",
+      "topic": "dsa",
+      "question": "Which of the following is a Minimum Spanning Tree (MST) algorithm?",
+      "options": [
+        "Dijkstra's algorithm",
+        "Kruskal's algorithm",
+        "Bellman-Ford algorithm",
+        "Floyd-Warshall algorithm"
+      ],
+      "answer": 1,
+      "explanation": "Kruskal's and Prim's algorithms find Minimum Spanning Trees; Dijkstra, Bellman-Ford, and Floyd-Warshall solve shortest-path problems.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "algorithms",
+        "mst",
+        "kruskal"
+      ]
+    },
+    {
+      "id": "Q020",
+      "topic": "dsa",
+      "question": "During Depth-First Search (DFS) on a directed graph, what edge type indicates the presence of a cycle?",
+      "options": [
+        "Tree edge",
+        "Forward edge",
+        "Cross edge",
+        "Back edge"
+      ],
+      "answer": 3,
+      "explanation": "A back edge connects a vertex to one of its ancestors in the DFS recursion stack, which exists if and only if the directed graph contains a cycle.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "algorithms",
+        "dfs",
+        "graphs",
+        "cycle_detection"
+      ]
+    },
+    {
+      "id": "Q021",
+      "topic": "dsa",
+      "question": "The numbers 3, 6, 5, 4, 7, 2, 1 are inserted in order into an initially empty Binary Search Tree (BST). Which node has the greatest depth?",
+      "options": [
+        "Node 1",
+        "Node 4",
+        "Node 7",
+        "Node 5"
+      ],
+      "answer": 1,
+      "explanation": "Root is 3 (level 1); right subtree: 3 -> 6 (level 2) -> 5 (level 3) -> 4 (level 4), and 6 -> 7 (level 3); left subtree: 3 -> 2 (level 2) -> 1 (level 3). Node 4 is deepest at level 4.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "data_structures",
+        "bst",
+        "tree_depth"
+      ]
+    },
+    {
+      "id": "Q022",
+      "topic": "dsa",
+      "question": "Evaluate the postfix expression: 2 3 4 * + 5 -",
+      "options": [
+        "5",
+        "9",
+        "15",
+        "19"
+      ],
+      "answer": 1,
+      "explanation": "Step-by-step stack evaluation: 3 * 4 = 12; 2 + 12 = 14; 14 - 5 = 9.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "data_structures",
+        "stack",
+        "postfix"
+      ]
+    },
+    {
+      "id": "Q023",
+      "topic": "dsa",
+      "question": "A quadratic-time O(n^2) algorithm processes 1,000 elements in 30 seconds. Approximately how many elements can it process in 2 minutes (120 seconds)?",
+      "options": [
+        "1,500",
+        "2,000",
+        "4,000",
+        "16,000"
+      ],
+      "answer": 1,
+      "explanation": "Time increases by a factor of 120 / 30 = 4. Since T ∝ n^2, n increases by sqrt(4) = 2, so 1,000 × 2 = 2,000 elements.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "algorithms",
+        "time_complexity",
+        "big_o"
+      ]
+    },
+    {
+      "id": "Q024",
+      "topic": "os_virt_linux_dr",
+      "question": "Which one of the following is inherently a non-preemptive CPU scheduling algorithm?",
+      "options": [
+        "Round Robin",
+        "Shortest Remaining Time First (SRTF)",
+        "FCFS (First Come First Served)",
+        "Preemptive Priority Scheduling"
+      ],
+      "answer": 2,
+      "explanation": "FCFS executes each process to completion (or I/O block) in arrival order without preempting it.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "os",
+        "cpu_scheduling",
+        "fcfs"
+      ]
+    },
+    {
+      "id": "Q025",
+      "topic": "os_virt_linux_dr",
+      "question": "Which technique is used in CPU scheduling to avoid starvation (indefinite blocking) of low-priority processes?",
+      "options": [
+        "Paging",
+        "Aging",
+        "Spooling",
+        "Swapping"
+      ],
+      "answer": 1,
+      "explanation": "Aging gradually increases the priority of processes waiting in the ready queue for a long time so they eventually execute.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "os",
+        "starvation",
+        "aging"
+      ]
+    },
+    {
+      "id": "Q026",
+      "topic": "os_virt_linux_dr",
+      "question": "Which of the following is NOT one of the four necessary (Coffman) conditions for deadlock?",
+      "options": [
+        "Mutual exclusion",
+        "Hold and wait",
+        "Race condition",
+        "Circular wait"
+      ],
+      "answer": 2,
+      "explanation": "The four necessary conditions for deadlock are Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. Race condition is a concurrency bug, not a deadlock condition.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "os",
+        "deadlock",
+        "coffman_conditions"
+      ]
+    },
+    {
+      "id": "Q027",
+      "topic": "os_virt_linux_dr",
+      "question": "What is a Type 1 (Level 1) hypervisor also known as?",
+      "options": [
+        "Hosted hypervisor",
+        "Bare-metal hypervisor",
+        "Container runtime",
+        "Microkernel emulator"
+      ],
+      "answer": 1,
+      "explanation": "A Type 1 hypervisor (e.g., VMware ESXi, Microsoft Hyper-V, KVM) runs directly on physical host hardware and is called a bare-metal hypervisor.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "virtualization",
+        "hypervisor",
+        "type1"
+      ]
+    },
+    {
+      "id": "Q028",
+      "topic": "os_virt_linux_dr",
+      "question": "Which RAID level can tolerate up to 2 simultaneous disk failures (double fault tolerance)?",
+      "options": [
+        "RAID 0",
+        "RAID 1",
+        "RAID 5",
+        "RAID 6"
+      ],
+      "answer": 3,
+      "explanation": "RAID 6 uses block-level striping with dual distributed parity, allowing it to survive 2 simultaneous drive failures (RAID 5 survives 1).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "storage",
+        "raid",
+        "raid_6"
+      ]
+    },
+    {
+      "id": "Q029",
+      "topic": "dbms_sql",
+      "question": "Multivalued dependency (MVD) is eliminated by which normal form?",
+      "options": [
+        "Second Normal Form (2NF)",
+        "Third Normal Form (3NF)",
+        "Boyce-Codd Normal Form (BCNF)",
+        "Fourth Normal Form (4NF)"
+      ],
+      "answer": 3,
+      "explanation": "Fourth Normal Form (4NF) removes non-trivial multivalued dependencies on attributes other than superkeys.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "dbms",
+        "normalization",
+        "4nf",
+        "mvd"
+      ]
+    },
+    {
+      "id": "Q030",
+      "topic": "dbms_sql",
+      "question": "Which SQL command deletes all rows from a table while preserving the table structure?",
+      "options": [
+        "DROP",
+        "TRUNCATE",
+        "ALTER",
+        "REVOKE"
+      ],
+      "answer": 1,
+      "explanation": "TRUNCATE removes all rows rapidly while retaining the table schema/columns; DROP deletes both data and table definition.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "sql",
+        "ddl",
+        "truncate"
+      ]
+    },
+    {
+      "id": "Q031",
+      "topic": "dbms_sql",
+      "question": "Which ACID transaction property ensures an 'all or nothing' outcome for a database transaction?",
+      "options": [
+        "Atomicity",
+        "Consistency",
+        "Isolation",
+        "Durability"
+      ],
+      "answer": 0,
+      "explanation": "Atomicity guarantees that either every operation in a transaction commits completely or the entire transaction rolls back.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "dbms",
+        "acid",
+        "atomicity"
+      ]
+    },
+    {
+      "id": "Q032",
+      "topic": "dbms_sql",
+      "question": "Which database architectural pattern is preferred in microservices to keep services loosely coupled and independently deployable?",
+      "options": [
+        "Single shared monolithic database",
+        "Database per service",
+        "Shared global CSV files",
+        "Single shared master table"
+      ],
+      "answer": 1,
+      "explanation": "The Database-per-Service pattern ensures each microservice owns its private data store, preventing tight schema coupling across teams/services.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "dbms",
+        "microservices",
+        "system_design"
+      ]
+    },
+    {
+      "id": "Q033",
+      "topic": "networking_security_tools",
+      "question": "If the link LED on an Ethernet port is completely off, which OSI layer should be checked first?",
+      "options": [
+        "Physical layer (Layer 1)",
+        "Data Link layer (Layer 2)",
+        "Network layer (Layer 3)",
+        "Transport layer (Layer 4)"
+      ],
+      "answer": 0,
+      "explanation": "A dark link LED points to a cable, connector, transceiver, or port-power issue at OSI Layer 1 (Physical layer).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "networking",
+        "osi_model",
+        "physical_layer",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "Q034",
+      "topic": "networking_security_tools",
+      "question": "Which type of cable is most commonly used for standard LAN Ethernet networking?",
+      "options": [
+        "Coaxial RG-6",
+        "UTP (Unshielded Twisted Pair)",
+        "Twinaxial cable",
+        "RS-232 serial cable"
+      ],
+      "answer": 1,
+      "explanation": "Unshielded Twisted Pair (UTP) cables such as Cat5e/Cat6 are the standard medium for modern Ethernet LANs.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "networking",
+        "ethernet",
+        "utp",
+        "cabling"
+      ]
+    },
+    {
+      "id": "Q035",
+      "topic": "networking_security_tools",
+      "question": "Eavesdropping on network traffic primarily violates or threatens which element of the CIA triad?",
+      "options": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "Accountability"
+      ],
+      "answer": 0,
+      "explanation": "Eavesdropping (passive sniffing) exposes private information to unauthorized parties, violating Confidentiality.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "security",
+        "cia_triad",
+        "confidentiality"
+      ]
+    },
+    {
+      "id": "Q036",
+      "topic": "networking_security_tools",
+      "question": "Which protocol performs the function of ARP (address resolution) in IPv6 networks?",
+      "options": [
+        "RARP",
+        "DHCPv6",
+        "NDP (Neighbor Discovery Protocol)",
+        "IGMP"
+      ],
+      "answer": 2,
+      "explanation": "IPv6 replaces ARP with Neighbor Discovery Protocol (NDP), which operates over ICMPv6 (Neighbor Solicitation / Neighbor Advertisement).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "networking",
+        "ipv6",
+        "ndp",
+        "arp"
+      ]
+    },
+    {
+      "id": "Q037",
+      "topic": "networking_security_tools",
+      "question": "Which protocol is used in IPv4 to find the MAC (hardware) address from a known IP address?",
+      "options": [
+        "DNS",
+        "ARP",
+        "ICMP",
+        "BGP"
+      ],
+      "answer": 1,
+      "explanation": "Address Resolution Protocol (ARP) broadcasts a request on the local LAN to resolve an IPv4 address into its Layer 2 MAC address.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "networking",
+        "arp",
+        "ipv4"
+      ]
+    },
+    {
+      "id": "Q038",
+      "topic": "networking_security_tools",
+      "question": "A server responds to ping, but a hosted service/database is not working. Which command-line tool can test connectivity to a specific TCP port?",
+      "options": [
+        "arp -a",
+        "Telnet or nc (netcat)",
+        "ifconfig",
+        "route"
+      ],
+      "answer": 1,
+      "explanation": "Ping only verifies ICMP Layer 3 reachability; telnet <host> <port> or nc -zv <host> <port> tests whether a specific TCP service port is open and listening.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "networking",
+        "troubleshooting",
+        "telnet",
+        "netcat"
+      ]
+    },
+    {
+      "id": "Q039",
+      "topic": "networking_security_tools",
+      "question": "A website opens when accessed by its IP address but fails to open when using its domain name. What is the most likely problem?",
+      "options": [
+        "Default gateway failure",
+        "DNS resolution failure",
+        "Broken Ethernet cable",
+        "Duplicate MAC address"
+      ],
+      "answer": 1,
+      "explanation": "Reachability by IP proves routing works; failing only by hostname indicates a DNS resolution failure (diagnosable with nslookup or dig).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "networking",
+        "dns",
+        "troubleshooting"
+      ]
+    },
+    {
+      "id": "Q040",
+      "topic": "networking_security_tools",
+      "question": "What is a key security advantage provided by a digital signature (in addition to integrity and authenticity)?",
+      "options": [
+        "Data compression",
+        "Non-repudiation",
+        "Bandwidth amplification",
+        "Dynamic routing"
+      ],
+      "answer": 1,
+      "explanation": "Because only the sender holds their private signing key, a valid digital signature guarantees non-repudiation (the sender cannot deny signing the message).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "security",
+        "cryptography",
+        "digital_signature",
+        "non_repudiation"
+      ]
+    },
+    {
+      "id": "Q041",
+      "topic": "networking_security_tools",
+      "question": "Which Wi-Fi security standard is the oldest and least protected (easily cracked)?",
+      "options": [
+        "WEP",
+        "WPA",
+        "WPA2",
+        "WPA3"
+      ],
+      "answer": 0,
+      "explanation": "WEP (Wired Equivalent Privacy) uses flawed RC4 key scheduling with 24-bit IVs and can be cracked in minutes.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "security",
+        "wireless",
+        "wep"
+      ]
+    },
+    {
+      "id": "Q042",
+      "topic": "networking_security_tools",
+      "question": "An attacker or insider alters data as it is being typed in, processed, or transmitted—sometimes changing it back afterward to cover tracks. What is this attack called?",
+      "options": [
+        "Phishing",
+        "Data diddling",
+        "Smurf attack",
+        "Bluesnarfing"
+      ],
+      "answer": 1,
+      "explanation": "Data diddling is the unauthorized alteration of data before or during input/processing/output in a computer system.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "security",
+        "attacks",
+        "data_diddling"
+      ]
+    },
+    {
+      "id": "Q043",
+      "topic": "networking_security_tools",
+      "question": "In a firewall/web-security architecture, which component sits in front of backend servers to accept client requests, inspect/filter traffic, and hide backend server identities?",
+      "options": [
+        "Forward hub",
+        "Reverse proxy",
+        "DHCP relay",
+        "Repeater"
+      ],
+      "answer": 1,
+      "explanation": "A reverse proxy fronts internal servers (often paired with WAF/SSL termination and load balancing) so clients never talk directly to backend hosts (reconstructed from examinee recall of Q56).",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "security",
+        "firewall",
+        "reverse_proxy"
+      ]
+    },
+    {
+      "id": "Q044",
+      "topic": "networking_security_tools",
+      "question": "Which graphical tool is widely used to capture and analyze network packets in real time?",
+      "options": [
+        "Wireshark",
+        "Git",
+        "Docker",
+        "Valgrind"
+      ],
+      "answer": 0,
+      "explanation": "Wireshark is the standard open-source real-time network protocol and packet analyzer.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "networking",
+        "wireshark",
+        "tools"
+      ]
+    },
+    {
+      "id": "Q045",
+      "topic": "networking_security_tools",
+      "question": "Which command-line tool is widely used to send HTTP requests and test REST APIs?",
+      "options": [
+        "ls",
+        "cURL",
+        "mkdir",
+        "chmod"
+      ],
+      "answer": 1,
+      "explanation": "cURL transfers data using URLs (HTTP, HTTPS, FTP, etc.) from the terminal and is the standard CLI utility for calling and testing APIs.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "web",
+        "api_testing",
+        "curl",
+        "cli"
+      ]
+    },
+    {
+      "id": "Q046",
+      "topic": "os_virt_linux_dr",
+      "question": "Which Linux command grants User: read, write, execute; Group: read; and Others: execute permissions on a file?",
+      "options": [
+        "chmod 751",
+        "chmod 741",
+        "chmod 641",
+        "chmod 742"
+      ],
+      "answer": 1,
+      "explanation": "Octal permissions (r=4, w=2, x=1): User rwx = 4+2+1 = 7; Group r-- = 4; Others --x = 1 -> chmod 741.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "linux",
+        "chmod",
+        "file_permissions"
+      ]
+    },
+    {
+      "id": "Q047",
+      "topic": "os_virt_linux_dr",
+      "question": "Which backup type generally requires the least storage space (and shortest time) for subsequent backups?",
+      "options": [
+        "Full backup",
+        "Differential backup",
+        "Incremental backup",
+        "Mirror backup"
+      ],
+      "answer": 2,
+      "explanation": "An incremental backup copies only files modified since the last backup of any type, minimizing storage and backup window (at the cost of needing Full + all incrementals to restore).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "backup",
+        "disaster_recovery",
+        "incremental_backup"
+      ]
+    },
+    {
+      "id": "Q048",
+      "topic": "os_virt_linux_dr",
+      "question": "A fully equipped backup data center with live synchronized hardware and data, ready for immediate failover, is called a:",
+      "options": [
+        "Cold site",
+        "Warm site",
+        "Hot site",
+        "Mobile site"
+      ],
+      "answer": 2,
+      "explanation": "A Hot site is fully configured and continuously synced for near-instant failover (lowest RTO/RPO); Warm sites need data restoration; Cold sites have only empty space/power/cooling.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "disaster_recovery",
+        "hot_site",
+        "data_center"
+      ]
+    },
+    {
+      "id": "Q049",
+      "topic": "devops_arch_ai",
+      "question": "Which of the following is a container orchestration platform?",
+      "options": [
+        "Kubernetes",
+        "Git",
+        "MySQL",
+        "Wireshark"
+      ],
+      "answer": 0,
+      "explanation": "Kubernetes (K8s) automates deployment, scaling, networking, and management of containerized workloads.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "devops",
+        "kubernetes",
+        "containers"
+      ]
+    },
+    {
+      "id": "Q050",
+      "topic": "devops_arch_ai",
+      "question": "What is the primary role of Docker volumes?",
+      "options": [
+        "Compiling container images faster",
+        "Persistent data storage independent of a container's lifecycle",
+        "Encrypting TCP packets between pods",
+        "Replacing the Linux kernel"
+      ],
+      "answer": 1,
+      "explanation": "Docker volumes persist data outside a container's ephemeral writable layer so data survives container restarts and removals.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "devops",
+        "docker",
+        "volumes"
+      ]
+    },
+    {
+      "id": "Q051",
+      "topic": "devops_arch_ai",
+      "question": "Which tool is primarily used for automated infrastructure configuration management?",
+      "options": [
+        "Puppet",
+        "JUnit",
+        "Figma",
+        "Wireshark"
+      ],
+      "answer": 0,
+      "explanation": "Puppet (alongside Ansible, Chef, and SaltStack) is an infrastructure configuration management tool.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "devops",
+        "configuration_management",
+        "puppet"
+      ]
+    },
+    {
+      "id": "Q052",
+      "topic": "devops_arch_ai",
+      "question": "Which load-balancing algorithm distributes requests while taking differing server capacities into account?",
+      "options": [
+        "Simple Round Robin",
+        "Weighted Round Robin",
+        "Random selection",
+        "FIFO queue"
+      ],
+      "answer": 1,
+      "explanation": "Weighted Round Robin assigns higher weights to more powerful servers so they receive a proportionally larger share of incoming requests.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "devops",
+        "load_balancing",
+        "weighted_round_robin"
+      ]
+    },
+    {
+      "id": "Q053",
+      "topic": "devops_arch_ai",
+      "question": "The ability of a system to handle an increasing number of concurrent clients/workload smoothly by adding resources is called:",
+      "options": [
+        "Portability",
+        "Scalability",
+        "Encapsulation",
+        "Normalization"
+      ],
+      "answer": 1,
+      "explanation": "Scalability (vertical or horizontal) measures how effectively a system grows to handle increasing load.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "devops",
+        "system_design",
+        "scalability"
+      ]
+    },
+    {
+      "id": "Q054",
+      "topic": "devops_arch_ai",
+      "question": "If a system has MTBF = 90 hours and MTTR = 10 hours, what is its availability?",
+      "options": [
+        "80%",
+        "88.9%",
+        "90%",
+        "99%"
+      ],
+      "answer": 2,
+      "explanation": "Availability = MTBF / (MTBF + MTTR) = 90 / (90 + 10) = 90 / 100 = 90%.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "architecture",
+        "reliability",
+        "mtbf",
+        "availability"
+      ]
+    },
+    {
+      "id": "Q055",
+      "topic": "devops_arch_ai",
+      "question": "Which electronic semiconductor component works as both an amplifier and an electronic switch?",
+      "options": [
+        "Resistor",
+        "Capacitor",
+        "Transistor",
+        "Inductor"
+      ],
+      "answer": 2,
+      "explanation": "A transistor (BJT/MOSFET) operates in its active region as an amplifier and in cutoff/saturation regions as a digital switch.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "electronics",
+        "transistor"
+      ]
+    },
+    {
+      "id": "Q056",
+      "topic": "devops_arch_ai",
+      "question": "What is a confidently stated but factually false or fabricated answer produced by an AI model called?",
+      "options": [
+        "Overfitting",
+        "Hallucination",
+        "Tokenization",
+        "Backpropagation"
+      ],
+      "answer": 1,
+      "explanation": "AI hallucination occurs when a generative model outputs plausible-sounding yet fabricated or inaccurate information.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "ai_ml",
+        "llm",
+        "hallucination"
+      ]
+    },
+    {
+      "id": "Q057",
+      "topic": "devops_arch_ai",
+      "question": "Which neural network architecture does the ChatGPT model mainly use?",
+      "options": [
+        "Convolutional Neural Network (CNN)",
+        "Recurrent Neural Network (RNN)",
+        "Transformer",
+        "K-Means"
+      ],
+      "answer": 2,
+      "explanation": "GPT (Generative Pre-trained Transformer) models are built on the Transformer decoder architecture using self-attention.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "ai_ml",
+        "llm",
+        "transformer"
+      ]
+    },
+    {
+      "id": "Q058",
+      "topic": "devops_arch_ai",
+      "question": "Which wire/message protocol does the Model Context Protocol (MCP) use for client-server communication?",
+      "options": [
+        "SOAP XML",
+        "JSON-RPC 2.0",
+        "SNMP v3",
+        "FTP"
+      ],
+      "answer": 1,
+      "explanation": "The Model Context Protocol (MCP) exchanges structured requests, responses, and notifications using JSON-RPC 2.0.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "ai_ml",
+        "mcp",
+        "json_rpc"
+      ]
+    },
+    {
+      "id": "Q059",
+      "topic": "devops_arch_ai",
+      "question": "Which activation function is most commonly used in hidden layers of modern deep neural networks?",
+      "options": [
+        "Step function",
+        "ReLU (Rectified Linear Unit)",
+        "Linear identity",
+        "Softmax"
+      ],
+      "answer": 1,
+      "explanation": "ReLU, f(x) = max(0, x), is computationally fast and mitigates the vanishing gradient problem in deep hidden layers (Softmax is typically used in multi-class output layers).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "ai_ml",
+        "deep_learning",
+        "relu"
+      ]
+    },
+    {
+      "id": "Q060",
+      "topic": "devops_arch_ai",
+      "question": "Which temperature setting produces the most consistent (deterministic) output from a generative AI / LLM model?",
+      "options": [
+        "0.0",
+        "0.7",
+        "1.0",
+        "2.0"
+      ],
+      "answer": 0,
+      "explanation": "Temperature 0.0 makes token selection greedy/deterministic (always choosing the highest-probability next token), whereas higher temperatures increase randomness.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "ai_ml",
+        "llm",
+        "temperature"
+      ]
+    },
+    {
+      "id": "Q061",
+      "topic": "devops_arch_ai",
+      "question": "A bank trains a model on historical labeled emails to classify incoming emails as either 'phishing' or 'safe'. Which machine learning method applies?",
+      "options": [
+        "Supervised learning (classification)",
+        "Unsupervised learning (clustering)",
+        "Reinforcement learning",
+        "Dimensionality reduction"
+      ],
+      "answer": 0,
+      "explanation": "Training on labeled input-output pairs (phishing vs. safe) to predict discrete categories is supervised classification.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "ai_ml",
+        "supervised_learning",
+        "classification"
+      ]
+    },
+    {
+      "id": "Q062",
+      "topic": "devops_arch_ai",
+      "question": "Which of the following is a well-known dedicated vector database commonly used for AI embeddings and RAG?",
+      "options": [
+        "SQLite",
+        "Pinecone",
+        "Memcached",
+        "Nginx"
+      ],
+      "answer": 1,
+      "explanation": "Pinecone is a managed vector database designed for high-dimensional similarity search in embeddings and RAG pipelines.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "ai_ml",
+        "vector_database",
+        "pinecone",
+        "rag"
+      ]
+    },
+    {
+      "id": "Q063",
+      "topic": "gk_ict_affairs",
+      "question": "Which of the following is Alibaba's flagship AI model family?",
+      "options": [
+        "Claude",
+        "Gemini",
+        "Qwen",
+        "Llama"
+      ],
+      "answer": 2,
+      "explanation": "Qwen (Tongyi Qianwen) is Alibaba Cloud's large language model family.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk_ict",
+        "ai_models",
+        "qwen"
+      ]
+    },
+    {
+      "id": "Q064",
+      "topic": "gk_ict_affairs",
+      "question": "Which short-range wireless technology is widely used for tap-to-pay contactless payment transactions?",
+      "options": [
+        "NFC (Near Field Communication)",
+        "WiMAX",
+        "LoRaWAN",
+        "Zigbee"
+      ],
+      "answer": 0,
+      "explanation": "NFC operates at 13.56 MHz over a few centimeters to enable secure contactless card and smartphone payments.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk_ict",
+        "nfc",
+        "payments"
+      ]
+    },
+    {
+      "id": "Q065",
+      "topic": "gk_ict_affairs",
+      "question": "What was the historical/previous name of Barishal?",
+      "options": [
+        "Pundranagar",
+        "Chandradwip",
+        "Sonargaon",
+        "Jahangirnagar"
+      ],
+      "answer": 1,
+      "explanation": "Barishal was historically known as Chandradwip (or Bakerganj).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk",
+        "bangladesh_history",
+        "barishal"
+      ]
+    },
+    {
+      "id": "Q066",
+      "topic": "gk_ict_affairs",
+      "question": "'Khirsapat' mango, a Geographical Indication (GI) product of Bangladesh, belongs to which district?",
+      "options": [
+        "Dinajpur",
+        "Chapainawabganj",
+        "Satkhira",
+        "Rangpur"
+      ],
+      "answer": 1,
+      "explanation": "Khirsapat (Himsagar) mango of Chapainawabganj was recognized as a registered GI product of Bangladesh.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk",
+        "bangladesh",
+        "gi_product"
+      ]
+    },
+    {
+      "id": "Q067",
+      "topic": "gk_ict_affairs",
+      "question": "BGD e-GOV CIRT (Bangladesh Government's Computer Incident Response Team) is maintained under which organization?",
+      "options": [
+        "Bangladesh Bank",
+        "BCC (Bangladesh Computer Council)",
+        "BTRC",
+        "BSEC"
+      ],
+      "answer": 1,
+      "explanation": "BGD e-GOV CIRT operates under the Bangladesh Computer Council (BCC), ICT Division.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk_ict",
+        "bangladesh",
+        "cirt",
+        "bcc"
+      ]
+    },
+    {
+      "id": "Q068",
+      "topic": "gk_ict_affairs",
+      "question": "Bangladesh's 'One Citizen, One ID' digital identity initiative is being developed in collaboration with which country?",
+      "options": [
+        "Estonia",
+        "Singapore",
+        "Japan",
+        "South Korea"
+      ],
+      "answer": 0,
+      "explanation": "Bangladesh partnered with Estonia—renowned globally for its e-Estonia X-Road digital governance infrastructure—for the 'One Citizen, One ID' initiative.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk_ict",
+        "bangladesh",
+        "estonia"
+      ]
+    },
+    {
+      "id": "Q069",
+      "topic": "gk_ict_affairs",
+      "question": "Which planet in our Solar System currently has the most confirmed moons?",
+      "options": [
+        "Jupiter",
+        "Saturn",
+        "Uranus",
+        "Neptune"
+      ],
+      "answer": 1,
+      "explanation": "Saturn leads the Solar System with the highest number of confirmed moons.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk",
+        "astronomy",
+        "saturn"
+      ]
+    },
+    {
+      "id": "Q070",
+      "topic": "gk_ict_affairs",
+      "question": "Which country spans the most time zones (including its overseas territories)?",
+      "options": [
+        "Russia",
+        "United States",
+        "France",
+        "China"
+      ],
+      "answer": 2,
+      "explanation": "Including its overseas departments and territories across the globe, France spans 12 time zones—more than any other country.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk",
+        "geography",
+        "france"
+      ]
+    },
+    {
+      "id": "Q071",
+      "topic": "gk_ict_affairs",
+      "question": "Who became the youngest Woman Grandmaster (WGM) in chess?",
+      "options": [
+        "Hou Yifan",
+        "Bodhana Sivanandan",
+        "Koneru Humpy",
+        "Judit Polgar"
+      ],
+      "answer": 1,
+      "explanation": "English chess prodigy Bodhana Sivanandan achieved the milestone as the youngest Woman Grandmaster (WGM).",
+      "difficulty": "hard",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk",
+        "sports",
+        "chess"
+      ]
+    },
+    {
+      "id": "Q072",
+      "topic": "gk_ict_affairs",
+      "question": "What was selected as the Oxford Word of the Year for 2026?",
+      "options": [
+        "Brain rot",
+        "Slopaganda",
+        "Rizz",
+        "Promptcraft"
+      ],
+      "answer": 1,
+      "explanation": "As recalled from the Dec 2026 exam key, 'Slopaganda' was the keyed answer for the 2026 Oxford Word of the Year.",
+      "difficulty": "hard",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "gk",
+        "current_affairs_2026"
+      ]
+    },
+    {
+      "id": "Q073",
+      "topic": "math_analytical_reasoning",
+      "question": "If x + 1/x = 3, what is the value of x^5 + 1/x^5?",
+      "options": [
+        "118",
+        "120",
+        "123",
+        "126"
+      ],
+      "answer": 2,
+      "explanation": "x^2 + 1/x^2 = 3^2 - 2 = 7; x^3 + 1/x^3 = 3^3 - 3(3) = 18. Then x^5 + 1/x^5 = (x^2 + 1/x^2)(x^3 + 1/x^3) - (x + 1/x) = 7×18 - 3 = 123.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "algebra"
+      ]
+    },
+    {
+      "id": "Q074",
+      "topic": "math_analytical_reasoning",
+      "question": "Given f(x) = (x - 4) / 3, find the value of f^(-1)(5).",
+      "options": [
+        "11",
+        "15",
+        "19",
+        "23"
+      ],
+      "answer": 2,
+      "explanation": "Set (x - 4)/3 = 5 -> x - 4 = 15 -> x = 19. Thus f^(-1)(5) = 19.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "functions",
+        "inverse"
+      ]
+    },
+    {
+      "id": "Q075",
+      "topic": "math_analytical_reasoning",
+      "question": "If log10(2) = 0.3010, how many digits are there in 2^64?",
+      "options": [
+        "19",
+        "20",
+        "21",
+        "64"
+      ],
+      "answer": 1,
+      "explanation": "log10(2^64) = 64 × 0.3010 = 19.264. Number of digits = floor(19.264) + 1 = 19 + 1 = 20.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "logarithm"
+      ]
+    },
+    {
+      "id": "Q076",
+      "topic": "math_analytical_reasoning",
+      "question": "x is a positive integer. Statement I: x^2 = 16. Statement II: x is even. Which statement(s) are sufficient to uniquely determine x?",
+      "options": [
+        "Only Statement I",
+        "Only Statement II",
+        "Both Statements I and II together",
+        "Neither Statement I nor II"
+      ],
+      "answer": 0,
+      "explanation": "Since x is given as a positive integer, Statement I alone (x^2 = 16) uniquely determines x = 4. Statement II alone allows infinitely many even positive integers.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "data_sufficiency"
+      ]
+    },
+    {
+      "id": "Q077",
+      "topic": "math_analytical_reasoning",
+      "question": "What is the probability of randomly selecting a number divisible by both 3 and 4 from the first 50 natural numbers (1 to 50)?",
+      "options": [
+        "1/25",
+        "2/25",
+        "3/25",
+        "4/25"
+      ],
+      "answer": 1,
+      "explanation": "Numbers divisible by both 3 and 4 are multiples of LCM(3,4) = 12: {12, 24, 36, 48} -> 4 numbers. Probability = 4/50 = 2/25.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "probability"
+      ]
+    },
+    {
+      "id": "Q078",
+      "topic": "math_analytical_reasoning",
+      "question": "A population increases by 10% in the 1st quarter, decreases by 10% in the 2nd quarter, and increases by 20% in the 3rd quarter. If the final population is 59,400, what was the initial population?",
+      "options": [
+        "48,000",
+        "50,000",
+        "52,000",
+        "55,000"
+      ],
+      "answer": 1,
+      "explanation": "Combined factor = 1.1 × 0.9 × 1.2 = 1.188. Initial population = 59,400 / 1.188 = 50,000.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "percentages"
+      ]
+    },
+    {
+      "id": "Q079",
+      "topic": "math_analytical_reasoning",
+      "question": "One pipe can fill a tank in 6 hours and another pipe can fill it in 12 hours. How long will both pipes take to fill the tank together?",
+      "options": [
+        "3 hours",
+        "4 hours",
+        "4.5 hours",
+        "9 hours"
+      ],
+      "answer": 1,
+      "explanation": "Combined rate = 1/6 + 1/12 = 3/12 = 1/4 tank per hour -> 4 hours.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "pipes_and_cisterns"
+      ]
+    },
+    {
+      "id": "Q080",
+      "topic": "math_analytical_reasoning",
+      "question": "A machine learning model's accuracy increases from 80% to 92%. By what percentage does its error rate decrease?",
+      "options": [
+        "12%",
+        "40%",
+        "60%",
+        "75%"
+      ],
+      "answer": 2,
+      "explanation": "Error rate drops from 20% (100 - 80) to 8% (100 - 92). Percentage decrease = (20 - 8) / 20 × 100 = 12/20 × 100 = 60%.",
+      "difficulty": "medium",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "percentages",
+        "error_rate"
+      ]
+    },
+    {
+      "id": "Q081",
+      "topic": "math_analytical_reasoning",
+      "question": "A sum of money earns Tk. 1,000 as simple interest in 10 years at 12.5% per annum. What is the principal?",
+      "options": [
+        "Tk. 750",
+        "Tk. 800",
+        "Tk. 1,250",
+        "Tk. 8,000"
+      ],
+      "answer": 1,
+      "explanation": "SI = P × r × t / 100 => 1,000 = P × 12.5 × 10 / 100 = 1.25P => P = 1,000 / 1.25 = Tk. 800.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "simple_interest"
+      ]
+    },
+    {
+      "id": "Q082",
+      "topic": "math_analytical_reasoning",
+      "question": "When an item's selling price rises from Tk. 655 to Tk. 675, the profit increases by 8 percentage points. What is the cost price?",
+      "options": [
+        "Tk. 200",
+        "Tk. 250",
+        "Tk. 300",
+        "Tk. 320"
+      ],
+      "answer": 1,
+      "explanation": "An extra Tk. 20 (675 - 655) equals 8% of the cost price: CP = 20 / 0.08 = Tk. 250.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "profit_loss"
+      ]
+    },
+    {
+      "id": "Q083",
+      "topic": "math_analytical_reasoning",
+      "question": "The present age of A is twice that of B. Three years ago, A was three times as old as B. What is B's present age?",
+      "options": [
+        "5 years",
+        "6 years",
+        "9 years",
+        "12 years"
+      ],
+      "answer": 1,
+      "explanation": "Let B = x, A = 2x. Three years ago: 2x - 3 = 3(x - 3) => 2x - 3 = 3x - 9 => x = 6 years.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "age_problem"
+      ]
+    },
+    {
+      "id": "Q084",
+      "topic": "math_analytical_reasoning",
+      "question": "Which of the following numbers leaves a remainder of 1 when divided by 8, 10, 12, and 15, and is exactly divisible by 7?",
+      "options": [
+        "3121",
+        "3241",
+        "3361",
+        "3481"
+      ],
+      "answer": 1,
+      "explanation": "LCM(8, 10, 12, 15) = 120. Valid numbers have the form 120k + 1 divisible by 7 (smallest is 721 for k=6; among the recalled exam options, k=27 gives 120×27 + 1 = 3241 = 7×463).",
+      "difficulty": "hard",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "number_theory",
+        "lcm"
+      ]
+    },
+    {
+      "id": "Q085",
+      "topic": "math_analytical_reasoning",
+      "question": "Three clocks ring together at 10:00 AM and subsequently ring at intervals of 8, 10, and 15 minutes respectively. When will they next ring together?",
+      "options": [
+        "11:00 AM",
+        "11:30 AM",
+        "12:00 PM",
+        "12:30 PM"
+      ],
+      "answer": 2,
+      "explanation": "LCM(8, 10, 15) = 120 minutes = 2 hours. 10:00 AM + 2 hours = 12:00 PM.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "lcm",
+        "time"
+      ]
+    },
+    {
+      "id": "Q086",
+      "topic": "math_analytical_reasoning",
+      "question": "If 1st January falls on a Monday in a non-leap year, which day of the week is 1st March of the same year?",
+      "options": [
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "answer": 1,
+      "explanation": "Days from Jan 1 to Mar 1 in a non-leap year = 31 (Jan) + 28 (Feb) = 59 days. 59 mod 7 = 3 odd days -> Monday + 3 = Thursday.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "calendar"
+      ]
+    },
+    {
+      "id": "Q087",
+      "topic": "math_analytical_reasoning",
+      "question": "Find the next number in the sequence: 1, 2, 6, 15, 31, 56, ?",
+      "options": [
+        "81",
+        "88",
+        "92",
+        "96"
+      ],
+      "answer": 2,
+      "explanation": "Consecutive differences are squares: +1 (1^2), +4 (2^2), +9 (3^2), +16 (4^2), +25 (5^2), so next is 56 + 36 (6^2) = 92.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "number_series"
+      ]
+    },
+    {
+      "id": "Q088",
+      "topic": "math_analytical_reasoning",
+      "question": "A girl is 13th from the front and 17th from the back of a queue. How many people are in the queue?",
+      "options": [
+        "28",
+        "29",
+        "30",
+        "31"
+      ],
+      "answer": 1,
+      "explanation": "Total people = 13 + 17 - 1 = 29 (subtracting 1 so the girl isn't counted twice).",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "ranking",
+        "analytical"
+      ]
+    },
+    {
+      "id": "Q089",
+      "topic": "math_analytical_reasoning",
+      "question": "A solid cube painted on all six faces is cut into 64 identical smaller cubes. How many of the smaller cubes have exactly three painted faces?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "answer": 2,
+      "explanation": "Only the corner cubes of any larger cube have 3 painted faces, and every cube has exactly 8 corners.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "geometry",
+        "cube_puzzle"
+      ]
+    },
+    {
+      "id": "Q090",
+      "topic": "math_analytical_reasoning",
+      "question": "At 8:00 AM on a sunny morning, a person's shadow falls directly to their right. Which direction are they facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "answer": 1,
+      "explanation": "At 8:00 AM the Sun is in the East, so shadows fall toward the West. If West is to the person's right, they are facing South.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "math",
+        "direction_sense",
+        "analytical"
+      ]
+    },
+    {
+      "id": "Q091",
+      "topic": "math_analytical_reasoning",
+      "question": "Choose the word that best completes the analogy — Island : Water :: Oasis : ?",
+      "options": [
+        "Sand",
+        "Desert",
+        "Mountain",
+        "Forest"
+      ],
+      "answer": 1,
+      "explanation": "An island is land surrounded by water; an oasis is a fertile area surrounded by a desert.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "reasoning",
+        "analogy"
+      ]
+    },
+    {
+      "id": "Q092",
+      "topic": "math_analytical_reasoning",
+      "question": "Statements: (S1) All servers are machines. (S2) Some machines are faulty. Which conclusion logically follows?",
+      "options": [
+        "All servers are faulty",
+        "Some servers are faulty",
+        "Some faulty things are machines",
+        "No servers are faulty"
+      ],
+      "answer": 2,
+      "explanation": "From S2 ('Some machines are faulty'), its direct converse 'Some faulty things are machines' logically follows. Nothing definite can be concluded about servers being faulty.",
+      "difficulty": "easy",
+      "tags": [
+        "BB_AD_ICT_11.12.2026",
+        "reasoning",
+        "syllogism",
+        "logic"
+      ]
+    }
+  ]
+}
