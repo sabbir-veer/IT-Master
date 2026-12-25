@@ -18,6 +18,9 @@ import {
   RotateCcw,
   FileSpreadsheet,
   FileText,
+  BookOpenText,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
 import {
   MARKS_SCENARIOS,
@@ -27,6 +30,7 @@ import {
   TEN_DAY_PLAN,
   SubjectKey,
 } from '@/data/bhtpa/study-plan';
+import { DAILY_ANSWERS } from '@/data/bhtpa/daily-answers';
 
 export const BHTPA_TASKS_STORAGE_KEY = 'bhtpa_ap_10day_tasks_v1';
 export const BHTPA_TASKS_EVENT = 'bhtpa-ap-10day-tasks-change';
@@ -59,6 +63,22 @@ interface StudyPlanTabProps {
 export default function StudyPlanTab({ onJumpTab }: StudyPlanTabProps) {
   const [selectedSubject, setSelectedSubject] = useState<SubjectKey>('cse');
   const [selectedDay, setSelectedDay] = useState<number | 'all'>('all');
+  const [openAnswers, setOpenAnswers] = useState<Record<string, boolean>>({});
+
+  const toggleAnswer = (taskId: string) => {
+    setOpenAnswers((prev) => ({ ...prev, [taskId]: !prev[taskId] }));
+  };
+
+  const toggleDayAnswers = (taskIds: string[]) => {
+    const allOpen = taskIds.every((id) => openAnswers[id]);
+    setOpenAnswers((prev) => {
+      const next = { ...prev };
+      for (const id of taskIds) {
+        next[id] = !allOpen;
+      }
+      return next;
+    });
+  };
 
   const rawChecked = useSyncExternalStore(
     subscribeTasks,
@@ -564,7 +584,17 @@ export default function StudyPlanTab({ onJumpTab }: StudyPlanTabProps) {
                     </p>
                   </div>
 
-                  <div className="text-right">
+                  <div className="flex items-center gap-2 text-right">
+                    <button
+                      type="button"
+                      onClick={() => toggleDayAnswers(day.tasks.map((t) => t.id))}
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-500/35 bg-indigo-500/15 px-2.5 py-1 text-[11px] font-semibold text-indigo-200 transition-colors hover:bg-indigo-500/25 no-print"
+                    >
+                      <BookOpenText className="h-3.5 w-3.5" />
+                      {day.tasks.every((t) => openAnswers[t.id])
+                        ? 'Hide Day Notes'
+                        : 'Show All Day Answers'}
+                    </button>
                     <span className="rounded-full bg-slate-950/80 px-3 py-1 text-xs font-bold text-slate-200 ring-1 ring-slate-800">
                       {dayDoneCount}/{day.tasks.length} Done
                     </span>
@@ -574,51 +604,97 @@ export default function StudyPlanTab({ onJumpTab }: StudyPlanTabProps) {
                 <div className="mt-4 space-y-2.5">
                   {day.tasks.map((task) => {
                     const isDone = !!checkedMap[task.id];
+                    const isAnswerOpen = !!openAnswers[task.id];
+                    const answerData = DAILY_ANSWERS[task.id];
                     return (
                       <div
                         key={task.id}
-                        onClick={() => toggleTask(task.id)}
-                        role="button"
-                        tabIndex={0}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter' || e.key === ' ') {
-                            e.preventDefault();
-                            toggleTask(task.id);
-                          }
-                        }}
-                        className={`flex cursor-pointer items-start gap-3 rounded-xl border p-3.5 transition-all ${
+                        className={`rounded-xl border p-3.5 transition-all ${
                           isDone
                             ? 'border-emerald-500/30 bg-emerald-950/25'
                             : 'border-slate-800/90 bg-slate-950/60 hover:border-slate-700'
                         }`}
                       >
-                        <div className="mt-0.5 shrink-0">
-                          {isDone ? (
-                            <CheckCircle2 className="h-5 w-5 text-emerald-400" />
-                          ) : (
-                            <Circle className="h-5 w-5 text-slate-500" />
-                          )}
-                        </div>
-                        <div className="min-w-0 flex-1">
-                          <div className="flex flex-wrap items-center gap-2">
-                            <span
-                              className={`rounded-full px-2 py-0.5 text-[10px] font-bold ring-1 ${subjectBadgeColor(
-                                task.subject
-                              )}`}
-                            >
-                              {task.subjectLabel}
-                            </span>
-                            <span className="text-[11px] font-medium text-slate-500">
-                              Deliverable: <span className="text-slate-300">{task.deliverable}</span>
-                            </span>
-                          </div>
-                          <p
-                            className={`mt-1.5 text-xs leading-relaxed sm:text-sm ${
-                              isDone ? 'text-slate-400 line-through' : 'text-slate-200'
-                            }`}
+                        <div className="flex items-start gap-3">
+                          <button
+                            type="button"
+                            onClick={() => toggleTask(task.id)}
+                            aria-label={`Mark ${task.subjectLabel} complete`}
+                            className="mt-0.5 shrink-0 transition-transform active:scale-95"
                           >
-                            {task.task}
-                          </p>
+                            {isDone ? (
+                              <CheckCircle2 className="h-5 w-5 text-emerald-400" />
+                            ) : (
+                              <Circle className="h-5 w-5 text-slate-500 hover:text-emerald-400" />
+                            )}
+                          </button>
+
+                          <div className="min-w-0 flex-1">
+                            <div className="flex flex-wrap items-center justify-between gap-2">
+                              <div className="flex flex-wrap items-center gap-2">
+                                <span
+                                  className={`rounded-full px-2 py-0.5 text-[10px] font-bold ring-1 ${subjectBadgeColor(
+                                    task.subject
+                                  )}`}
+                                >
+                                  {task.subjectLabel}
+                                </span>
+                                <span className="text-[11px] font-medium text-slate-500">
+                                  Deliverable:{' '}
+                                  <span className="text-slate-300">{task.deliverable}</span>
+                                </span>
+                              </div>
+
+                              {answerData && (
+                                <button
+                                  type="button"
+                                  onClick={() => toggleAnswer(task.id)}
+                                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 text-[11px] font-semibold transition-colors no-print ${
+                                    isAnswerOpen
+                                      ? 'bg-emerald-500/20 text-emerald-300 ring-1 ring-emerald-500/40'
+                                      : 'bg-slate-800/90 text-slate-200 hover:bg-slate-700'
+                                  }`}
+                                >
+                                  <BookOpenText className="h-3.5 w-3.5" />
+                                  {isAnswerOpen ? 'Hide Answers' : 'Written Answers'}
+                                  {isAnswerOpen ? (
+                                    <ChevronUp className="h-3.5 w-3.5" />
+                                  ) : (
+                                    <ChevronDown className="h-3.5 w-3.5" />
+                                  )}
+                                </button>
+                              )}
+                            </div>
+
+                            <p
+                              className={`mt-1.5 text-xs leading-relaxed sm:text-sm ${
+                                isDone ? 'text-slate-400 line-through' : 'text-slate-200'
+                              }`}
+                            >
+                              {task.task}
+                            </p>
+
+                            {isAnswerOpen && answerData && (
+                              <div className="mt-3.5 space-y-3 border-t border-slate-800/90 pt-3.5">
+                                <p className="text-xs font-medium text-emerald-300/90">
+                                  {answerData.summary}
+                                </p>
+                                {answerData.sections.map((sec) => (
+                                  <div
+                                    key={sec.heading}
+                                    className="rounded-xl border border-slate-800 bg-slate-900/90 p-3.5"
+                                  >
+                                    <h5 className="text-xs font-bold text-indigo-300 sm:text-sm">
+                                      {sec.heading}
+                                    </h5>
+                                    <pre className="mt-2 overflow-x-auto whitespace-pre-wrap font-sans text-xs leading-relaxed text-slate-200 sm:text-[13px]">
+                                      {sec.body}
+                                    </pre>
+                                  </div>
+                                ))}
+                              </div>
+                            )}
+                          </div>
                         </div>
                       </div>
                     );
