@@ -14,6 +14,7 @@ import {
   Layers,
   Target,
   ClipboardList,
+  FilePenLine,
 } from 'lucide-react';
 
 export default function Navbar() {
@@ -22,12 +23,13 @@ export default function Navbar() {
 
   const navLinks = [
     { href: '/', label: 'Overview', icon: BookOpenCheck },
+    { href: '/bb-written', label: 'BB Written', icon: FilePenLine },
     { href: '/bhtpa', label: 'BHTPA Plan', icon: ClipboardList },
     { href: '/suggestions', label: 'Suggestions', icon: Target },
-    { href: '/reading', label: 'Reading Mode', icon: BookOpen },
-    { href: '/quiz', label: 'Take Quiz', icon: Sparkles },
+    { href: '/reading', label: 'Reading', icon: BookOpen },
+    { href: '/quiz', label: 'Quiz', icon: Sparkles },
     { href: '/analytics', label: 'Analytics', icon: BarChart3 },
-    { href: '/results', label: 'Last Result', icon: CheckCircle2 },
+    { href: '/results', label: 'Results', icon: CheckCircle2 },
   ];
 
   return (

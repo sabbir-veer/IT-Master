@@ -21,6 +21,7 @@ import {
   ShieldAlert,
   Target,
   ClipboardList,
+  FilePenLine,
 } from 'lucide-react';
 import StatCard from '@/components/StatCard';
 import { DatasetScanResult } from '@/types/dataset';
@@ -101,6 +102,14 @@ export default function HomePage() {
               <Sparkles className="h-4 w-4" />
               Custom Quiz Setup
               <ArrowRight className="h-4 w-4" />
+            </Link>
+
+            <Link
+              href="/bb-written"
+              className="inline-flex items-center gap-2 rounded-xl border border-teal-400/50 bg-teal-500/20 px-5 py-3.5 text-sm font-bold text-teal-200 transition-colors hover:bg-teal-500/30 hover:text-white"
+            >
+              <FilePenLine className="h-4 w-4 text-teal-300" />
+              BB AD Written (200m • Jan 15)
             </Link>
 
             <Link
